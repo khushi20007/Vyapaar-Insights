@@ -1,0 +1,1501 @@
+LineID,OrderID,OrderDate,City,PaymentMode,Region,State,Category,Subcategory,Quarter,Sales,Profit,Units,Period,Weekday
+1,B-25681,2018-06-04,Indore,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q2,1096,658,7,2018-06,Monday
+2,B-26055,2018-03-10,Mathura,EMI,North,Uttar Pradesh,Furniture,Chairs,Q1,5729,64,14,2018-03,Saturday
+3,B-25955,2018-01-16,Pune,EMI,West,Maharashtra,Furniture,Bookcases,Q1,2927,146,8,2018-01,Tuesday
+4,B-26093,2018-03-27,Pune,Credit Card,West,Maharashtra,Electronics,Printers,Q1,2847,712,8,2018-03,Tuesday
+5,B-25602,2018-04-01,Pune,Credit Card,West,Maharashtra,Electronics,Phones,Q2,2617,1151,4,2018-04,Sunday
+6,B-25881,2018-11-25,Mathura,Credit Card,North,Uttar Pradesh,Clothing,Trousers,Q4,2244,247,4,2018-11,Sunday
+7,B-25696,2018-06-21,Bangalore,COD,South,Karnataka,Clothing,Saree,Q2,275,-275,4,2018-06,Thursday
+8,B-25687,2018-06-11,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q2,387,-213,5,2018-06,Monday
+9,B-25643,2018-04-29,Kashmir,UPI,North,Jammu and Kashmir,Clothing,Handkerchief,Q2,50,-44,2,2018-04,Sunday
+10,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Clothing,Kurti,Q4,135,-54,5,2018-11,Tuesday
+11,B-25703,2018-06-28,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,231,-190,9,2018-06,Thursday
+12,B-25887,2018-12-01,Prayagraj,EMI,North,Uttar Pradesh,Electronics,Printers,Q4,2125,-234,6,2018-12,Saturday
+13,B-25923,2018-12-27,Mumbai,Credit Card,West,Maharashtra,Electronics,Phones,Q4,3873,-891,6,2018-12,Thursday
+14,B-25756,2018-08-20,Mumbai,UPI,West,Maharashtra,Furniture,Bookcases,Q3,729,-492,5,2018-08,Monday
+15,B-25761,2018-08-25,Mathura,Credit Card,North,Uttar Pradesh,Furniture,Bookcases,Q3,2188,1050,5,2018-08,Saturday
+16,B-25655,2018-05-11,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,6,-3,1,2018-05,Friday
+17,B-25786,2018-09-19,Mathura,Credit Card,North,Uttar Pradesh,Furniture,Bookcases,Q3,1854,433,5,2018-09,Wednesday
+18,B-26095,2018-03-28,Jaipur,UPI,North,Rajasthan,Clothing,Kurti,Q1,6,1,1,2018-03,Wednesday
+19,B-25853,2018-11-08,Ahmedabad,Credit Card,West,Gujarat,Furniture,Chairs,Q4,2093,721,5,2018-11,Thursday
+20,B-25735,2018-07-30,Lucknow,UPI,North,Uttar Pradesh,Clothing,Skirt,Q3,7,-1,2,2018-07,Monday
+21,B-25910,2018-12-14,Delhi,Credit Card,North,Delhi,Furniture,Tables,Q4,1622,-624,5,2018-12,Friday
+22,B-25950,2018-01-13,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Printers,Q1,1622,95,5,2018-01,Saturday
+23,B-25744,2018-08-08,Hyderabad,UPI,South,Andhra Pradesh,Electronics,Printers,Q3,373,254,6,2018-08,Wednesday
+24,B-25845,2018-11-03,Thiruvananthapuram,COD,South,Kerala,Clothing,Kurti,Q4,82,-33,4,2018-11,Saturday
+25,B-26001,2018-02-07,Delhi,UPI,North,Delhi,Clothing,Skirt,Q1,8,2,2,2018-02,Wednesday
+26,B-25830,2018-10-26,Simla,Credit Card,North,Himachal Pradesh,Electronics,Phones,Q4,1954,782,3,2018-10,Friday
+27,B-25842,2018-11-02,Pune,Credit Card,West,Maharashtra,Electronics,Printers,Q4,1543,370,8,2018-11,Friday
+28,B-25778,2018-09-11,Mumbai,Credit Card,West,Maharashtra,Electronics,Printers,Q3,1506,-266,6,2018-09,Tuesday
+29,B-25686,2018-06-11,Simla,Credit Card,North,Himachal Pradesh,Furniture,Tables,Q2,1829,-56,6,2018-06,Monday
+30,B-25754,2018-08-18,Patna,UPI,East,Bihar,Clothing,Skirt,Q3,9,-1,3,2018-08,Saturday
+31,B-26048,2018-03-04,Pune,EMI,West,Maharashtra,Furniture,Tables,Q1,1461,202,5,2018-03,Sunday
+32,B-25816,2018-10-12,Hyderabad,COD,South,Andhra Pradesh,Clothing,Stole,Q4,391,113,8,2018-10,Friday
+33,B-26022,2018-02-18,Chandigarh,Credit Card,North,Punjab,Electronics,Phones,Q1,1824,1303,8,2018-02,Sunday
+34,B-25883,2018-11-27,Surat,UPI,West,Gujarat,Clothing,Handkerchief,Q4,16,-15,4,2018-11,Tuesday
+35,B-26003,2018-02-08,Bhopal,Credit Card,Central,Madhya Pradesh,Furniture,Tables,Q1,1745,122,2,2018-02,Thursday
+36,B-26097,2018-03-28,Bangalore,UPI,South,Karnataka,Electronics,Printers,Q1,663,-212,5,2018-03,Wednesday
+37,B-25710,2018-07-05,Pune,UPI,West,Maharashtra,Clothing,Leggings,Q3,10,-1,1,2018-07,Thursday
+38,B-25797,2018-09-30,Indore,EMI,Central,Madhya Pradesh,Furniture,Tables,Q3,1630,802,5,2018-09,Sunday
+39,B-25618,2018-04-18,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Handkerchief,Q2,12,0,2,2018-04,Wednesday
+40,B-25723,2018-07-18,Mumbai,UPI,West,Maharashtra,Clothing,Leggings,Q3,12,-7,2,2018-07,Wednesday
+41,B-25755,2018-08-19,Thiruvananthapuram,Credit Card,South,Kerala,Clothing,Trousers,Q3,1709,564,3,2018-08,Sunday
+42,B-25788,2018-09-21,Chennai,UPI,South,Tamil Nadu,Clothing,Stole,Q3,12,3,1,2018-09,Friday
+43,B-25681,2018-06-04,Indore,EMI,Central,Madhya Pradesh,Electronics,Phones,Q2,1625,-77,3,2018-06,Monday
+44,B-25991,2018-02-03,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,13,5,2,2018-02,Saturday
+45,B-25779,2018-09-12,Pune,COD,West,Maharashtra,Furniture,Tables,Q3,1361,980,3,2018-09,Wednesday
+46,B-25909,2018-12-13,Pune,EMI,West,Maharashtra,Electronics,Phones,Q4,1622,-448,3,2018-12,Thursday
+47,B-25943,2018-01-09,Ahmedabad,EMI,West,Gujarat,Electronics,Accessories,Q1,1547,340,6,2018-01,Tuesday
+48,B-25935,2018-01-04,Kohima,Credit Card,Northeast,Nagaland,Furniture,Chairs,Q1,1657,460,4,2018-01,Thursday
+49,B-25613,2018-04-12,Chandigarh,Credit Card,North,Haryana,Clothing,Saree,Q2,1603,0,9,2018-04,Thursday
+50,B-25729,2018-07-22,Bhopal,Credit Card,Central,Madhya Pradesh,Electronics,Phones,Q3,1549,-439,4,2018-07,Sunday
+51,B-25772,2018-09-02,Patna,EMI,East,Bihar,Electronics,Printers,Q3,1183,106,4,2018-09,Sunday
+52,B-25655,2018-05-11,Indore,UPI,Central,Madhya Pradesh,Clothing,Skirt,Q2,74,-123,8,2018-05,Friday
+53,B-25640,2018-04-27,Jaipur,Credit Card,North,Rajasthan,Clothing,Saree,Q2,1499,239,13,2018-04,Friday
+54,B-25810,2018-10-10,Chandigarh,EMI,North,Punjab,Clothing,Saree,Q4,1120,199,6,2018-10,Wednesday
+55,B-25801,2018-10-01,Bhopal,Debit Card,Central,Madhya Pradesh,Clothing,T-shirt,Q4,15,-2,1,2018-10,Monday
+56,B-26085,2018-03-26,Chandigarh,Credit Card,North,Punjab,Clothing,Trousers,Q1,1487,624,3,2018-03,Monday
+57,B-25868,2018-11-18,Goa,Credit Card,West,Goa,Furniture,Tables,Q4,1118,206,2,2018-11,Sunday
+58,B-25714,2018-07-09,Bangalore,COD,South,Karnataka,Clothing,Handkerchief,Q3,11,-5,2,2018-07,Monday
+59,B-25784,2018-09-15,Jaipur,Debit Card,North,Rajasthan,Clothing,Handkerchief,Q3,15,4,1,2018-09,Saturday
+60,B-25608,2018-04-08,Chennai,Credit Card,South,Tamil Nadu,Furniture,Tables,Q2,1364,1864,5,2018-04,Sunday
+61,B-26051,2018-03-07,Kolkata,Credit Card,East,West Bengal,Electronics,Printers,Q1,1337,147,7,2018-03,Wednesday
+62,B-25900,2018-12-09,Amritsar,Debit Card,North,Punjab,Clothing,Leggings,Q4,15,2,1,2018-12,Sunday
+63,B-25760,2018-08-24,Goa,UPI,West,Goa,Electronics,Printers,Q3,322,-193,5,2018-08,Friday
+64,B-25762,2018-08-26,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Electronic Games,Q3,1316,527,7,2018-08,Sunday
+65,B-25995,2018-02-04,Delhi,Credit Card,North,Delhi,Furniture,Bookcases,Q1,1314,342,3,2018-02,Sunday
+66,B-25965,2018-01-21,Kolkata,Debit Card,East,West Bengal,Clothing,Handkerchief,Q1,17,7,3,2018-01,Sunday
+67,B-25967,2018-01-21,Prayagraj,Debit Card,North,Uttar Pradesh,Clothing,Skirt,Q1,17,2,2,2018-01,Sunday
+68,B-25674,2018-05-28,Pune,Debit Card,West,Maharashtra,Clothing,Skirt,Q2,17,-12,5,2018-05,Monday
+69,B-25929,2018-01-02,Thiruvananthapuram,Credit Card,South,Kerala,Furniture,Bookcases,Q1,1308,536,3,2018-01,Tuesday
+70,B-25777,2018-09-10,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Printers,Q3,1076,-38,4,2018-09,Monday
+71,B-26006,2018-02-09,Bangalore,Credit Card,South,Karnataka,Electronics,Accessories,Q1,1301,573,5,2018-02,Friday
+72,B-25697,2018-06-22,Kashmir,Credit Card,North,Jammu and Kashmir,Electronics,Printers,Q2,1300,-16,8,2018-06,Friday
+73,B-25667,2018-05-23,Chandigarh,COD,North,Haryana,Clothing,Handkerchief,Q2,11,-2,4,2018-05,Wednesday
+74,B-25836,2018-10-29,Pune,EMI,West,Maharashtra,Electronics,Printers,Q4,1298,65,9,2018-10,Monday
+75,B-25984,2018-01-30,Delhi,UPI,North,Delhi,Clothing,Stole,Q1,304,97,6,2018-01,Tuesday
+76,B-25728,2018-07-22,Pune,EMI,West,Maharashtra,Electronics,Printers,Q3,1055,264,4,2018-07,Sunday
+77,B-25757,2018-08-21,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Skirt,Q3,17,-13,4,2018-08,Tuesday
+78,B-25957,2018-01-18,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q1,147,73,3,2018-01,Thursday
+79,B-26061,2018-03-14,Indore,COD,Central,Madhya Pradesh,Electronics,Printers,Q1,965,-68,3,2018-03,Wednesday
+80,B-25735,2018-07-30,Lucknow,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q3,12,-2,3,2018-07,Monday
+81,B-25616,2018-04-15,Goa,UPI,West,Goa,Clothing,Handkerchief,Q2,14,-2,3,2018-04,Sunday
+82,B-25666,2018-05-22,Chandigarh,COD,North,Punjab,Electronics,Electronic Games,Q2,934,-916,7,2018-05,Tuesday
+83,B-25675,2018-05-31,Bhopal,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,929,-93,9,2018-05,Thursday
+84,B-26079,2018-03-22,Bangalore,Debit Card,South,Karnataka,Clothing,Handkerchief,Q1,18,3,2,2018-03,Thursday
+85,B-25850,2018-11-05,Goa,COD,West,Goa,Electronics,Phones,Q4,916,192,11,2018-11,Monday
+86,B-25693,2018-06-18,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,76,-72,9,2018-06,Monday
+87,B-25852,2018-11-07,Hyderabad,COD,South,Andhra Pradesh,Furniture,Tables,Q4,869,67,4,2018-11,Wednesday
+88,B-25860,2018-11-15,Chennai,COD,South,Tamil Nadu,Clothing,Kurti,Q4,112,24,3,2018-11,Thursday
+89,B-25853,2018-11-08,Ahmedabad,UPI,West,Gujarat,Clothing,Skirt,Q4,39,16,6,2018-11,Thursday
+90,B-25898,2018-12-07,Udaipur,COD,North,Rajasthan,Furniture,Tables,Q4,857,-274,2,2018-12,Friday
+91,B-26100,2018-03-31,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q1,828,230,2,2018-03,Saturday
+92,B-25653,2018-05-08,Kohima,EMI,Northeast,Nagaland,Electronics,Printers,Q2,1279,-640,8,2018-05,Tuesday
+93,B-25839,2018-10-30,Kolkata,EMI,East,West Bengal,Clothing,Saree,Q4,1250,486,7,2018-10,Tuesday
+94,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q2,823,-18,7,2018-05,Monday
+95,B-25957,2018-01-18,Indore,Credit Card,Central,Madhya Pradesh,Furniture,Bookcases,Q1,1157,-13,9,2018-01,Thursday
+96,B-25704,2018-06-29,Mumbai,UPI,West,Maharashtra,Electronics,Accessories,Q2,126,-63,3,2018-06,Friday
+97,B-25730,2018-07-22,Jaipur,Credit Card,North,Rajasthan,Electronics,Phones,Q3,1145,-706,3,2018-07,Sunday
+98,B-26052,2018-03-08,Bangalore,COD,South,Karnataka,Electronics,Accessories,Q1,774,170,3,2018-03,Thursday
+99,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q2,24,-1,2,2018-05,Friday
+100,B-26033,2018-02-22,Kolkata,COD,East,West Bengal,Electronics,Accessories,Q1,774,170,3,2018-02,Thursday
+101,B-25850,2018-11-05,Goa,COD,West,Goa,Clothing,Handkerchief,Q4,93,-1,2,2018-11,Monday
+102,B-25945,2018-01-11,Indore,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q1,765,-36,3,2018-01,Thursday
+103,B-26086,2018-03-26,Chandigarh,COD,North,Haryana,Electronics,Printers,Q1,762,101,6,2018-03,Monday
+104,B-25752,2018-08-14,Indore,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q3,761,266,9,2018-08,Tuesday
+105,B-26098,2018-03-29,Kashmir,UPI,North,Jammu and Kashmir,Clothing,Leggings,Q1,96,-48,5,2018-03,Thursday
+106,B-26067,2018-03-16,Bhopal,EMI,Central,Madhya Pradesh,Electronics,Printers,Q1,1137,-14,7,2018-03,Friday
+107,B-25730,2018-07-22,Jaipur,Debit Card,North,Rajasthan,Clothing,Handkerchief,Q3,18,8,2,2018-07,Sunday
+108,B-25986,2018-01-31,Udaipur,COD,North,Rajasthan,Furniture,Furnishings,Q1,749,-307,7,2018-01,Wednesday
+109,B-26067,2018-03-16,Bhopal,EMI,Central,Madhya Pradesh,Clothing,Saree,Q1,1120,199,6,2018-03,Friday
+110,B-25953,2018-01-14,Hyderabad,COD,South,Andhra Pradesh,Electronics,Printers,Q1,744,119,6,2018-01,Sunday
+111,B-25952,2018-01-13,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,14,0,4,2018-01,Saturday
+112,B-25903,2018-12-10,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,19,8,2,2018-12,Monday
+113,B-25650,2018-05-06,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,512,-225,5,2018-05,Sunday
+114,B-25970,2018-01-22,Mumbai,COD,West,Maharashtra,Furniture,Bookcases,Q1,742,198,2,2018-01,Monday
+115,B-26062,2018-03-15,Goa,COD,West,Goa,Clothing,Stole,Q1,44,-40,3,2018-03,Thursday
+116,B-25643,2018-04-29,Kashmir,EMI,North,Jammu and Kashmir,Furniture,Bookcases,Q2,1061,-36,8,2018-04,Sunday
+117,B-25632,2018-04-25,Simla,Debit Card,North,Himachal Pradesh,Clothing,Leggings,Q2,19,-2,2,2018-04,Wednesday
+118,B-25821,2018-10-16,Kolkata,COD,East,West Bengal,Clothing,Handkerchief,Q4,17,0,1,2018-10,Tuesday
+119,B-25878,2018-11-24,Mumbai,COD,West,Maharashtra,Furniture,Bookcases,Q4,741,267,5,2018-11,Saturday
+120,B-25752,2018-08-14,Indore,COD,Central,Madhya Pradesh,Electronics,Printers,Q3,735,-235,6,2018-08,Tuesday
+121,B-25750,2018-08-14,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Shirt,Q3,19,-1,1,2018-08,Tuesday
+122,B-25657,2018-05-13,Bhopal,EMI,Central,Madhya Pradesh,Electronics,Electronic Games,Q2,1021,-48,4,2018-05,Sunday
+123,B-25787,2018-09-20,Kashmir,COD,North,Jammu and Kashmir,Clothing,Saree,Q3,556,-209,7,2018-09,Thursday
+124,B-25808,2018-10-08,Patna,COD,East,Bihar,Clothing,Leggings,Q4,63,-17,6,2018-10,Monday
+125,B-25885,2018-11-28,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q4,734,248,2,2018-11,Wednesday
+126,B-25778,2018-09-11,Mumbai,Credit Card,West,Maharashtra,Clothing,Saree,Q3,933,166,5,2018-09,Tuesday
+127,B-25759,2018-08-23,Gangtok,Debit Card,Northeast,Sikkim,Clothing,Handkerchief,Q3,20,-9,6,2018-08,Thursday
+128,B-25747,2018-08-11,Bhopal,Credit Card,Central,Madhya Pradesh,Furniture,Bookcases,Q3,877,395,2,2018-08,Saturday
+129,B-25878,2018-11-24,Mumbai,COD,West,Maharashtra,Furniture,Chairs,Q4,719,303,6,2018-11,Saturday
+130,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,12,1,2,2018-04,Tuesday
+131,B-25691,2018-06-16,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,714,56,4,2018-06,Saturday
+132,B-25607,2018-04-06,Kashmir,COD,North,Jammu and Kashmir,Clothing,Leggings,Q2,50,-15,4,2018-04,Friday
+133,B-25708,2018-07-01,Indore,COD,Central,Madhya Pradesh,Electronics,Phones,Q3,709,-100,5,2018-07,Sunday
+134,B-26021,2018-02-17,Thiruvananthapuram,Debit Card,South,Kerala,Clothing,Handkerchief,Q1,21,-12,3,2018-02,Saturday
+135,B-25831,2018-10-27,Gangtok,COD,Northeast,Sikkim,Clothing,Saree,Q4,693,254,6,2018-10,Saturday
+136,B-25850,2018-11-05,Goa,COD,West,Goa,Clothing,Handkerchief,Q4,24,1,4,2018-11,Monday
+137,B-25670,2018-05-25,Goa,UPI,West,Goa,Clothing,Handkerchief,Q2,24,1,2,2018-05,Friday
+138,B-25852,2018-11-07,Hyderabad,COD,South,Andhra Pradesh,Clothing,Handkerchief,Q4,24,1,2,2018-11,Wednesday
+139,B-26029,2018-02-20,Ahmedabad,Debit Card,West,Gujarat,Clothing,T-shirt,Q1,21,10,1,2018-02,Tuesday
+140,B-25959,2018-01-18,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q1,681,259,4,2018-01,Thursday
+141,B-25676,2018-06-01,Jaipur,COD,North,Rajasthan,Furniture,Tables,Q2,674,-187,2,2018-06,Friday
+142,B-26097,2018-03-28,Bangalore,COD,South,Karnataka,Electronics,Electronic Games,Q1,671,-309,5,2018-03,Wednesday
+143,B-25888,2018-12-02,Amritsar,COD,North,Punjab,Electronics,Electronic Games,Q4,646,-213,3,2018-12,Sunday
+144,B-25911,2018-12-15,Bhopal,COD,Central,Madhya Pradesh,Clothing,Kurti,Q4,40,15,1,2018-12,Saturday
+145,B-25662,2018-05-17,Mumbai,COD,West,Maharashtra,Clothing,T-shirt,Q2,24,-2,2,2018-05,Thursday
+146,B-25950,2018-01-13,Indore,COD,Central,Madhya Pradesh,Electronics,Printers,Q1,644,167,2,2018-01,Saturday
+147,B-25847,2018-11-03,Chandigarh,COD,North,Haryana,Electronics,Printers,Q4,643,225,2,2018-11,Saturday
+148,B-25796,2018-09-24,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q3,632,-316,6,2018-09,Monday
+149,B-25693,2018-06-18,Bhopal,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,632,316,6,2018-06,Monday
+150,B-25993,2018-02-03,Delhi,COD,North,Delhi,Electronics,Printers,Q1,610,208,3,2018-02,Saturday
+151,B-26052,2018-03-08,Bangalore,UPI,South,Karnataka,Clothing,Kurti,Q1,78,-28,6,2018-03,Thursday
+152,B-25930,2018-01-03,Chandigarh,COD,North,Punjab,Furniture,Bookcases,Q1,595,119,4,2018-01,Wednesday
+153,B-25785,2018-09-15,Kolkata,COD,East,West Bengal,Clothing,Saree,Q3,595,292,3,2018-09,Saturday
+154,B-26093,2018-03-27,Pune,Credit Card,West,Maharashtra,Furniture,Bookcases,Q1,852,51,5,2018-03,Tuesday
+155,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Furniture,Bookcases,Q1,594,89,3,2018-03,Friday
+156,B-26019,2018-02-15,Lucknow,COD,North,Uttar Pradesh,Clothing,T-shirt,Q1,585,175,13,2018-02,Thursday
+157,B-26070,2018-03-18,Bangalore,COD,South,Karnataka,Furniture,Furnishings,Q1,582,262,5,2018-03,Sunday
+158,B-25870,2018-11-20,Hyderabad,Credit Card,South,Andhra Pradesh,Clothing,Saree,Q4,845,84,7,2018-11,Tuesday
+159,B-25855,2018-11-08,Bhopal,Credit Card,Central,Madhya Pradesh,Electronics,Printers,Q4,829,19,4,2018-11,Thursday
+160,B-25602,2018-04-01,Pune,COD,West,Maharashtra,Clothing,Saree,Q2,561,212,3,2018-04,Sunday
+161,B-25728,2018-07-22,Pune,Credit Card,West,Maharashtra,Electronics,Phones,Q3,771,-424,2,2018-07,Sunday
+162,B-25803,2018-10-05,Indore,EMI,Central,Madhya Pradesh,Clothing,Saree,Q4,765,8,6,2018-10,Friday
+163,B-25996,2018-02-04,Delhi,COD,North,Delhi,Clothing,Handkerchief,Q1,31,2,2,2018-02,Sunday
+164,B-26078,2018-03-22,Kolkata,COD,East,West Bengal,Electronics,Electronic Games,Q1,557,-111,2,2018-03,Thursday
+165,B-25803,2018-10-05,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Printers,Q4,757,371,2,2018-10,Friday
+166,B-25682,2018-06-07,Patna,COD,East,Bihar,Electronics,Phones,Q2,545,-73,11,2018-06,Thursday
+167,B-25749,2018-08-13,Mumbai,UPI,West,Maharashtra,Furniture,Bookcases,Q3,1052,-82,3,2018-08,Monday
+168,B-25962,2018-01-19,Pune,COD,West,Maharashtra,Furniture,Bookcases,Q1,544,-152,3,2018-01,Friday
+169,B-25899,2018-12-08,Prayagraj,Debit Card,North,Uttar Pradesh,Clothing,Leggings,Q4,22,9,2,2018-12,Saturday
+170,B-25845,2018-11-03,Thiruvananthapuram,Credit Card,South,Kerala,Electronics,Printers,Q4,757,371,2,2018-11,Saturday
+171,B-25951,2018-01-13,Kolkata,Credit Card,East,West Bengal,Furniture,Bookcases,Q1,742,198,2,2018-01,Saturday
+172,B-25828,2018-10-24,Chandigarh,COD,North,Punjab,Clothing,Saree,Q4,537,107,3,2018-10,Wednesday
+173,B-25803,2018-10-05,Indore,COD,Central,Madhya Pradesh,Clothing,Trousers,Q4,536,91,1,2018-10,Friday
+174,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q2,6,3,1,2018-05,Friday
+175,B-25681,2018-06-04,Indore,COD,Central,Madhya Pradesh,Clothing,Trousers,Q2,523,204,7,2018-06,Monday
+176,B-25658,2018-05-14,Jaipur,UPI,North,Rajasthan,Clothing,T-shirt,Q2,27,9,2,2018-05,Monday
+177,B-25698,2018-06-23,Chennai,COD,South,Tamil Nadu,Furniture,Chairs,Q2,516,392,8,2018-06,Saturday
+178,B-25832,2018-10-28,Mumbai,COD,West,Maharashtra,Furniture,Bookcases,Q4,504,116,3,2018-10,Sunday
+179,B-25886,2018-11-28,Udaipur,COD,North,Rajasthan,Electronics,Phones,Q4,502,84,4,2018-11,Wednesday
+180,B-25897,2018-12-06,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Electronic Games,Q4,734,213,6,2018-12,Thursday
+181,B-25873,2018-11-23,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q4,42,12,2,2018-11,Friday
+182,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,29,11,4,2018-11,Tuesday
+183,B-25867,2018-11-17,Gangtok,UPI,Northeast,Sikkim,Clothing,Kurti,Q4,240,12,6,2018-11,Saturday
+184,B-25633,2018-04-26,Gangtok,COD,Northeast,Sikkim,Clothing,Trousers,Q2,496,-79,2,2018-04,Thursday
+185,B-25609,2018-04-09,Lucknow,COD,North,Uttar Pradesh,Electronics,Electronic Games,Q2,485,29,4,2018-04,Monday
+186,B-25896,2018-12-05,Mumbai,UPI,West,Maharashtra,Clothing,Skirt,Q4,31,-11,3,2018-12,Wednesday
+187,B-26000,2018-02-06,Delhi,Credit Card,North,Delhi,Electronics,Printers,Q1,676,151,3,2018-02,Tuesday
+188,B-25959,2018-01-18,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,23,8,2,2018-01,Thursday
+189,B-25940,2018-01-06,Goa,COD,West,Goa,Clothing,Handkerchief,Q1,13,3,2,2018-01,Saturday
+190,B-26087,2018-03-26,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q1,180,0,8,2018-03,Monday
+191,B-26055,2018-03-10,Mathura,Credit Card,North,Uttar Pradesh,Electronics,Phones,Q1,671,114,9,2018-03,Saturday
+192,B-25980,2018-01-27,Udaipur,COD,North,Rajasthan,Clothing,Kurti,Q1,22,11,3,2018-01,Saturday
+193,B-25653,2018-05-08,Kohima,Credit Card,Northeast,Nagaland,Electronics,Printers,Q2,668,-31,3,2018-05,Tuesday
+194,B-26052,2018-03-08,Bangalore,UPI,South,Karnataka,Clothing,Saree,Q1,145,0,3,2018-03,Thursday
+195,B-25877,2018-11-24,Surat,Debit Card,West,Gujarat,Clothing,Skirt,Q4,24,8,2,2018-11,Saturday
+196,B-25608,2018-04-08,Chennai,COD,South,Tamil Nadu,Furniture,Chairs,Q2,476,0,3,2018-04,Sunday
+197,B-25897,2018-12-06,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,24,11,5,2018-12,Thursday
+198,B-25881,2018-11-25,Mathura,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q4,37,3,3,2018-11,Sunday
+199,B-25905,2018-12-11,Delhi,UPI,North,Delhi,Clothing,Stole,Q4,152,50,6,2018-12,Tuesday
+200,B-25818,2018-10-14,Indore,UPI,Central,Madhya Pradesh,Clothing,Leggings,Q4,32,11,2,2018-10,Sunday
+201,B-25835,2018-10-29,Ahmedabad,COD,West,Gujarat,Clothing,Leggings,Q4,52,11,5,2018-10,Monday
+202,B-26081,2018-03-22,Chennai,Debit Card,South,Tamil Nadu,Clothing,Handkerchief,Q1,24,11,3,2018-03,Thursday
+203,B-25730,2018-07-22,Jaipur,COD,North,Rajasthan,Furniture,Chairs,Q3,473,42,4,2018-07,Sunday
+204,B-25837,2018-10-29,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q4,263,50,5,2018-10,Monday
+205,B-25893,2018-12-04,Mathura,COD,North,Uttar Pradesh,Clothing,Kurti,Q4,61,11,3,2018-12,Tuesday
+206,B-25689,2018-06-14,Mumbai,COD,West,Maharashtra,Electronics,Electronic Games,Q2,469,-459,3,2018-06,Thursday
+207,B-26028,2018-02-20,Hyderabad,COD,South,Andhra Pradesh,Electronics,Phones,Q1,1272,547,2,2018-02,Tuesday
+208,B-26081,2018-03-22,Chennai,COD,South,Tamil Nadu,Electronics,Accessories,Q1,169,0,3,2018-03,Thursday
+209,B-25903,2018-12-10,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Leggings,Q4,25,11,3,2018-12,Monday
+210,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,457,-41,4,2018-05,Monday
+211,B-25903,2018-12-10,Indore,COD,Central,Madhya Pradesh,Electronics,Accessories,Q4,455,77,8,2018-12,Monday
+212,B-26086,2018-03-26,Chandigarh,Debit Card,North,Haryana,Clothing,Handkerchief,Q1,25,2,2,2018-03,Monday
+213,B-25654,2018-05-10,Mumbai,COD,West,Maharashtra,Electronics,Printers,Q2,450,-90,3,2018-05,Thursday
+214,B-25720,2018-07-15,Chandigarh,COD,North,Punjab,Furniture,Chairs,Q3,30,-35,1,2018-07,Sunday
+215,B-26057,2018-03-10,Thiruvananthapuram,Credit Card,South,Kerala,Furniture,Bookcases,Q1,659,-37,2,2018-03,Saturday
+216,B-25798,2018-10-01,Hyderabad,COD,South,Andhra Pradesh,Electronics,Printers,Q4,448,148,2,2018-10,Monday
+217,B-25961,2018-01-18,Ahmedabad,COD,West,Gujarat,Electronics,Printers,Q1,446,53,3,2018-01,Thursday
+218,B-25701,2018-06-26,Indore,UPI,Central,Madhya Pradesh,Furniture,Chairs,Q2,98,-45,2,2018-06,Tuesday
+219,B-26055,2018-03-10,Mathura,COD,North,Uttar Pradesh,Clothing,Saree,Q1,443,11,1,2018-03,Saturday
+220,B-25653,2018-05-08,Kohima,COD,Northeast,Nagaland,Electronics,Phones,Q2,427,-50,7,2018-05,Tuesday
+221,B-25670,2018-05-25,Goa,Credit Card,West,Goa,Furniture,Bookcases,Q2,656,-36,2,2018-05,Friday
+222,B-26056,2018-03-10,Patna,COD,East,Bihar,Clothing,Saree,Q1,424,161,2,2018-03,Saturday
+223,B-26061,2018-03-14,Indore,Debit Card,Central,Madhya Pradesh,Clothing,T-shirt,Q1,27,8,2,2018-03,Wednesday
+224,B-25602,2018-04-01,Pune,COD,West,Maharashtra,Electronics,Phones,Q2,424,-272,5,2018-04,Sunday
+225,B-26016,2018-02-14,Bangalore,COD,South,Karnataka,Clothing,Handkerchief,Q1,202,4,4,2018-02,Wednesday
+226,B-25873,2018-11-23,Indore,UPI,Central,Madhya Pradesh,Electronics,Phones,Q4,1275,357,2,2018-11,Friday
+227,B-25761,2018-08-25,Mathura,COD,North,Uttar Pradesh,Electronics,Phones,Q3,418,70,7,2018-08,Saturday
+228,B-25819,2018-10-15,Bhopal,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q4,417,49,3,2018-10,Monday
+229,B-25853,2018-11-08,Ahmedabad,UPI,West,Gujarat,Clothing,Stole,Q4,199,48,4,2018-11,Thursday
+230,B-25662,2018-05-17,Mumbai,UPI,West,Maharashtra,Furniture,Furnishings,Q2,385,-77,11,2018-05,Thursday
+231,B-25993,2018-02-03,Delhi,COD,North,Delhi,Electronics,Phones,Q1,414,199,3,2018-02,Saturday
+232,B-25703,2018-06-28,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,97,-45,4,2018-06,Thursday
+233,B-25848,2018-11-03,Simla,Credit Card,North,Himachal Pradesh,Electronics,Electronic Games,Q4,648,50,6,2018-11,Saturday
+234,B-25678,2018-06-03,Bangalore,Debit Card,South,Karnataka,Clothing,Shirt,Q2,27,-25,2,2018-06,Sunday
+235,B-25925,2018-12-29,Mumbai,Debit Card,West,Maharashtra,Clothing,Stole,Q4,27,12,1,2018-12,Saturday
+236,B-25977,2018-01-27,Surat,UPI,West,Gujarat,Clothing,Stole,Q1,27,1,1,2018-01,Saturday
+237,B-25797,2018-09-30,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q3,413,-314,9,2018-09,Sunday
+238,B-26067,2018-03-16,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,53,2,4,2018-03,Friday
+239,B-25810,2018-10-10,Chandigarh,UPI,North,Punjab,Clothing,Handkerchief,Q4,29,8,5,2018-10,Wednesday
+240,B-25648,2018-05-04,Chandigarh,UPI,North,Punjab,Clothing,T-shirt,Q2,30,13,1,2018-05,Friday
+241,B-25933,2018-01-04,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q1,412,412,6,2018-01,Thursday
+242,B-25942,2018-01-08,Hyderabad,Credit Card,South,Andhra Pradesh,Electronics,Printers,Q1,646,-23,2,2018-01,Monday
+243,B-25656,2018-05-11,Pune,UPI,West,Maharashtra,Clothing,Stole,Q2,30,-5,5,2018-05,Friday
+244,B-26067,2018-03-16,Bhopal,Credit Card,Central,Madhya Pradesh,Furniture,Bookcases,Q1,618,27,4,2018-03,Friday
+245,B-25673,2018-05-28,Ahmedabad,UPI,West,Gujarat,Clothing,Saree,Q2,143,-124,5,2018-05,Monday
+246,B-25797,2018-09-30,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,31,1,2,2018-09,Sunday
+247,B-26098,2018-03-29,Kashmir,COD,North,Jammu and Kashmir,Clothing,Saree,Q1,409,86,3,2018-03,Thursday
+248,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Saree,Q2,406,126,2,2018-05,Friday
+249,B-25791,2018-09-24,Thiruvananthapuram,Credit Card,South,Kerala,Clothing,Saree,Q3,565,66,7,2018-09,Monday
+250,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Clothing,Stole,Q1,85,2,6,2018-03,Friday
+251,B-25983,2018-01-30,Delhi,Credit Card,North,Delhi,Furniture,Bookcases,Q1,561,118,5,2018-01,Tuesday
+252,B-25743,2018-08-07,Kohima,COD,Northeast,Nagaland,Clothing,Trousers,Q3,503,-56,2,2018-08,Tuesday
+253,B-25867,2018-11-17,Gangtok,UPI,Northeast,Sikkim,Clothing,Stole,Q4,31,14,3,2018-11,Saturday
+254,B-25973,2018-01-24,Mathura,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q1,398,111,8,2018-01,Wednesday
+255,B-25895,2018-12-04,Surat,COD,West,Gujarat,Furniture,Bookcases,Q4,388,93,2,2018-12,Tuesday
+256,B-26003,2018-02-08,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Saree,Q1,498,-116,4,2018-02,Thursday
+257,B-25717,2018-07-12,Lucknow,Credit Card,North,Uttar Pradesh,Clothing,Saree,Q3,561,212,3,2018-07,Thursday
+258,B-26064,2018-03-16,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,61,3,4,2018-03,Friday
+259,B-25630,2018-04-24,Chandigarh,COD,North,Punjab,Clothing,T-shirt,Q2,34,-22,4,2018-04,Tuesday
+260,B-26050,2018-03-06,Jaipur,UPI,North,Rajasthan,Clothing,Shirt,Q1,32,6,3,2018-03,Tuesday
+261,B-25786,2018-09-19,Mathura,UPI,North,Uttar Pradesh,Furniture,Tables,Q3,623,-192,3,2018-09,Wednesday
+262,B-26035,2018-02-23,Kashmir,Credit Card,North,Jammu and Kashmir,Electronics,Phones,Q1,520,151,3,2018-02,Friday
+263,B-25693,2018-06-18,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Saree,Q2,32,-16,6,2018-06,Monday
+264,B-25703,2018-06-28,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,32,-5,5,2018-06,Thursday
+265,B-25966,2018-01-21,Udaipur,EMI,North,Rajasthan,Electronics,Electronic Games,Q1,510,234,6,2018-01,Sunday
+266,B-26060,2018-03-13,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q1,382,68,3,2018-03,Tuesday
+267,B-25898,2018-12-07,Udaipur,UPI,North,Rajasthan,Clothing,Leggings,Q4,33,13,3,2018-12,Friday
+268,B-25686,2018-06-11,Simla,COD,North,Himachal Pradesh,Clothing,Saree,Q2,381,-13,2,2018-06,Monday
+269,B-26051,2018-03-07,Kolkata,EMI,East,West Bengal,Electronics,Accessories,Q1,490,88,2,2018-03,Wednesday
+270,B-25854,2018-11-08,Pune,COD,West,Maharashtra,Clothing,Saree,Q4,381,144,2,2018-11,Thursday
+271,B-26050,2018-03-06,Jaipur,EMI,North,Rajasthan,Electronics,Phones,Q1,487,143,4,2018-03,Tuesday
+272,B-25961,2018-01-18,Ahmedabad,COD,West,Gujarat,Furniture,Bookcases,Q1,366,84,3,2018-01,Thursday
+273,B-25701,2018-06-26,Indore,UPI,Central,Madhya Pradesh,Clothing,Shirt,Q2,33,-29,3,2018-06,Tuesday
+274,B-25970,2018-01-22,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q1,365,107,3,2018-01,Monday
+275,B-25933,2018-01-04,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q1,207,-100,2,2018-01,Thursday
+276,B-26081,2018-03-22,Chennai,COD,South,Tamil Nadu,Furniture,Bookcases,Q1,359,-338,5,2018-03,Thursday
+277,B-25650,2018-05-06,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q2,351,-47,8,2018-05,Sunday
+278,B-25850,2018-11-05,Goa,EMI,West,Goa,Clothing,Saree,Q4,485,199,4,2018-11,Monday
+279,B-25643,2018-04-29,Kashmir,UPI,North,Jammu and Kashmir,Clothing,Shirt,Q2,37,-23,4,2018-04,Sunday
+280,B-26100,2018-03-31,Indore,Debit Card,Central,Madhya Pradesh,Clothing,T-shirt,Q1,34,10,2,2018-03,Saturday
+281,B-25964,2018-01-20,Pune,COD,West,Maharashtra,Furniture,Chairs,Q1,346,108,3,2018-01,Saturday
+282,B-25676,2018-06-01,Jaipur,COD,North,Rajasthan,Electronics,Electronic Games,Q2,342,-103,4,2018-06,Friday
+283,B-25628,2018-04-24,Patna,Debit Card,East,Bihar,Furniture,Furnishings,Q2,35,-8,2,2018-04,Tuesday
+284,B-25891,2018-12-04,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q4,121,41,4,2018-12,Tuesday
+285,B-25903,2018-12-10,Indore,COD,Central,Madhya Pradesh,Electronics,Phones,Q4,336,57,2,2018-12,Monday
+286,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Furniture,Bookcases,Q4,336,71,3,2018-11,Tuesday
+287,B-26089,2018-03-26,Goa,COD,West,Goa,Clothing,Handkerchief,Q1,27,4,1,2018-03,Monday
+288,B-25996,2018-02-04,Delhi,COD,North,Delhi,Electronics,Phones,Q1,333,50,2,2018-02,Sunday
+289,B-25881,2018-11-25,Mathura,Debit Card,North,Uttar Pradesh,Clothing,Leggings,Q4,36,7,3,2018-11,Sunday
+290,B-25621,2018-04-20,Bhopal,COD,Central,Madhya Pradesh,Electronics,Phones,Q2,333,-15,3,2018-04,Friday
+291,B-25727,2018-07-22,Indore,COD,Central,Madhya Pradesh,Clothing,Trousers,Q3,327,114,4,2018-07,Sunday
+292,B-25843,2018-11-03,Mumbai,UPI,West,Maharashtra,Clothing,Handkerchief,Q4,18,6,3,2018-11,Saturday
+293,B-26050,2018-03-06,Jaipur,COD,North,Rajasthan,Clothing,T-shirt,Q1,325,32,7,2018-03,Tuesday
+294,B-25741,2018-08-03,Indore,EMI,Central,Madhya Pradesh,Electronics,Electronic Games,Q3,482,-6,7,2018-08,Friday
+295,B-25756,2018-08-20,Mumbai,EMI,West,Maharashtra,Electronics,Phones,Q3,465,-33,4,2018-08,Monday
+296,B-25787,2018-09-20,Kashmir,COD,North,Jammu and Kashmir,Clothing,Shirt,Q3,40,-12,3,2018-09,Thursday
+297,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Clothing,Stole,Q2,107,36,6,2018-04,Tuesday
+298,B-25655,2018-05-11,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q2,312,-312,7,2018-05,Friday
+299,B-26096,2018-03-28,Kolkata,EMI,East,West Bengal,Electronics,Phones,Q1,451,25,3,2018-03,Wednesday
+300,B-25962,2018-01-19,Pune,COD,West,Maharashtra,Electronics,Electronic Games,Q1,312,62,1,2018-01,Friday
+301,B-26007,2018-02-09,Kashmir,COD,North,Jammu and Kashmir,Furniture,Bookcases,Q1,311,72,2,2018-02,Friday
+302,B-26088,2018-03-26,Gangtok,UPI,Northeast,Sikkim,Clothing,Handkerchief,Q1,11,5,2,2018-03,Monday
+303,B-25673,2018-05-28,Ahmedabad,Debit Card,West,Gujarat,Clothing,T-shirt,Q2,37,-5,3,2018-05,Monday
+304,B-25664,2018-05-20,Patna,EMI,East,Bihar,Electronics,Phones,Q2,444,-200,4,2018-05,Sunday
+305,B-25642,2018-04-28,Bangalore,Credit Card,South,Karnataka,Clothing,Shirt,Q2,434,26,11,2018-04,Saturday
+306,B-25987,2018-01-31,Delhi,COD,North,Delhi,Clothing,Stole,Q1,299,0,6,2018-01,Wednesday
+307,B-25903,2018-12-10,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,37,17,3,2018-12,Monday
+308,B-25770,2018-09-02,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q3,299,113,2,2018-09,Sunday
+309,B-25840,2018-10-31,Bangalore,COD,South,Karnataka,Furniture,Bookcases,Q4,298,74,2,2018-10,Wednesday
+310,B-25846,2018-11-03,Chandigarh,UPI,North,Punjab,Clothing,Leggings,Q4,94,7,7,2018-11,Saturday
+311,B-25745,2018-08-09,Ahmedabad,COD,West,Gujarat,Clothing,Saree,Q3,296,225,11,2018-08,Thursday
+312,B-26073,2018-03-21,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,37,17,3,2018-03,Wednesday
+313,B-26030,2018-02-21,Pune,COD,West,Maharashtra,Electronics,Printers,Q1,291,93,2,2018-02,Wednesday
+314,B-25678,2018-06-03,Bangalore,COD,South,Karnataka,Electronics,Phones,Q2,327,-39,1,2018-06,Sunday
+315,B-26035,2018-02-23,Kashmir,COD,North,Jammu and Kashmir,Clothing,Saree,Q1,291,119,11,2018-02,Friday
+316,B-25896,2018-12-05,Mumbai,COD,West,Maharashtra,Clothing,Kurti,Q4,287,-66,6,2018-12,Wednesday
+317,B-25989,2018-02-01,Delhi,UPI,North,Delhi,Electronics,Accessories,Q1,42,15,1,2018-02,Thursday
+318,B-26016,2018-02-14,Bangalore,Credit Card,South,Karnataka,Electronics,Electronic Games,Q1,429,61,3,2018-02,Wednesday
+319,B-26009,2018-02-10,Lucknow,COD,North,Uttar Pradesh,Electronics,Printers,Q1,285,128,2,2018-02,Saturday
+320,B-25915,2018-12-19,Amritsar,COD,North,Punjab,Electronics,Electronic Games,Q4,277,3,1,2018-12,Wednesday
+321,B-25845,2018-11-03,Thiruvananthapuram,COD,South,Kerala,Electronics,Phones,Q4,274,-7,4,2018-11,Saturday
+322,B-25645,2018-05-01,Indore,COD,Central,Madhya Pradesh,Electronics,Phones,Q2,273,-87,4,2018-05,Tuesday
+323,B-25803,2018-10-05,Indore,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q4,269,91,1,2018-10,Friday
+324,B-26030,2018-02-21,Pune,COD,West,Maharashtra,Clothing,Skirt,Q1,11,5,1,2018-02,Wednesday
+325,B-25955,2018-01-16,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q1,39,2,2,2018-01,Tuesday
+326,B-26096,2018-03-28,Kolkata,COD,East,West Bengal,Clothing,Trousers,Q1,264,-26,3,2018-03,Wednesday
+327,B-25635,2018-04-26,Kohima,Debit Card,Northeast,Nagaland,Clothing,Handkerchief,Q2,40,16,3,2018-04,Thursday
+328,B-26038,2018-02-24,Patna,Debit Card,East,Bihar,Clothing,T-shirt,Q1,41,19,2,2018-02,Saturday
+329,B-25791,2018-09-24,Thiruvananthapuram,UPI,South,Kerala,Clothing,Saree,Q3,253,-63,2,2018-09,Monday
+330,B-26014,2018-02-13,Jaipur,Credit Card,North,Rajasthan,Furniture,Chairs,Q1,406,97,7,2018-02,Tuesday
+331,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q3,32,7,3,2018-08,Tuesday
+332,B-25962,2018-01-19,Pune,COD,West,Maharashtra,Electronics,Printers,Q1,260,68,2,2018-01,Friday
+333,B-26025,2018-02-19,Gangtok,Debit Card,Northeast,Sikkim,Clothing,Handkerchief,Q1,41,19,5,2018-02,Monday
+334,B-26048,2018-03-04,Pune,Credit Card,West,Maharashtra,Furniture,Chairs,Q1,401,13,6,2018-03,Sunday
+335,B-25635,2018-04-26,Kohima,Credit Card,Northeast,Nagaland,Clothing,Saree,Q2,382,30,3,2018-04,Thursday
+336,B-25981,2018-01-28,Delhi,COD,North,Delhi,Electronics,Phones,Q1,867,251,5,2018-01,Sunday
+337,B-25610,2018-04-09,Patna,Debit Card,East,Bihar,Clothing,Saree,Q2,43,0,3,2018-04,Monday
+338,B-25733,2018-07-28,Mumbai,Debit Card,West,Maharashtra,Clothing,Stole,Q3,43,-43,7,2018-07,Saturday
+339,B-25977,2018-01-27,Surat,COD,West,Gujarat,Clothing,Stole,Q1,74,29,3,2018-01,Saturday
+340,B-25655,2018-05-11,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,44,-26,3,2018-05,Friday
+341,B-25612,2018-04-12,Chandigarh,COD,North,Punjab,Furniture,Chairs,Q2,259,-55,2,2018-04,Thursday
+342,B-25608,2018-04-08,Chennai,COD,South,Tamil Nadu,Clothing,Handkerchief,Q2,257,23,5,2018-04,Sunday
+343,B-25752,2018-08-14,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,76,27,5,2018-08,Tuesday
+344,B-25700,2018-06-25,Mumbai,Debit Card,West,Maharashtra,Clothing,Stole,Q2,44,-32,3,2018-06,Monday
+345,B-25856,2018-11-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,257,3,2,2018-11,Saturday
+346,B-26026,2018-02-19,Goa,COD,West,Goa,Clothing,Handkerchief,Q1,255,76,9,2018-02,Monday
+347,B-25861,2018-11-15,Lucknow,Debit Card,North,Uttar Pradesh,Clothing,Handkerchief,Q4,44,14,3,2018-11,Thursday
+348,B-25673,2018-05-28,Ahmedabad,COD,West,Gujarat,Clothing,Shirt,Q2,45,-2,4,2018-05,Monday
+349,B-25681,2018-06-04,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Saree,Q2,44,-3,1,2018-06,Monday
+350,B-26051,2018-03-07,Kolkata,Credit Card,East,West Bengal,Clothing,Saree,Q1,382,119,2,2018-03,Wednesday
+351,B-25951,2018-01-13,Kolkata,COD,East,West Bengal,Clothing,Trousers,Q1,250,100,3,2018-01,Saturday
+352,B-25799,2018-10-01,Ahmedabad,COD,West,Gujarat,Furniture,Chairs,Q4,45,-15,2,2018-10,Monday
+353,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Furniture,Bookcases,Q1,246,61,2,2018-03,Friday
+354,B-26030,2018-02-21,Pune,COD,West,Maharashtra,Clothing,Stole,Q1,50,25,5,2018-02,Wednesday
+355,B-26054,2018-03-10,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,246,98,5,2018-03,Saturday
+356,B-25696,2018-06-21,Bangalore,Debit Card,South,Karnataka,Clothing,Kurti,Q2,44,99,3,2018-06,Thursday
+357,B-25660,2018-05-16,Bangalore,COD,South,Karnataka,Clothing,Saree,Q2,245,-78,3,2018-05,Wednesday
+358,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,245,30,2,2018-11,Tuesday
+359,B-26045,2018-03-03,Kohima,Credit Card,Northeast,Nagaland,Clothing,Stole,Q1,376,0,7,2018-03,Saturday
+360,B-25850,2018-11-05,Goa,Debit Card,West,Goa,Clothing,T-shirt,Q4,45,1,3,2018-11,Monday
+361,B-25781,2018-09-14,Ahmedabad,Debit Card,West,Gujarat,Clothing,Stole,Q3,45,-28,2,2018-09,Friday
+362,B-25918,2018-12-22,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q4,244,-122,5,2018-12,Saturday
+363,B-25971,2018-01-22,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q1,244,83,2,2018-01,Monday
+364,B-25870,2018-11-20,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Kurti,Q4,10,4,1,2018-11,Tuesday
+365,B-25770,2018-09-02,Indore,Credit Card,Central,Madhya Pradesh,Furniture,Bookcases,Q3,375,180,3,2018-09,Sunday
+366,B-25757,2018-08-21,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Skirt,Q3,46,14,5,2018-08,Tuesday
+367,B-25699,2018-06-24,Lucknow,UPI,North,Uttar Pradesh,Clothing,Stole,Q2,49,-31,2,2018-06,Sunday
+368,B-25776,2018-09-09,Mumbai,Debit Card,West,Maharashtra,Clothing,Kurti,Q3,47,-20,2,2018-09,Sunday
+369,B-25893,2018-12-04,Mathura,Credit Card,North,Uttar Pradesh,Clothing,Stole,Q4,355,-114,7,2018-12,Tuesday
+370,B-25985,2018-01-31,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,32,8,5,2018-01,Wednesday
+371,B-25681,2018-06-04,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q2,243,-14,2,2018-06,Monday
+372,B-26063,2018-03-15,Kohima,COD,Northeast,Nagaland,Electronics,Electronic Games,Q1,241,-77,4,2018-03,Thursday
+373,B-26032,2018-02-22,Jaipur,Debit Card,North,Rajasthan,Clothing,Saree,Q1,47,15,5,2018-02,Thursday
+374,B-26001,2018-02-07,Delhi,Debit Card,North,Delhi,Clothing,Skirt,Q1,50,-10,6,2018-02,Wednesday
+375,B-26056,2018-03-10,Patna,COD,East,Bihar,Clothing,Handkerchief,Q1,15,6,2,2018-03,Saturday
+376,B-25850,2018-11-05,Goa,COD,West,Goa,Clothing,Stole,Q4,148,24,3,2018-11,Monday
+377,B-25767,2018-08-31,Kolkata,UPI,East,West Bengal,Electronics,Electronic Games,Q3,299,-28,3,2018-08,Friday
+378,B-25693,2018-06-18,Bhopal,UPI,Central,Madhya Pradesh,Electronics,Phones,Q2,68,-30,1,2018-06,Monday
+379,B-25850,2018-11-05,Goa,Debit Card,West,Goa,Clothing,Leggings,Q4,52,18,5,2018-11,Monday
+380,B-25796,2018-09-24,Mumbai,COD,West,Maharashtra,Furniture,Chairs,Q3,239,-162,5,2018-09,Monday
+381,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Clothing,Skirt,Q1,27,6,3,2018-03,Friday
+382,B-25650,2018-05-06,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,238,20,2,2018-05,Sunday
+383,B-25961,2018-01-18,Ahmedabad,COD,West,Gujarat,Clothing,Shirt,Q1,48,16,3,2018-01,Thursday
+384,B-26023,2018-02-19,Chandigarh,UPI,North,Haryana,Clothing,Stole,Q1,66,22,3,2018-02,Monday
+385,B-25809,2018-10-09,Thiruvananthapuram,Debit Card,South,Kerala,Clothing,Handkerchief,Q4,53,24,1,2018-10,Tuesday
+386,B-25621,2018-04-20,Bhopal,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q2,233,-10,5,2018-04,Friday
+387,B-25854,2018-11-08,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q4,53,-2,3,2018-11,Thursday
+388,B-26057,2018-03-10,Thiruvananthapuram,Debit Card,South,Kerala,Clothing,T-shirt,Q1,54,8,4,2018-03,Saturday
+389,B-25688,2018-06-11,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Saree,Q2,352,-345,5,2018-06,Monday
+390,B-25885,2018-11-28,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Stole,Q4,349,0,7,2018-11,Wednesday
+391,B-25753,2018-08-17,Lucknow,Credit Card,North,Uttar Pradesh,Clothing,Trousers,Q3,341,-85,6,2018-08,Friday
+392,B-25981,2018-01-28,Delhi,Debit Card,North,Delhi,Clothing,Saree,Q1,54,12,3,2018-01,Sunday
+393,B-26055,2018-03-10,Mathura,UPI,North,Uttar Pradesh,Clothing,Shirt,Q1,57,7,2,2018-03,Saturday
+394,B-25714,2018-07-09,Bangalore,Credit Card,South,Karnataka,Clothing,Shirt,Q3,340,20,7,2018-07,Monday
+395,B-26055,2018-03-10,Mathura,COD,North,Uttar Pradesh,Clothing,Stole,Q1,227,48,5,2018-03,Saturday
+396,B-25989,2018-02-01,Delhi,Credit Card,North,Delhi,Furniture,Bookcases,Q1,330,81,1,2018-02,Thursday
+397,B-25710,2018-07-05,Pune,UPI,West,Maharashtra,Furniture,Furnishings,Q3,216,-38,6,2018-07,Thursday
+398,B-25773,2018-09-06,Thiruvananthapuram,COD,South,Kerala,Furniture,Chairs,Q3,224,-143,3,2018-09,Thursday
+399,B-25661,2018-05-17,Kashmir,Debit Card,North,Jammu and Kashmir,Furniture,Chairs,Q2,55,-33,2,2018-05,Thursday
+400,B-26021,2018-02-17,Thiruvananthapuram,UPI,South,Kerala,Clothing,Stole,Q1,49,21,1,2018-02,Saturday
+401,B-26057,2018-03-10,Thiruvananthapuram,COD,South,Kerala,Clothing,Trousers,Q1,224,87,3,2018-03,Saturday
+402,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Furniture,Bookcases,Q4,223,27,2,2018-11,Tuesday
+403,B-25857,2018-11-10,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Accessories,Q4,324,39,8,2018-11,Saturday
+404,B-25656,2018-05-11,Pune,Debit Card,West,Maharashtra,Clothing,Handkerchief,Q2,56,18,2,2018-05,Friday
+405,B-25999,2018-02-05,Delhi,COD,North,Delhi,Clothing,Shirt,Q1,223,62,7,2018-02,Monday
+406,B-25856,2018-11-10,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,10,2,2,2018-11,Saturday
+407,B-25926,2018-12-30,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Leggings,Q4,57,6,5,2018-12,Sunday
+408,B-25728,2018-07-22,Pune,Credit Card,West,Maharashtra,Clothing,Saree,Q3,322,-113,4,2018-07,Sunday
+409,B-26076,2018-03-21,Bhopal,COD,Central,Madhya Pradesh,Clothing,Saree,Q1,219,4,2,2018-03,Wednesday
+410,B-25913,2018-12-17,Delhi,UPI,North,Delhi,Clothing,Stole,Q4,103,21,7,2018-12,Monday
+411,B-25703,2018-06-28,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,47,-27,4,2018-06,Thursday
+412,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,219,0,1,2018-11,Tuesday
+413,B-25727,2018-07-22,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Leggings,Q3,57,-48,6,2018-07,Sunday
+414,B-26020,2018-02-16,Patna,Credit Card,East,Bihar,Electronics,Accessories,Q1,319,102,6,2018-02,Friday
+415,B-26003,2018-02-08,Bhopal,Credit Card,Central,Madhya Pradesh,Furniture,Chairs,Q1,315,-8,3,2018-02,Thursday
+416,B-25925,2018-12-29,Mumbai,Credit Card,West,Maharashtra,Electronics,Electronic Games,Q4,314,-41,3,2018-12,Saturday
+417,B-26087,2018-03-26,Simla,EMI,North,Himachal Pradesh,Electronics,Electronic Games,Q1,311,40,1,2018-03,Monday
+418,B-25810,2018-10-10,Chandigarh,EMI,North,Punjab,Electronics,Accessories,Q4,307,74,3,2018-10,Wednesday
+419,B-25858,2018-11-13,Mumbai,EMI,West,Maharashtra,Electronics,Accessories,Q4,294,109,7,2018-11,Tuesday
+420,B-25861,2018-11-15,Lucknow,COD,North,Uttar Pradesh,Electronics,Electronic Games,Q4,216,-83,3,2018-11,Thursday
+421,B-25661,2018-05-17,Kashmir,Debit Card,North,Jammu and Kashmir,Furniture,Chairs,Q2,58,-42,2,2018-05,Thursday
+422,B-25943,2018-01-09,Ahmedabad,UPI,West,Gujarat,Clothing,Stole,Q1,48,20,4,2018-01,Tuesday
+423,B-25955,2018-01-16,Pune,UPI,West,Maharashtra,Clothing,T-shirt,Q1,54,14,3,2018-01,Tuesday
+424,B-26051,2018-03-07,Kolkata,COD,East,West Bengal,Clothing,Stole,Q1,216,50,4,2018-03,Wednesday
+425,B-25999,2018-02-05,Delhi,COD,North,Delhi,Clothing,Saree,Q1,215,-30,2,2018-02,Monday
+426,B-26083,2018-03-24,Patna,COD,East,Bihar,Clothing,Leggings,Q1,43,8,3,2018-03,Saturday
+427,B-25950,2018-01-13,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q1,136,-33,5,2018-01,Saturday
+428,B-25625,2018-04-23,Kashmir,Debit Card,North,Jammu and Kashmir,Clothing,Leggings,Q2,59,-30,3,2018-04,Monday
+429,B-26055,2018-03-10,Mathura,COD,North,Uttar Pradesh,Clothing,Shirt,Q1,213,4,14,2018-03,Saturday
+430,B-26023,2018-02-19,Chandigarh,Debit Card,North,Haryana,Clothing,Stole,Q1,59,21,2,2018-02,Monday
+431,B-26010,2018-02-11,Patna,COD,East,Bihar,Clothing,T-shirt,Q1,55,3,3,2018-02,Sunday
+432,B-25955,2018-01-16,Pune,EMI,West,Maharashtra,Clothing,T-shirt,Q1,294,62,9,2018-01,Tuesday
+433,B-25900,2018-12-09,Amritsar,COD,North,Punjab,Electronics,Phones,Q4,210,62,2,2018-12,Sunday
+434,B-26089,2018-03-26,Goa,Debit Card,West,Goa,Clothing,Kurti,Q1,59,24,6,2018-03,Monday
+435,B-25655,2018-05-11,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,396,-31,9,2018-05,Friday
+436,B-25979,2018-01-27,Indore,EMI,Central,Madhya Pradesh,Furniture,Bookcases,Q1,284,45,2,2018-01,Saturday
+437,B-26002,2018-02-08,Delhi,EMI,North,Delhi,Clothing,Saree,Q1,276,52,5,2018-02,Thursday
+438,B-25635,2018-04-26,Kohima,UPI,Northeast,Nagaland,Clothing,Skirt,Q2,23,2,2,2018-04,Thursday
+439,B-26084,2018-03-25,Thiruvananthapuram,COD,South,Kerala,Electronics,Electronic Games,Q1,209,-63,4,2018-03,Sunday
+440,B-25998,2018-02-04,Udaipur,COD,North,Rajasthan,Furniture,Furnishings,Q1,50,-28,5,2018-02,Sunday
+441,B-25872,2018-11-22,Mumbai,COD,West,Maharashtra,Clothing,Shirt,Q4,57,27,2,2018-11,Thursday
+442,B-25795,2018-09-24,Gangtok,EMI,Northeast,Sikkim,Electronics,Phones,Q3,276,-21,2,2018-09,Monday
+443,B-25902,2018-12-10,Mumbai,UPI,West,Maharashtra,Furniture,Bookcases,Q4,268,6,2,2018-12,Monday
+444,B-25650,2018-05-06,Mumbai,EMI,West,Maharashtra,Clothing,Trousers,Q2,269,111,3,2018-05,Sunday
+445,B-25957,2018-01-18,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q1,209,2,1,2018-01,Thursday
+446,B-25793,2018-09-24,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,60,-12,4,2018-09,Monday
+447,B-25654,2018-05-10,Mumbai,EMI,West,Maharashtra,Electronics,Electronic Games,Q2,269,-86,2,2018-05,Thursday
+448,B-25750,2018-08-14,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q3,208,-25,2,2018-08,Tuesday
+449,B-25835,2018-10-29,Ahmedabad,UPI,West,Gujarat,Clothing,Leggings,Q4,27,2,2,2018-10,Monday
+450,B-25652,2018-05-08,Goa,COD,West,Goa,Clothing,Saree,Q2,206,-206,3,2018-05,Tuesday
+451,B-26018,2018-02-14,Chennai,Debit Card,South,Tamil Nadu,Clothing,Handkerchief,Q1,61,8,4,2018-02,Wednesday
+452,B-25750,2018-08-14,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q3,212,-24,2,2018-08,Tuesday
+453,B-25840,2018-10-31,Bangalore,EMI,South,Karnataka,Clothing,Saree,Q4,262,64,6,2018-10,Wednesday
+454,B-25756,2018-08-20,Mumbai,COD,West,Maharashtra,Furniture,Bookcases,Q3,204,276,3,2018-08,Monday
+455,B-25777,2018-09-10,Indore,UPI,Central,Madhya Pradesh,Clothing,T-shirt,Q3,59,-46,7,2018-09,Monday
+456,B-25750,2018-08-14,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q3,199,-18,2,2018-08,Tuesday
+457,B-25823,2018-10-18,Mumbai,UPI,West,Maharashtra,Electronics,Accessories,Q4,59,6,1,2018-10,Thursday
+458,B-26096,2018-03-28,Kolkata,UPI,East,West Bengal,Clothing,Leggings,Q1,45,9,3,2018-03,Wednesday
+459,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,211,19,8,2018-08,Tuesday
+460,B-25698,2018-06-23,Chennai,Debit Card,South,Tamil Nadu,Electronics,Phones,Q2,65,-16,2,2018-06,Saturday
+461,B-25710,2018-07-05,Pune,UPI,West,Maharashtra,Clothing,Skirt,Q3,25,0,4,2018-07,Thursday
+462,B-25994,2018-02-03,Delhi,COD,North,Delhi,Electronics,Phones,Q1,196,-7,5,2018-02,Saturday
+463,B-25950,2018-01-13,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Shirt,Q1,261,13,6,2018-01,Saturday
+464,B-25653,2018-05-08,Kohima,COD,Northeast,Nagaland,Electronics,Phones,Q2,195,-117,5,2018-05,Tuesday
+465,B-25785,2018-09-15,Kolkata,COD,East,West Bengal,Clothing,Saree,Q3,192,-146,3,2018-09,Saturday
+466,B-25863,2018-11-15,Thiruvananthapuram,COD,South,Kerala,Clothing,Stole,Q4,189,87,7,2018-11,Thursday
+467,B-25959,2018-01-18,Indore,UPI,Central,Madhya Pradesh,Clothing,Kurti,Q1,32,2,2,2018-01,Thursday
+468,B-25991,2018-02-03,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q1,188,13,7,2018-02,Saturday
+469,B-25680,2018-06-04,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,73,-25,3,2018-06,Monday
+470,B-25910,2018-12-14,Delhi,Credit Card,North,Delhi,Clothing,Handkerchief,Q4,259,47,5,2018-12,Friday
+471,B-25737,2018-08-01,Indore,COD,Central,Madhya Pradesh,Clothing,Trousers,Q3,187,-15,3,2018-08,Wednesday
+472,B-25853,2018-11-08,Ahmedabad,UPI,West,Gujarat,Clothing,Handkerchief,Q4,26,11,2,2018-11,Thursday
+473,B-26097,2018-03-28,Bangalore,COD,South,Karnataka,Furniture,Chairs,Q1,185,-26,6,2018-03,Wednesday
+474,B-25875,2018-11-24,Prayagraj,Credit Card,North,Uttar Pradesh,Clothing,Saree,Q4,248,8,2,2018-11,Saturday
+475,B-26031,2018-02-22,Bhopal,Debit Card,Central,Madhya Pradesh,Clothing,Leggings,Q1,67,9,4,2018-02,Thursday
+476,B-25773,2018-09-06,Thiruvananthapuram,Credit Card,South,Kerala,Furniture,Chairs,Q3,248,-70,3,2018-09,Thursday
+477,B-25840,2018-10-31,Bangalore,Credit Card,South,Karnataka,Furniture,Bookcases,Q4,246,61,2,2018-10,Wednesday
+478,B-25908,2018-12-12,Delhi,COD,North,Delhi,Clothing,Kurti,Q4,179,-25,5,2018-12,Wednesday
+479,B-26041,2018-02-27,Chandigarh,COD,North,Haryana,Furniture,Furnishings,Q1,176,-28,5,2018-02,Tuesday
+480,B-26010,2018-02-11,Patna,COD,East,Bihar,Furniture,Furnishings,Q1,176,-13,5,2018-02,Sunday
+481,B-25640,2018-04-27,Jaipur,Debit Card,North,Rajasthan,Clothing,Trousers,Q2,68,-62,2,2018-04,Friday
+482,B-25794,2018-09-24,Simla,COD,North,Himachal Pradesh,Electronics,Accessories,Q3,176,37,6,2018-09,Monday
+483,B-25987,2018-01-31,Delhi,UPI,North,Delhi,Clothing,Handkerchief,Q1,88,11,7,2018-01,Wednesday
+484,B-25615,2018-04-15,Gangtok,Debit Card,Northeast,Sikkim,Clothing,Handkerchief,Q2,68,20,5,2018-04,Sunday
+485,B-25997,2018-02-04,Pune,Credit Card,West,Maharashtra,Electronics,Electronic Games,Q1,231,99,2,2018-02,Sunday
+486,B-25981,2018-01-28,Delhi,UPI,North,Delhi,Clothing,T-shirt,Q1,62,8,2,2018-01,Sunday
+487,B-25791,2018-09-24,Thiruvananthapuram,COD,South,Kerala,Clothing,Saree,Q3,175,77,3,2018-09,Monday
+488,B-25986,2018-01-31,Udaipur,Debit Card,North,Rajasthan,Clothing,Leggings,Q1,71,4,5,2018-01,Wednesday
+489,B-25652,2018-05-08,Goa,COD,West,Goa,Electronics,Accessories,Q2,174,-70,3,2018-05,Tuesday
+490,B-25952,2018-01-13,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q1,173,69,3,2018-01,Saturday
+491,B-25898,2018-12-07,Udaipur,COD,North,Rajasthan,Electronics,Electronic Games,Q4,171,2,2,2018-12,Friday
+492,B-25785,2018-09-15,Kolkata,COD,East,West Bengal,Clothing,Saree,Q3,268,-25,3,2018-09,Saturday
+493,B-25990,2018-02-02,Delhi,Debit Card,North,Delhi,Clothing,Saree,Q1,71,32,3,2018-02,Friday
+494,B-26091,2018-03-27,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Handkerchief,Q1,29,10,4,2018-03,Tuesday
+495,B-25604,2018-04-03,Jaipur,UPI,North,Rajasthan,Clothing,T-shirt,Q2,65,17,2,2018-04,Tuesday
+496,B-25754,2018-08-18,Patna,Debit Card,East,Bihar,Clothing,Kurti,Q3,72,-46,7,2018-08,Saturday
+497,B-25724,2018-07-19,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q3,168,-51,2,2018-07,Thursday
+498,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,165,30,3,2018-08,Tuesday
+499,B-25767,2018-08-31,Kolkata,Debit Card,East,West Bengal,Electronics,Accessories,Q3,74,-59,2,2018-08,Friday
+500,B-25886,2018-11-28,Udaipur,UPI,North,Rajasthan,Clothing,Stole,Q4,89,17,2,2018-11,Wednesday
+501,B-25621,2018-04-20,Bhopal,Credit Card,Central,Madhya Pradesh,Electronics,Electronic Games,Q2,228,63,3,2018-04,Friday
+502,B-25967,2018-01-21,Prayagraj,COD,North,Uttar Pradesh,Furniture,Furnishings,Q1,119,-24,4,2018-01,Sunday
+503,B-25691,2018-06-16,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q2,75,-25,3,2018-06,Saturday
+504,B-25953,2018-01-14,Hyderabad,UPI,South,Andhra Pradesh,Clothing,T-shirt,Q1,67,20,4,2018-01,Sunday
+505,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,Leggings,Q2,7,0,1,2018-05,Monday
+506,B-25828,2018-10-24,Chandigarh,Credit Card,North,Punjab,Clothing,Saree,Q4,222,35,5,2018-10,Wednesday
+507,B-25628,2018-04-24,Patna,Credit Card,East,Bihar,Clothing,Saree,Q2,219,-9,4,2018-04,Tuesday
+508,B-25703,2018-06-28,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q2,42,-23,2,2018-06,Thursday
+509,B-25929,2018-01-02,Thiruvananthapuram,Credit Card,South,Kerala,Furniture,Chairs,Q1,216,-135,3,2018-01,Tuesday
+510,B-25748,2018-08-12,Jaipur,COD,North,Rajasthan,Electronics,Electronic Games,Q3,47,-21,2,2018-08,Sunday
+511,B-25610,2018-04-09,Patna,UPI,East,Bihar,Electronics,Accessories,Q2,68,-55,5,2018-04,Monday
+512,B-25903,2018-12-10,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Shirt,Q4,74,33,2,2018-12,Monday
+513,B-25878,2018-11-24,Mumbai,COD,West,Maharashtra,Furniture,Furnishings,Q4,165,46,3,2018-11,Saturday
+514,B-26056,2018-03-10,Patna,UPI,East,Bihar,Clothing,Handkerchief,Q1,101,11,2,2018-03,Saturday
+515,B-26004,2018-02-08,Jaipur,COD,North,Rajasthan,Electronics,Electronic Games,Q1,162,73,2,2018-02,Thursday
+516,B-25699,2018-06-24,Lucknow,UPI,North,Uttar Pradesh,Furniture,Furnishings,Q2,20,-22,1,2018-06,Sunday
+517,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Clothing,Stole,Q1,162,55,3,2018-03,Friday
+518,B-25654,2018-05-10,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q2,229,-23,2,2018-05,Thursday
+519,B-25954,2018-01-14,Ahmedabad,COD,West,Gujarat,Clothing,Leggings,Q1,27,0,2,2018-01,Sunday
+520,B-25910,2018-12-14,Delhi,UPI,North,Delhi,Clothing,Trousers,Q4,685,7,7,2018-12,Friday
+521,B-26064,2018-03-16,Mumbai,Debit Card,West,Maharashtra,Clothing,Leggings,Q1,75,2,5,2018-03,Friday
+522,B-25983,2018-01-30,Delhi,COD,North,Delhi,Furniture,Furnishings,Q1,161,-229,8,2018-01,Tuesday
+523,B-26002,2018-02-08,Delhi,COD,North,Delhi,Clothing,T-shirt,Q1,71,19,3,2018-02,Thursday
+524,B-25650,2018-05-06,Mumbai,Credit Card,West,Maharashtra,Clothing,Saree,Q2,211,-105,2,2018-05,Sunday
+525,B-26043,2018-03-01,Gangtok,Debit Card,Northeast,Sikkim,Clothing,Handkerchief,Q1,79,5,6,2018-03,Thursday
+526,B-25657,2018-05-13,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Saree,Q2,32,-22,5,2018-05,Sunday
+527,B-25838,2018-10-29,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,161,40,3,2018-10,Monday
+528,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q2,159,4,1,2018-05,Monday
+529,B-25808,2018-10-08,Patna,Credit Card,East,Bihar,Clothing,Handkerchief,Q4,210,-50,4,2018-10,Monday
+530,B-25973,2018-01-24,Mathura,Debit Card,North,Uttar Pradesh,Clothing,Shirt,Q1,79,39,2,2018-01,Wednesday
+531,B-25698,2018-06-23,Chennai,Credit Card,South,Tamil Nadu,Clothing,Saree,Q2,207,153,3,2018-06,Saturday
+532,B-25818,2018-10-14,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q4,36,0,4,2018-10,Sunday
+533,B-26061,2018-03-14,Indore,Credit Card,Central,Madhya Pradesh,Electronics,Printers,Q1,206,12,1,2018-03,Wednesday
+534,B-25878,2018-11-24,Mumbai,COD,West,Maharashtra,Clothing,Leggings,Q4,46,0,4,2018-11,Saturday
+535,B-26054,2018-03-10,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q1,156,23,3,2018-03,Saturday
+536,B-25809,2018-10-09,Thiruvananthapuram,COD,South,Kerala,Clothing,Handkerchief,Q4,154,54,3,2018-10,Tuesday
+537,B-26042,2018-02-28,Simla,UPI,North,Himachal Pradesh,Clothing,Stole,Q1,36,15,3,2018-02,Wednesday
+538,B-26008,2018-02-09,Chennai,Credit Card,South,Tamil Nadu,Clothing,Handkerchief,Q1,206,51,4,2018-02,Friday
+539,B-25927,2018-12-31,Lucknow,Credit Card,North,Uttar Pradesh,Electronics,Electronic Games,Q4,200,7,4,2018-12,Monday
+540,B-26008,2018-02-09,Chennai,Credit Card,South,Tamil Nadu,Clothing,Saree,Q1,199,-1,1,2018-02,Friday
+541,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Clothing,T-shirt,Q3,154,22,7,2018-08,Friday
+542,B-25948,2018-01-13,Pune,COD,West,Maharashtra,Furniture,Furnishings,Q1,152,23,3,2018-01,Saturday
+543,B-26094,2018-03-27,Bhopal,COD,Central,Madhya Pradesh,Clothing,Stole,Q1,152,50,6,2018-03,Tuesday
+544,B-25654,2018-05-10,Mumbai,UPI,West,Maharashtra,Furniture,Furnishings,Q2,122,-21,3,2018-05,Thursday
+545,B-25854,2018-11-08,Pune,COD,West,Maharashtra,Clothing,Stole,Q4,149,48,6,2018-11,Thursday
+546,B-25623,2018-04-22,Kolkata,COD,East,West Bengal,Clothing,Saree,Q2,149,-87,4,2018-04,Sunday
+547,B-25985,2018-01-31,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Kurti,Q1,197,20,4,2018-01,Wednesday
+548,B-25723,2018-07-18,Mumbai,COD,West,Maharashtra,Electronics,Electronic Games,Q3,76,-54,3,2018-07,Wednesday
+549,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Electronics,Electronic Games,Q3,221,-15,2,2018-08,Tuesday
+550,B-26050,2018-03-06,Jaipur,Debit Card,North,Rajasthan,Clothing,Saree,Q1,79,32,3,2018-03,Tuesday
+551,B-25800,2018-10-01,Pune,UPI,West,Maharashtra,Clothing,Handkerchief,Q4,45,12,7,2018-10,Monday
+552,B-25673,2018-05-28,Ahmedabad,COD,West,Gujarat,Clothing,Saree,Q2,149,-1,1,2018-05,Monday
+553,B-26002,2018-02-08,Delhi,Debit Card,North,Delhi,Clothing,Stole,Q1,80,22,3,2018-02,Thursday
+554,B-26009,2018-02-10,Lucknow,Credit Card,North,Uttar Pradesh,Clothing,Shirt,Q1,195,12,9,2018-02,Saturday
+555,B-25754,2018-08-18,Patna,UPI,East,Bihar,Clothing,Skirt,Q3,19,0,3,2018-08,Saturday
+556,B-25953,2018-01-14,Hyderabad,Debit Card,South,Andhra Pradesh,Clothing,Stole,Q1,81,41,3,2018-01,Sunday
+557,B-26039,2018-02-25,Thiruvananthapuram,Debit Card,South,Kerala,Clothing,Shirt,Q1,83,34,5,2018-02,Sunday
+558,B-26001,2018-02-07,Delhi,COD,North,Delhi,Furniture,Furnishings,Q1,149,17,4,2018-02,Wednesday
+559,B-25620,2018-04-20,Pune,Credit Card,West,Maharashtra,Electronics,Printers,Q2,193,46,1,2018-04,Friday
+560,B-26051,2018-03-07,Kolkata,Debit Card,East,West Bengal,Clothing,Handkerchief,Q1,85,24,10,2018-03,Wednesday
+561,B-25673,2018-05-28,Ahmedabad,UPI,West,Gujarat,Clothing,Saree,Q2,44,-17,5,2018-05,Monday
+562,B-25721,2018-07-16,Chandigarh,COD,North,Haryana,Electronics,Phones,Q3,149,-40,2,2018-07,Monday
+563,B-25764,2018-08-28,Pune,COD,West,Maharashtra,Clothing,Kurti,Q3,26,0,2,2018-08,Tuesday
+564,B-25645,2018-05-01,Indore,Debit Card,Central,Madhya Pradesh,Clothing,T-shirt,Q2,86,0,4,2018-05,Tuesday
+565,B-26066,2018-03-16,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q1,86,22,2,2018-03,Friday
+566,B-26003,2018-02-08,Bhopal,COD,Central,Madhya Pradesh,Clothing,T-shirt,Q1,79,16,3,2018-02,Thursday
+567,B-25712,2018-07-07,Jaipur,Credit Card,North,Rajasthan,Electronics,Phones,Q3,193,-275,3,2018-07,Saturday
+568,B-25796,2018-09-24,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q3,148,0,3,2018-09,Monday
+569,B-25738,2018-08-02,Chandigarh,UPI,North,Punjab,Furniture,Furnishings,Q3,70,-14,2,2018-08,Thursday
+570,B-25771,2018-09-02,Lucknow,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q3,148,59,3,2018-09,Sunday
+571,B-25950,2018-01-13,Indore,Credit Card,Central,Madhya Pradesh,Furniture,Furnishings,Q1,190,19,9,2018-01,Saturday
+572,B-26038,2018-02-24,Patna,COD,East,Bihar,Clothing,Stole,Q1,52,14,2,2018-02,Saturday
+573,B-26004,2018-02-08,Jaipur,COD,North,Rajasthan,Clothing,Saree,Q1,147,44,3,2018-02,Thursday
+574,B-25896,2018-12-05,Mumbai,Credit Card,West,Maharashtra,Clothing,T-shirt,Q4,190,68,8,2018-12,Wednesday
+575,B-25601,2018-04-01,Ahmedabad,UPI,West,Gujarat,Electronics,Electronic Games,Q2,80,-56,4,2018-04,Sunday
+576,B-25952,2018-01-13,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q1,147,48,3,2018-01,Saturday
+577,B-25873,2018-11-23,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,66,12,3,2018-11,Friday
+578,B-25844,2018-11-03,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Saree,Q4,86,8,2,2018-11,Saturday
+579,B-26054,2018-03-10,Mumbai,Debit Card,West,Maharashtra,Clothing,Shirt,Q1,88,19,2,2018-03,Saturday
+580,B-25953,2018-01-14,Hyderabad,Credit Card,South,Andhra Pradesh,Electronics,Electronic Games,Q1,188,-193,2,2018-01,Sunday
+581,B-25951,2018-01-13,Kolkata,UPI,East,West Bengal,Clothing,Stole,Q1,89,29,2,2018-01,Saturday
+582,B-26065,2018-03-16,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q1,146,19,5,2018-03,Friday
+583,B-26033,2018-02-22,Kolkata,COD,East,West Bengal,Furniture,Bookcases,Q1,143,32,1,2018-02,Thursday
+584,B-25781,2018-09-14,Ahmedabad,COD,West,Gujarat,Clothing,Kurti,Q3,25,-1,4,2018-09,Friday
+585,B-26043,2018-03-01,Gangtok,UPI,Northeast,Sikkim,Clothing,Skirt,Q1,30,12,3,2018-03,Thursday
+586,B-25787,2018-09-20,Kashmir,COD,North,Jammu and Kashmir,Furniture,Furnishings,Q3,140,-58,4,2018-09,Thursday
+587,B-25664,2018-05-20,Patna,UPI,East,Bihar,Furniture,Bookcases,Q2,83,-48,1,2018-05,Sunday
+588,B-25825,2018-10-21,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q4,140,6,5,2018-10,Sunday
+589,B-25818,2018-10-14,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,28,14,4,2018-10,Sunday
+590,B-25765,2018-08-29,Bhopal,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,139,14,3,2018-08,Wednesday
+591,B-25853,2018-11-08,Ahmedabad,UPI,West,Gujarat,Clothing,Handkerchief,Q4,30,14,3,2018-11,Thursday
+592,B-26030,2018-02-21,Pune,UPI,West,Maharashtra,Clothing,Shirt,Q1,89,36,3,2018-02,Wednesday
+593,B-25730,2018-07-22,Jaipur,Credit Card,North,Rajasthan,Electronics,Accessories,Q3,187,30,4,2018-07,Sunday
+594,B-26054,2018-03-10,Mumbai,COD,West,Maharashtra,Electronics,Accessories,Q1,139,21,3,2018-03,Saturday
+595,B-25773,2018-09-06,Thiruvananthapuram,UPI,South,Kerala,Clothing,Saree,Q3,437,-14,2,2018-09,Thursday
+596,B-25717,2018-07-12,Lucknow,COD,North,Uttar Pradesh,Clothing,Saree,Q3,138,-3,5,2018-07,Thursday
+597,B-26010,2018-02-11,Patna,UPI,East,Bihar,Clothing,Shirt,Q1,85,13,2,2018-02,Sunday
+598,B-25893,2018-12-04,Mathura,UPI,North,Uttar Pradesh,Clothing,Stole,Q4,83,12,3,2018-12,Tuesday
+599,B-26076,2018-03-21,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Stole,Q1,91,22,2,2018-03,Wednesday
+600,B-25803,2018-10-05,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q4,137,5,5,2018-10,Friday
+601,B-25709,2018-07-01,Indore,UPI,Central,Madhya Pradesh,Clothing,Saree,Q3,33,-12,7,2018-07,Sunday
+602,B-25755,2018-08-19,Thiruvananthapuram,COD,South,Kerala,Furniture,Chairs,Q3,134,-34,2,2018-08,Sunday
+603,B-25684,2018-06-09,Mumbai,COD,West,Maharashtra,Furniture,Chairs,Q2,134,42,2,2018-06,Saturday
+604,B-25739,2018-08-03,Chandigarh,COD,North,Haryana,Furniture,Chairs,Q3,133,-56,2,2018-08,Friday
+605,B-26081,2018-03-22,Chennai,UPI,South,Tamil Nadu,Clothing,Saree,Q1,93,-84,3,2018-03,Thursday
+606,B-25662,2018-05-17,Mumbai,UPI,West,Maharashtra,Electronics,Electronic Games,Q2,86,-21,1,2018-05,Thursday
+607,B-25845,2018-11-03,Thiruvananthapuram,COD,South,Kerala,Clothing,Stole,Q4,132,54,5,2018-11,Saturday
+608,B-26085,2018-03-26,Chandigarh,COD,North,Punjab,Clothing,Saree,Q1,132,-10,3,2018-03,Monday
+609,B-25745,2018-08-09,Ahmedabad,COD,West,Gujarat,Furniture,Furnishings,Q3,132,-79,5,2018-08,Thursday
+610,B-25999,2018-02-05,Delhi,UPI,North,Delhi,Clothing,Stole,Q1,93,-65,4,2018-02,Monday
+611,B-26082,2018-03-23,Lucknow,UPI,North,Uttar Pradesh,Clothing,Stole,Q1,95,5,2,2018-03,Friday
+612,B-26097,2018-03-28,Bangalore,UPI,South,Karnataka,Clothing,Handkerchief,Q1,97,12,2,2018-03,Wednesday
+613,B-25731,2018-07-26,Kolkata,COD,East,West Bengal,Furniture,Furnishings,Q3,131,-154,8,2018-07,Thursday
+614,B-25625,2018-04-23,Kashmir,UPI,North,Jammu and Kashmir,Clothing,Handkerchief,Q2,97,29,2,2018-04,Monday
+615,B-25853,2018-11-08,Ahmedabad,COD,West,Gujarat,Clothing,Saree,Q4,128,4,3,2018-11,Thursday
+616,B-25703,2018-06-28,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Shirt,Q2,186,241,9,2018-06,Thursday
+617,B-26003,2018-02-08,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,128,47,4,2018-02,Thursday
+618,B-25803,2018-10-05,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Stole,Q4,185,48,4,2018-10,Friday
+619,B-25719,2018-07-12,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,29,10,2,2018-07,Thursday
+620,B-25883,2018-11-27,Surat,COD,West,Gujarat,Furniture,Furnishings,Q4,127,29,3,2018-11,Tuesday
+621,B-25891,2018-12-04,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,97,36,7,2018-12,Tuesday
+622,B-25821,2018-10-16,Kolkata,COD,East,West Bengal,Electronics,Accessories,Q4,125,0,3,2018-10,Tuesday
+623,B-25646,2018-05-01,Patna,COD,East,Bihar,Clothing,Saree,Q2,299,-8,2,2018-05,Tuesday
+624,B-25874,2018-11-24,Udaipur,COD,North,Rajasthan,Clothing,T-shirt,Q4,124,54,5,2018-11,Saturday
+625,B-25717,2018-07-12,Lucknow,COD,North,Uttar Pradesh,Clothing,Shirt,Q3,90,17,3,2018-07,Thursday
+626,B-26073,2018-03-21,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,122,11,4,2018-03,Wednesday
+627,B-25800,2018-10-01,Pune,COD,West,Maharashtra,Electronics,Accessories,Q4,122,-66,9,2018-10,Monday
+628,B-25991,2018-02-03,Indore,UPI,Central,Madhya Pradesh,Furniture,Chairs,Q1,90,30,2,2018-02,Saturday
+629,B-25638,2018-04-26,Pune,Credit Card,West,Maharashtra,Furniture,Bookcases,Q2,182,-11,3,2018-04,Thursday
+630,B-26021,2018-02-17,Thiruvananthapuram,COD,South,Kerala,Furniture,Furnishings,Q1,122,59,7,2018-02,Saturday
+631,B-25882,2018-11-26,Amritsar,COD,North,Punjab,Clothing,Stole,Q4,121,19,4,2018-11,Monday
+632,B-26053,2018-03-09,Kashmir,COD,North,Jammu and Kashmir,Furniture,Chairs,Q1,120,1,1,2018-03,Friday
+633,B-25951,2018-01-13,Kolkata,COD,East,West Bengal,Clothing,Stole,Q1,120,23,5,2018-01,Saturday
+634,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Clothing,T-shirt,Q3,34,-11,5,2018-08,Tuesday
+635,B-25777,2018-09-10,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q3,117,17,6,2018-09,Monday
+636,B-26040,2018-02-26,Chandigarh,COD,North,Punjab,Clothing,Stole,Q1,38,9,2,2018-02,Monday
+637,B-25696,2018-06-21,Bangalore,COD,South,Karnataka,Electronics,Phones,Q2,117,-6,3,2018-06,Thursday
+638,B-25977,2018-01-27,Surat,Credit Card,West,Gujarat,Clothing,T-shirt,Q1,180,54,4,2018-01,Saturday
+639,B-25743,2018-08-07,Kohima,UPI,Northeast,Nagaland,Clothing,Saree,Q3,99,-5,1,2018-08,Tuesday
+640,B-25651,2018-05-07,Indore,EMI,Central,Madhya Pradesh,Furniture,Chairs,Q2,172,-103,3,2018-05,Monday
+641,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Clothing,Stole,Q2,116,16,4,2018-04,Tuesday
+642,B-25696,2018-06-21,Bangalore,COD,South,Karnataka,Clothing,Saree,Q2,116,-4,1,2018-06,Thursday
+643,B-26037,2018-02-23,Indore,EMI,Central,Madhya Pradesh,Clothing,Stole,Q1,171,68,7,2018-02,Friday
+644,B-26098,2018-03-29,Kashmir,COD,North,Jammu and Kashmir,Clothing,Skirt,Q1,46,14,5,2018-03,Thursday
+645,B-25697,2018-06-22,Kashmir,COD,North,Jammu and Kashmir,Clothing,Trousers,Q2,115,-39,3,2018-06,Friday
+646,B-25920,2018-12-24,Prayagraj,UPI,North,Uttar Pradesh,Clothing,T-shirt,Q4,100,7,2,2018-12,Monday
+647,B-25993,2018-02-03,Delhi,COD,North,Delhi,Clothing,Stole,Q1,44,8,2,2018-02,Saturday
+648,B-26089,2018-03-26,Goa,COD,West,Goa,Clothing,Kurti,Q1,139,14,3,2018-03,Monday
+649,B-25960,2018-01-18,Hyderabad,EMI,South,Andhra Pradesh,Furniture,Bookcases,Q1,171,-140,2,2018-01,Thursday
+650,B-25917,2018-12-21,Mumbai,UPI,West,Maharashtra,Clothing,T-shirt,Q4,100,12,2,2018-12,Friday
+651,B-25825,2018-10-21,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,115,25,6,2018-10,Sunday
+652,B-25696,2018-06-21,Bangalore,COD,South,Karnataka,Clothing,Saree,Q2,168,-9,3,2018-06,Thursday
+653,B-25972,2018-01-23,Udaipur,COD,North,Rajasthan,Electronics,Accessories,Q1,115,47,2,2018-01,Tuesday
+654,B-25602,2018-04-01,Pune,EMI,West,Maharashtra,Electronics,Phones,Q2,168,-111,2,2018-04,Sunday
+655,B-25736,2018-07-31,Mumbai,UPI,West,Maharashtra,Clothing,Skirt,Q3,31,-7,5,2018-07,Tuesday
+656,B-26003,2018-02-08,Bhopal,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q1,114,41,6,2018-02,Thursday
+657,B-25970,2018-01-22,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q1,111,9,4,2018-01,Monday
+658,B-25742,2018-08-03,Goa,UPI,West,Goa,Clothing,Skirt,Q3,11,-8,2,2018-08,Friday
+659,B-25770,2018-09-02,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q3,110,35,1,2018-09,Sunday
+660,B-26098,2018-03-29,Kashmir,UPI,North,Jammu and Kashmir,Clothing,T-shirt,Q1,59,15,2,2018-03,Thursday
+661,B-26050,2018-03-06,Jaipur,EMI,North,Rajasthan,Electronics,Accessories,Q1,166,27,2,2018-03,Tuesday
+662,B-25778,2018-09-11,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q3,109,-6,6,2018-09,Tuesday
+663,B-25652,2018-05-08,Goa,COD,West,Goa,Clothing,Leggings,Q2,34,-6,4,2018-05,Tuesday
+664,B-25999,2018-02-05,Delhi,COD,North,Delhi,Furniture,Furnishings,Q1,109,40,1,2018-02,Monday
+665,B-25909,2018-12-13,Pune,COD,West,Maharashtra,Electronics,Accessories,Q4,108,22,3,2018-12,Thursday
+666,B-25823,2018-10-18,Mumbai,UPI,West,Maharashtra,Furniture,Furnishings,Q4,103,50,2,2018-10,Thursday
+667,B-25701,2018-06-26,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q2,10,-8,2,2018-06,Tuesday
+668,B-25855,2018-11-08,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,90,17,3,2018-11,Thursday
+669,B-25654,2018-05-10,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q2,105,46,2,2018-05,Thursday
+670,B-25623,2018-04-22,Kolkata,Debit Card,East,West Bengal,Clothing,Stole,Q2,105,20,2,2018-04,Sunday
+671,B-25641,2018-04-27,Kolkata,COD,East,West Bengal,Furniture,Furnishings,Q2,22,-6,1,2018-04,Friday
+672,B-25852,2018-11-07,Hyderabad,COD,South,Andhra Pradesh,Clothing,Kurti,Q4,105,-33,5,2018-11,Wednesday
+673,B-25958,2018-01-18,Kolkata,EMI,East,West Bengal,Clothing,Handkerchief,Q1,105,25,2,2018-01,Thursday
+674,B-25802,2018-10-05,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q4,25,-7,5,2018-10,Friday
+675,B-25823,2018-10-18,Mumbai,COD,West,Maharashtra,Furniture,Furnishings,Q4,104,2,2,2018-10,Thursday
+676,B-25834,2018-10-29,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Stole,Q4,16,5,1,2018-10,Monday
+677,B-25678,2018-06-03,Bangalore,COD,South,Karnataka,Clothing,Saree,Q2,64,-7,3,2018-06,Sunday
+678,B-25774,2018-09-07,Chandigarh,UPI,North,Punjab,Furniture,Furnishings,Q3,38,-6,2,2018-09,Friday
+679,B-25904,2018-12-10,Delhi,COD,North,Delhi,Furniture,Chairs,Q4,83,12,2,2018-12,Monday
+680,B-25896,2018-12-05,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q4,103,36,2,2018-12,Wednesday
+681,B-25796,2018-09-24,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q3,37,-6,1,2018-09,Monday
+682,B-25934,2018-01-04,Indore,EMI,Central,Madhya Pradesh,Clothing,Saree,Q1,105,33,6,2018-01,Thursday
+683,B-25750,2018-08-14,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q3,78,-6,2,2018-08,Tuesday
+684,B-25761,2018-08-25,Mathura,COD,North,Uttar Pradesh,Clothing,Saree,Q3,102,-90,1,2018-08,Saturday
+685,B-25912,2018-12-16,Delhi,COD,North,Delhi,Clothing,T-shirt,Q4,102,11,6,2018-12,Sunday
+686,B-25751,2018-08-14,Mumbai,UPI,West,Maharashtra,Clothing,Kurti,Q3,10,-8,1,2018-08,Tuesday
+687,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Skirt,Q2,101,18,9,2018-05,Friday
+688,B-25647,2018-05-03,Thiruvananthapuram,UPI,South,Kerala,Clothing,Saree,Q2,42,-6,4,2018-05,Thursday
+689,B-25861,2018-11-15,Lucknow,UPI,North,Uttar Pradesh,Clothing,Handkerchief,Q4,56,18,2,2018-11,Thursday
+690,B-25802,2018-10-05,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q4,95,5,2,2018-10,Friday
+691,B-25901,2018-12-10,Surat,EMI,West,Gujarat,Furniture,Furnishings,Q4,159,2,3,2018-12,Monday
+692,B-25623,2018-04-22,Kolkata,EMI,East,West Bengal,Clothing,Stole,Q2,158,69,3,2018-04,Sunday
+693,B-25751,2018-08-14,Mumbai,EMI,West,Maharashtra,Electronics,Phones,Q3,106,0,2,2018-08,Tuesday
+694,B-26052,2018-03-08,Bangalore,COD,South,Karnataka,Clothing,T-shirt,Q1,101,16,4,2018-03,Thursday
+695,B-25886,2018-11-28,Udaipur,COD,North,Rajasthan,Clothing,Shirt,Q4,107,37,3,2018-11,Wednesday
+696,B-25804,2018-10-05,Bangalore,EMI,South,Karnataka,Clothing,T-shirt,Q4,156,36,5,2018-10,Friday
+697,B-25734,2018-07-29,Indore,UPI,Central,Madhya Pradesh,Electronics,Electronic Games,Q3,108,-19,3,2018-07,Sunday
+698,B-25610,2018-04-09,Patna,EMI,East,Bihar,Clothing,Stole,Q2,107,-54,4,2018-04,Monday
+699,B-25711,2018-07-06,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,100,-58,4,2018-07,Friday
+700,B-25985,2018-01-31,Indore,UPI,Central,Madhya Pradesh,Clothing,Shirt,Q1,108,26,4,2018-01,Wednesday
+701,B-25864,2018-11-15,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q4,100,6,4,2018-11,Thursday
+702,B-25648,2018-05-04,Chandigarh,COD,North,Punjab,Electronics,Phones,Q2,100,-23,1,2018-05,Friday
+703,B-26086,2018-03-26,Chandigarh,UPI,North,Haryana,Clothing,T-shirt,Q1,43,17,2,2018-03,Monday
+704,B-25835,2018-10-29,Ahmedabad,EMI,West,Gujarat,Clothing,Stole,Q4,155,26,3,2018-10,Monday
+705,B-25949,2018-01-13,Mumbai,EMI,West,Maharashtra,Clothing,Handkerchief,Q1,151,9,3,2018-01,Saturday
+706,B-25930,2018-01-03,Chandigarh,EMI,North,Punjab,Clothing,Handkerchief,Q1,151,29,5,2018-01,Wednesday
+707,B-25655,2018-05-11,Indore,EMI,Central,Madhya Pradesh,Clothing,Saree,Q2,110,-68,4,2018-05,Friday
+708,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q3,98,9,2,2018-08,Tuesday
+709,B-25655,2018-05-11,Indore,COD,Central,Madhya Pradesh,Clothing,Trousers,Q2,97,-62,2,2018-05,Friday
+710,B-26033,2018-02-22,Kolkata,COD,East,West Bengal,Clothing,Shirt,Q1,111,35,5,2018-02,Thursday
+711,B-26083,2018-03-24,Patna,COD,East,Bihar,Electronics,Accessories,Q1,45,17,1,2018-03,Saturday
+712,B-25805,2018-10-05,Mumbai,COD,West,Maharashtra,Furniture,Chairs,Q4,112,15,2,2018-10,Friday
+713,B-25955,2018-01-16,Pune,Debit Card,West,Maharashtra,Clothing,Stole,Q1,110,20,5,2018-01,Tuesday
+714,B-25762,2018-08-26,Indore,UPI,Central,Madhya Pradesh,Clothing,Saree,Q3,98,-5,2,2018-08,Sunday
+715,B-25919,2018-12-23,Udaipur,Debit Card,North,Rajasthan,Clothing,Stole,Q4,110,12,7,2018-12,Sunday
+716,B-25853,2018-11-08,Ahmedabad,COD,West,Gujarat,Furniture,Furnishings,Q4,95,11,4,2018-11,Thursday
+717,B-25925,2018-12-29,Mumbai,UPI,West,Maharashtra,Furniture,Chairs,Q4,1228,14,3,2018-12,Saturday
+718,B-26023,2018-02-19,Chandigarh,COD,North,Haryana,Furniture,Furnishings,Q1,29,0,3,2018-02,Monday
+719,B-26055,2018-03-10,Mathura,COD,North,Uttar Pradesh,Clothing,T-shirt,Q1,94,27,2,2018-03,Saturday
+720,B-25653,2018-05-08,Kohima,COD,Northeast,Nagaland,Electronics,Accessories,Q2,115,25,1,2018-05,Tuesday
+721,B-25893,2018-12-04,Mathura,EMI,North,Uttar Pradesh,Clothing,Saree,Q4,149,15,3,2018-12,Tuesday
+722,B-26052,2018-03-08,Bangalore,EMI,South,Karnataka,Clothing,Kurti,Q1,148,23,4,2018-03,Thursday
+723,B-25830,2018-10-26,Simla,COD,North,Himachal Pradesh,Electronics,Accessories,Q4,93,15,2,2018-10,Friday
+724,B-26040,2018-02-26,Chandigarh,Debit Card,North,Punjab,Clothing,Handkerchief,Q1,113,24,4,2018-02,Monday
+725,B-25981,2018-01-28,Delhi,COD,North,Delhi,Clothing,Stole,Q1,48,2,3,2018-01,Sunday
+726,B-25954,2018-01-14,Ahmedabad,UPI,West,Gujarat,Electronics,Electronic Games,Q1,148,9,1,2018-01,Sunday
+727,B-25889,2018-12-03,Surat,Debit Card,West,Gujarat,Clothing,T-shirt,Q4,114,11,4,2018-12,Monday
+728,B-25810,2018-10-10,Chandigarh,COD,North,Punjab,Clothing,Stole,Q4,92,42,2,2018-10,Wednesday
+729,B-25637,2018-04-26,Indore,UPI,Central,Madhya Pradesh,Clothing,Shirt,Q2,117,14,3,2018-04,Thursday
+730,B-25801,2018-10-01,Bhopal,COD,Central,Madhya Pradesh,Clothing,Leggings,Q4,21,-10,4,2018-10,Monday
+731,B-25783,2018-09-15,Indore,UPI,Central,Madhya Pradesh,Clothing,Leggings,Q3,33,-10,6,2018-09,Saturday
+732,B-25697,2018-06-22,Kashmir,Debit Card,North,Jammu and Kashmir,Electronics,Accessories,Q2,114,8,3,2018-06,Friday
+733,B-26028,2018-02-20,Hyderabad,Debit Card,South,Andhra Pradesh,Electronics,Accessories,Q1,115,0,1,2018-02,Tuesday
+734,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Clothing,T-shirt,Q4,90,29,5,2018-11,Tuesday
+735,B-25938,2018-01-05,Simla,COD,North,Himachal Pradesh,Furniture,Furnishings,Q1,61,1,2,2018-01,Friday
+736,B-25820,2018-10-16,Jaipur,COD,North,Rajasthan,Furniture,Chairs,Q4,119,1,1,2018-10,Tuesday
+737,B-25850,2018-11-05,Goa,Debit Card,West,Goa,Clothing,Trousers,Q4,117,36,2,2018-11,Monday
+738,B-25924,2018-12-28,Bangalore,UPI,South,Karnataka,Furniture,Chairs,Q4,148,54,2,2018-12,Friday
+739,B-25609,2018-04-09,Lucknow,COD,North,Uttar Pradesh,Clothing,Saree,Q2,249,-5,4,2018-04,Monday
+740,B-25898,2018-12-07,Udaipur,UPI,North,Rajasthan,Clothing,Stole,Q4,147,73,3,2018-12,Friday
+741,B-25814,2018-10-10,Indore,EMI,Central,Madhya Pradesh,Clothing,T-shirt,Q4,118,35,7,2018-10,Wednesday
+742,B-26087,2018-03-26,Simla,EMI,North,Himachal Pradesh,Clothing,Saree,Q1,119,56,7,2018-03,Monday
+743,B-25901,2018-12-10,Surat,COD,West,Gujarat,Clothing,T-shirt,Q4,90,27,2,2018-12,Monday
+744,B-26025,2018-02-19,Gangtok,COD,Northeast,Sikkim,Clothing,Stole,Q1,32,1,2,2018-02,Monday
+745,B-25631,2018-04-24,Chandigarh,COD,North,Haryana,Furniture,Furnishings,Q2,89,-89,2,2018-04,Tuesday
+746,B-25954,2018-01-14,Ahmedabad,UPI,West,Gujarat,Electronics,Phones,Q1,146,66,1,2018-01,Sunday
+747,B-25956,2018-01-17,Mumbai,COD,West,Maharashtra,Clothing,Shirt,Q1,89,-37,4,2018-01,Wednesday
+748,B-26096,2018-03-28,Kolkata,COD,East,West Bengal,Electronics,Accessories,Q1,88,11,3,2018-03,Wednesday
+749,B-25862,2018-11-15,Patna,EMI,East,Bihar,Clothing,Stole,Q4,121,41,4,2018-11,Thursday
+750,B-26054,2018-03-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q1,88,20,2,2018-03,Saturday
+751,B-25698,2018-06-23,Chennai,COD,South,Tamil Nadu,Clothing,Kurti,Q2,87,-83,5,2018-06,Saturday
+752,B-25606,2018-04-06,Bangalore,COD,South,Karnataka,Clothing,Shirt,Q2,87,4,2,2018-04,Friday
+753,B-25928,2018-01-01,Patna,EMI,East,Bihar,Electronics,Accessories,Q1,122,15,3,2018-01,Monday
+754,B-26005,2018-02-08,Kolkata,COD,East,West Bengal,Clothing,Stole,Q1,87,10,3,2018-02,Thursday
+755,B-25963,2018-01-19,Mumbai,UPI,West,Maharashtra,Furniture,Furnishings,Q1,53,8,3,2018-01,Friday
+756,B-25952,2018-01-13,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q1,87,-32,9,2018-01,Saturday
+757,B-25683,2018-06-08,Thiruvananthapuram,COD,South,Kerala,Clothing,Saree,Q2,86,-55,6,2018-06,Friday
+758,B-25914,2018-12-18,Delhi,EMI,North,Delhi,Clothing,Stole,Q4,125,22,3,2018-12,Tuesday
+759,B-25828,2018-10-24,Chandigarh,Debit Card,North,Punjab,Clothing,Saree,Q4,128,-3,3,2018-10,Wednesday
+760,B-25743,2018-08-07,Kohima,UPI,Northeast,Nagaland,Clothing,Saree,Q3,143,-124,5,2018-08,Tuesday
+761,B-26085,2018-03-26,Chandigarh,COD,North,Punjab,Clothing,Saree,Q1,86,22,2,2018-03,Monday
+762,B-25869,2018-11-19,Kohima,COD,Northeast,Nagaland,Clothing,Saree,Q4,86,9,3,2018-11,Monday
+763,B-25773,2018-09-06,Thiruvananthapuram,COD,South,Kerala,Clothing,Saree,Q3,85,-9,4,2018-09,Thursday
+764,B-25700,2018-06-25,Mumbai,Debit Card,West,Maharashtra,Clothing,Shirt,Q2,129,-75,5,2018-06,Monday
+765,B-25921,2018-12-25,Amritsar,COD,North,Punjab,Electronics,Accessories,Q4,84,-42,2,2018-12,Tuesday
+766,B-25730,2018-07-22,Jaipur,COD,North,Rajasthan,Furniture,Chairs,Q3,83,-81,3,2018-07,Sunday
+767,B-26083,2018-03-24,Patna,UPI,East,Bihar,Electronics,Accessories,Q1,143,6,2,2018-03,Saturday
+768,B-25849,2018-11-04,Gangtok,UPI,Northeast,Sikkim,Electronics,Phones,Q4,336,123,3,2018-11,Sunday
+769,B-25909,2018-12-13,Pune,UPI,West,Maharashtra,Electronics,Phones,Q4,323,122,5,2018-12,Thursday
+770,B-26038,2018-02-24,Patna,Debit Card,East,Bihar,Clothing,Shirt,Q1,130,61,3,2018-02,Saturday
+771,B-25999,2018-02-05,Delhi,COD,North,Delhi,Clothing,Saree,Q1,152,-3,5,2018-02,Monday
+772,B-25928,2018-01-01,Patna,UPI,East,Bihar,Furniture,Furnishings,Q1,25,10,1,2018-01,Monday
+773,B-25878,2018-11-24,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q4,140,15,5,2018-11,Saturday
+774,B-25843,2018-11-03,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q4,45,0,2,2018-11,Saturday
+775,B-25959,2018-01-18,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q1,132,49,3,2018-01,Thursday
+776,B-25630,2018-04-24,Chandigarh,Debit Card,North,Punjab,Clothing,Stole,Q2,133,12,5,2018-04,Tuesday
+777,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Shirt,Q4,82,13,2,2018-11,Tuesday
+778,B-26096,2018-03-28,Kolkata,UPI,East,West Bengal,Clothing,Shirt,Q1,140,56,4,2018-03,Wednesday
+779,B-25838,2018-10-29,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,81,19,7,2018-10,Monday
+780,B-25943,2018-01-09,Ahmedabad,Debit Card,West,Gujarat,Clothing,Handkerchief,Q1,137,38,5,2018-01,Tuesday
+781,B-25780,2018-09-13,Hyderabad,Debit Card,South,Andhra Pradesh,Electronics,Phones,Q3,137,-41,3,2018-09,Thursday
+782,B-25949,2018-01-13,Mumbai,Debit Card,West,Maharashtra,Clothing,Trousers,Q1,140,57,2,2018-01,Saturday
+783,B-25892,2018-12-04,Udaipur,UPI,North,Rajasthan,Clothing,Shirt,Q4,139,30,3,2018-12,Tuesday
+784,B-26054,2018-03-10,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q1,138,11,5,2018-03,Saturday
+785,B-25988,2018-01-31,Delhi,COD,North,Delhi,Clothing,Skirt,Q1,79,-124,9,2018-01,Wednesday
+786,B-25939,2018-01-05,Gangtok,UPI,Northeast,Sikkim,Electronics,Accessories,Q1,136,41,3,2018-01,Friday
+787,B-26083,2018-03-24,Patna,Debit Card,East,Bihar,Clothing,T-shirt,Q1,145,16,3,2018-03,Saturday
+788,B-26078,2018-03-22,Kolkata,UPI,East,West Bengal,Clothing,T-shirt,Q1,44,20,2,2018-03,Thursday
+789,B-25902,2018-12-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,79,6,7,2018-12,Monday
+790,B-25676,2018-06-01,Jaipur,COD,North,Rajasthan,Clothing,Shirt,Q2,79,36,4,2018-06,Friday
+791,B-26016,2018-02-14,Bangalore,UPI,South,Karnataka,Electronics,Electronic Games,Q1,134,-13,3,2018-02,Wednesday
+792,B-25950,2018-01-13,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q1,133,5,5,2018-01,Saturday
+793,B-26056,2018-03-10,Patna,UPI,East,Bihar,Clothing,Handkerchief,Q1,47,20,7,2018-03,Saturday
+794,B-25645,2018-05-01,Indore,UPI,Central,Madhya Pradesh,Electronics,Printers,Q2,133,-42,1,2018-05,Tuesday
+795,B-25906,2018-12-11,Delhi,COD,North,Delhi,Clothing,Stole,Q4,78,27,3,2018-12,Tuesday
+796,B-26017,2018-02-14,Kashmir,COD,North,Jammu and Kashmir,Furniture,Chairs,Q1,78,7,1,2018-02,Wednesday
+797,B-25644,2018-04-30,Mumbai,COD,West,Maharashtra,Furniture,Furnishings,Q2,76,-92,8,2018-04,Monday
+798,B-25679,2018-06-04,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,76,-50,1,2018-06,Monday
+799,B-25854,2018-11-08,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q4,76,19,3,2018-11,Thursday
+800,B-25670,2018-05-25,Goa,COD,West,Goa,Clothing,Stole,Q2,74,29,3,2018-05,Friday
+801,B-25792,2018-09-24,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q3,74,-25,3,2018-09,Monday
+802,B-25808,2018-10-08,Patna,Debit Card,East,Bihar,Electronics,Electronic Games,Q4,146,-63,3,2018-10,Monday
+803,B-25750,2018-08-14,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q3,73,-31,1,2018-08,Tuesday
+804,B-26051,2018-03-07,Kolkata,UPI,East,West Bengal,Clothing,Stole,Q1,80,22,3,2018-03,Wednesday
+805,B-26076,2018-03-21,Bhopal,EMI,Central,Madhya Pradesh,Clothing,Shirt,Q1,133,46,5,2018-03,Wednesday
+806,B-25946,2018-01-12,Hyderabad,Debit Card,South,Andhra Pradesh,Electronics,Phones,Q1,146,7,2,2018-01,Friday
+807,B-25648,2018-05-04,Chandigarh,EMI,North,Punjab,Clothing,Saree,Q2,130,-41,4,2018-05,Friday
+808,B-25992,2018-02-03,Udaipur,UPI,North,Rajasthan,Clothing,Shirt,Q1,141,41,3,2018-02,Saturday
+809,B-25848,2018-11-03,Simla,Debit Card,North,Himachal Pradesh,Furniture,Furnishings,Q4,147,21,3,2018-11,Saturday
+810,B-25697,2018-06-22,Kashmir,COD,North,Jammu and Kashmir,Electronics,Phones,Q2,73,-7,1,2018-06,Friday
+811,B-25659,2018-05-15,Kolkata,Debit Card,East,West Bengal,Clothing,T-shirt,Q2,148,72,7,2018-05,Tuesday
+812,B-25716,2018-07-11,Chennai,UPI,South,Tamil Nadu,Clothing,Saree,Q3,58,0,4,2018-07,Wednesday
+813,B-25652,2018-05-08,Goa,UPI,West,Goa,Clothing,Leggings,Q2,21,-13,3,2018-05,Tuesday
+814,B-26093,2018-03-27,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q1,148,25,3,2018-03,Tuesday
+815,B-25725,2018-07-20,Kohima,COD,Northeast,Nagaland,Electronics,Electronic Games,Q3,144,-7,4,2018-07,Friday
+816,B-25661,2018-05-17,Kashmir,UPI,North,Jammu and Kashmir,Furniture,Chairs,Q2,145,-104,5,2018-05,Thursday
+817,B-25693,2018-06-18,Bhopal,COD,Central,Madhya Pradesh,Electronics,Phones,Q2,72,-49,1,2018-06,Monday
+818,B-25910,2018-12-14,Delhi,EMI,North,Delhi,Clothing,Shirt,Q4,125,15,5,2018-12,Friday
+819,B-25943,2018-01-09,Ahmedabad,Debit Card,West,Gujarat,Clothing,Saree,Q1,149,15,3,2018-01,Tuesday
+820,B-26100,2018-03-31,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q1,72,16,2,2018-03,Saturday
+821,B-25830,2018-10-26,Simla,COD,North,Himachal Pradesh,Clothing,Skirt,Q4,71,0,8,2018-10,Friday
+822,B-25932,2018-01-04,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q1,71,-14,4,2018-01,Thursday
+823,B-25929,2018-01-02,Thiruvananthapuram,EMI,South,Kerala,Furniture,Chairs,Q1,154,-85,3,2018-01,Tuesday
+824,B-25708,2018-07-01,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q3,191,13,8,2018-07,Sunday
+825,B-25921,2018-12-25,Amritsar,UPI,North,Punjab,Clothing,T-shirt,Q4,170,19,5,2018-12,Tuesday
+826,B-25755,2018-08-19,Thiruvananthapuram,UPI,South,Kerala,Clothing,Stole,Q3,47,-3,2,2018-08,Sunday
+827,B-25640,2018-04-27,Jaipur,EMI,North,Rajasthan,Clothing,Saree,Q2,122,-47,4,2018-04,Friday
+828,B-25838,2018-10-29,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,70,26,5,2018-10,Monday
+829,B-26025,2018-02-19,Gangtok,EMI,Northeast,Sikkim,Clothing,Stole,Q1,155,5,3,2018-02,Monday
+830,B-25789,2018-09-22,Lucknow,COD,North,Uttar Pradesh,Furniture,Furnishings,Q3,67,-86,9,2018-09,Saturday
+831,B-25697,2018-06-22,Kashmir,COD,North,Jammu and Kashmir,Clothing,Stole,Q2,67,-42,3,2018-06,Friday
+832,B-25797,2018-09-30,Indore,UPI,Central,Madhya Pradesh,Furniture,Bookcases,Q3,148,-101,2,2018-09,Sunday
+833,B-26064,2018-03-16,Mumbai,Credit Card,West,Maharashtra,Clothing,T-shirt,Q1,122,38,6,2018-03,Friday
+834,B-25732,2018-07-27,Bangalore,UPI,South,Karnataka,Clothing,Stole,Q3,16,-5,2,2018-07,Friday
+835,B-25654,2018-05-10,Mumbai,Credit Card,West,Maharashtra,Furniture,Furnishings,Q2,121,-17,3,2018-05,Thursday
+836,B-25750,2018-08-14,Indore,UPI,Central,Madhya Pradesh,Clothing,Skirt,Q3,42,-15,12,2018-08,Tuesday
+837,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q3,65,-4,6,2018-08,Tuesday
+838,B-25889,2018-12-03,Surat,Credit Card,West,Gujarat,Clothing,Kurti,Q4,119,-43,7,2018-12,Monday
+839,B-25683,2018-06-08,Thiruvananthapuram,EMI,South,Kerala,Furniture,Furnishings,Q2,155,56,3,2018-06,Friday
+840,B-25602,2018-04-01,Pune,Credit Card,West,Maharashtra,Clothing,Saree,Q2,119,-5,8,2018-04,Sunday
+841,B-25871,2018-11-21,Surat,Credit Card,West,Gujarat,Clothing,Handkerchief,Q4,118,25,4,2018-11,Wednesday
+842,B-25953,2018-01-14,Hyderabad,Credit Card,South,Andhra Pradesh,Electronics,Accessories,Q1,116,22,1,2018-01,Sunday
+843,B-25950,2018-01-13,Indore,EMI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,158,-29,10,2018-01,Saturday
+844,B-26091,2018-03-27,Hyderabad,EMI,South,Andhra Pradesh,Clothing,Stole,Q1,158,69,3,2018-03,Tuesday
+845,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Electronics,Accessories,Q3,65,-52,3,2018-08,Friday
+846,B-25611,2018-04-11,Thiruvananthapuram,EMI,South,Kerala,Clothing,Saree,Q2,160,-59,2,2018-04,Wednesday
+847,B-25935,2018-01-04,Kohima,EMI,Northeast,Nagaland,Furniture,Chairs,Q1,162,20,3,2018-01,Thursday
+848,B-25886,2018-11-28,Udaipur,COD,North,Rajasthan,Clothing,T-shirt,Q4,63,1,4,2018-11,Wednesday
+849,B-25833,2018-10-29,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,64,27,5,2018-10,Monday
+850,B-25665,2018-05-21,Thiruvananthapuram,EMI,South,Kerala,Electronics,Accessories,Q2,166,-113,4,2018-05,Monday
+851,B-25694,2018-06-18,Jaipur,EMI,North,Rajasthan,Clothing,T-shirt,Q2,167,43,7,2018-06,Monday
+852,B-25668,2018-05-24,Simla,COD,North,Himachal Pradesh,Furniture,Furnishings,Q2,123,17,3,2018-05,Thursday
+853,B-25945,2018-01-11,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q1,63,14,2,2018-01,Thursday
+854,B-25954,2018-01-14,Ahmedabad,COD,West,Gujarat,Clothing,Saree,Q1,891,0,5,2018-01,Sunday
+855,B-25818,2018-10-14,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,75,28,9,2018-10,Sunday
+856,B-25861,2018-11-15,Lucknow,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q4,62,6,5,2018-11,Thursday
+857,B-25721,2018-07-16,Chandigarh,UPI,North,Haryana,Clothing,Skirt,Q3,29,-18,7,2018-07,Monday
+858,B-26024,2018-02-19,Simla,Debit Card,North,Himachal Pradesh,Clothing,Stole,Q1,168,18,6,2018-02,Monday
+859,B-26056,2018-03-10,Patna,UPI,East,Bihar,Clothing,Stole,Q1,70,24,3,2018-03,Saturday
+860,B-26050,2018-03-06,Jaipur,Debit Card,North,Rajasthan,Clothing,Saree,Q1,169,55,4,2018-03,Tuesday
+861,B-25708,2018-07-01,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,32,-8,2,2018-07,Sunday
+862,B-25651,2018-05-07,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q2,44,-8,3,2018-05,Monday
+863,B-25616,2018-04-15,Goa,Credit Card,West,Goa,Clothing,Stole,Q2,116,-56,5,2018-04,Sunday
+864,B-25827,2018-10-23,Indore,COD,Central,Madhya Pradesh,Furniture,Chairs,Q4,156,21,3,2018-10,Tuesday
+865,B-25996,2018-02-04,Delhi,COD,North,Delhi,Clothing,Skirt,Q1,62,6,6,2018-02,Sunday
+866,B-25830,2018-10-26,Simla,UPI,North,Himachal Pradesh,Clothing,Saree,Q4,54,1,2,2018-10,Friday
+867,B-25951,2018-01-13,Kolkata,Credit Card,East,West Bengal,Clothing,Handkerchief,Q1,111,11,9,2018-01,Saturday
+868,B-25713,2018-07-08,Kolkata,UPI,East,West Bengal,Furniture,Chairs,Q3,158,-63,4,2018-07,Sunday
+869,B-25678,2018-06-03,Bangalore,UPI,South,Karnataka,Clothing,Skirt,Q2,7,-3,2,2018-06,Sunday
+870,B-25901,2018-12-10,Surat,UPI,West,Gujarat,Clothing,Handkerchief,Q4,61,28,2,2018-12,Monday
+871,B-25798,2018-10-01,Hyderabad,COD,South,Andhra Pradesh,Clothing,Handkerchief,Q4,61,-50,4,2018-10,Monday
+872,B-25902,2018-12-10,Mumbai,COD,West,Maharashtra,Electronics,Accessories,Q4,154,26,4,2018-12,Monday
+873,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Clothing,Saree,Q4,62,1,3,2018-11,Tuesday
+874,B-25944,2018-01-10,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q1,169,38,3,2018-01,Wednesday
+875,B-25939,2018-01-05,Gangtok,COD,Northeast,Sikkim,Electronics,Accessories,Q1,61,18,2,2018-01,Friday
+876,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Saree,Q2,61,-23,2,2018-05,Friday
+877,B-25695,2018-06-18,Kolkata,Debit Card,East,West Bengal,Clothing,Shirt,Q2,171,14,9,2018-06,Monday
+878,B-25781,2018-09-14,Ahmedabad,COD,West,Gujarat,Clothing,Handkerchief,Q3,60,-49,8,2018-09,Friday
+879,B-25783,2018-09-15,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q3,25,-11,1,2018-09,Saturday
+880,B-25867,2018-11-17,Gangtok,COD,Northeast,Sikkim,Clothing,Shirt,Q4,163,26,4,2018-11,Saturday
+881,B-25993,2018-02-03,Delhi,Debit Card,North,Delhi,Electronics,Printers,Q1,173,86,1,2018-02,Saturday
+882,B-25755,2018-08-19,Thiruvananthapuram,UPI,South,Kerala,Furniture,Bookcases,Q3,257,-3,2,2018-08,Sunday
+883,B-25880,2018-11-24,Udaipur,Credit Card,North,Rajasthan,Clothing,Stole,Q4,108,37,2,2018-11,Saturday
+884,B-25941,2018-01-07,Kohima,Debit Card,Northeast,Nagaland,Clothing,Shirt,Q1,177,41,4,2018-01,Sunday
+885,B-25757,2018-08-21,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,106,15,7,2018-08,Tuesday
+886,B-25754,2018-08-18,Patna,UPI,East,Bihar,Clothing,Leggings,Q3,41,-14,5,2018-08,Saturday
+887,B-25653,2018-05-08,Kohima,UPI,Northeast,Nagaland,Electronics,Accessories,Q2,168,-10,3,2018-05,Tuesday
+888,B-25821,2018-10-16,Kolkata,COD,East,West Bengal,Clothing,Stole,Q4,60,21,4,2018-10,Tuesday
+889,B-25706,2018-07-01,Goa,COD,West,Goa,Clothing,Stole,Q3,31,-11,4,2018-07,Sunday
+890,B-26064,2018-03-16,Mumbai,Debit Card,West,Maharashtra,Clothing,Saree,Q1,179,0,2,2018-03,Friday
+891,B-25803,2018-10-05,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Trousers,Q4,106,12,3,2018-10,Friday
+892,B-26076,2018-03-21,Bhopal,COD,Central,Madhya Pradesh,Clothing,T-shirt,Q1,60,13,2,2018-03,Wednesday
+893,B-25603,2018-04-03,Bhopal,Debit Card,Central,Madhya Pradesh,Clothing,Trousers,Q2,180,5,3,2018-04,Tuesday
+894,B-25903,2018-12-10,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q4,60,-10,2,2018-12,Monday
+895,B-25938,2018-01-05,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q1,59,25,3,2018-01,Friday
+896,B-25868,2018-11-18,Goa,UPI,West,Goa,Electronics,Accessories,Q4,170,73,2,2018-11,Sunday
+897,B-25956,2018-01-17,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,59,10,2,2018-01,Wednesday
+898,B-25652,2018-05-08,Goa,COD,West,Goa,Clothing,Skirt,Q2,24,-21,7,2018-05,Tuesday
+899,B-25883,2018-11-27,Surat,Credit Card,West,Gujarat,Clothing,Leggings,Q4,105,-26,8,2018-11,Tuesday
+900,B-26096,2018-03-28,Kolkata,Credit Card,East,West Bengal,Clothing,Saree,Q1,103,46,2,2018-03,Wednesday
+901,B-25969,2018-01-21,Surat,UPI,West,Gujarat,Clothing,T-shirt,Q1,171,17,6,2018-01,Sunday
+902,B-25951,2018-01-13,Kolkata,Credit Card,East,West Bengal,Clothing,Stole,Q1,102,13,2,2018-01,Saturday
+903,B-25855,2018-11-08,Bhopal,Credit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,98,12,2,2018-11,Thursday
+904,B-26091,2018-03-27,Hyderabad,COD,South,Andhra Pradesh,Clothing,Leggings,Q1,59,10,4,2018-03,Tuesday
+905,B-25954,2018-01-14,Ahmedabad,Debit Card,West,Gujarat,Furniture,Furnishings,Q1,189,60,4,2018-01,Sunday
+906,B-25763,2018-08-27,Ahmedabad,COD,West,Gujarat,Furniture,Chairs,Q3,58,-52,3,2018-08,Monday
+907,B-25945,2018-01-11,Indore,UPI,Central,Madhya Pradesh,Clothing,Saree,Q1,60,3,3,2018-01,Thursday
+908,B-25740,2018-08-03,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q3,58,-8,2,2018-08,Friday
+909,B-25818,2018-10-14,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q4,94,20,2,2018-10,Sunday
+910,B-25603,2018-04-03,Bhopal,EMI,Central,Madhya Pradesh,Clothing,Saree,Q2,193,-166,3,2018-04,Tuesday
+911,B-25964,2018-01-20,Pune,EMI,West,Maharashtra,Clothing,Stole,Q1,199,0,4,2018-01,Saturday
+912,B-25930,2018-01-03,Chandigarh,EMI,North,Punjab,Clothing,T-shirt,Q1,202,89,9,2018-01,Wednesday
+913,B-25930,2018-01-03,Chandigarh,COD,North,Punjab,Clothing,Handkerchief,Q1,58,17,2,2018-01,Wednesday
+914,B-25879,2018-11-24,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q4,57,-28,2,2018-11,Saturday
+915,B-25903,2018-12-10,Indore,EMI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,204,-94,4,2018-12,Monday
+916,B-25614,2018-04-13,Simla,Credit Card,North,Himachal Pradesh,Electronics,Electronic Games,Q2,98,-12,2,2018-04,Friday
+917,B-25750,2018-08-14,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,22,-12,3,2018-08,Tuesday
+918,B-25852,2018-11-07,Hyderabad,Credit Card,South,Andhra Pradesh,Clothing,Stole,Q4,97,17,2,2018-11,Wednesday
+919,B-26008,2018-02-09,Chennai,COD,South,Tamil Nadu,Clothing,Leggings,Q1,57,24,5,2018-02,Friday
+920,B-26092,2018-03-27,Ahmedabad,Credit Card,West,Gujarat,Clothing,T-shirt,Q1,97,14,2,2018-03,Tuesday
+921,B-25689,2018-06-14,Mumbai,Credit Card,West,Maharashtra,Clothing,Stole,Q2,97,17,2,2018-06,Thursday
+922,B-25730,2018-07-22,Jaipur,Credit Card,North,Rajasthan,Clothing,Stole,Q3,96,22,5,2018-07,Sunday
+923,B-25885,2018-11-28,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Shirt,Q4,94,27,2,2018-11,Wednesday
+924,B-25999,2018-02-05,Delhi,COD,North,Delhi,Clothing,Stole,Q1,26,-17,1,2018-02,Monday
+925,B-26011,2018-02-12,Ahmedabad,Credit Card,West,Gujarat,Clothing,Stole,Q1,93,44,2,2018-02,Monday
+926,B-25754,2018-08-18,Patna,Credit Card,East,Bihar,Clothing,Stole,Q3,93,-65,4,2018-08,Saturday
+927,B-26030,2018-02-21,Pune,Credit Card,West,Maharashtra,Clothing,Handkerchief,Q1,92,5,6,2018-02,Wednesday
+928,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Clothing,T-shirt,Q4,57,27,2,2018-11,Tuesday
+929,B-25870,2018-11-20,Hyderabad,COD,South,Andhra Pradesh,Furniture,Furnishings,Q4,57,7,3,2018-11,Tuesday
+930,B-26074,2018-03-21,Ahmedabad,COD,West,Gujarat,Clothing,Leggings,Q1,57,21,4,2018-03,Wednesday
+931,B-25861,2018-11-15,Lucknow,COD,North,Uttar Pradesh,Clothing,Saree,Q4,128,4,3,2018-11,Thursday
+932,B-25797,2018-09-30,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Saree,Q3,89,-4,5,2018-09,Sunday
+933,B-25993,2018-02-03,Delhi,COD,North,Delhi,Furniture,Furnishings,Q1,221,26,7,2018-02,Saturday
+934,B-25799,2018-10-01,Ahmedabad,Debit Card,West,Gujarat,Clothing,Saree,Q4,205,-119,3,2018-10,Monday
+935,B-25721,2018-07-16,Chandigarh,UPI,North,Haryana,Clothing,Shirt,Q3,191,51,5,2018-07,Monday
+936,B-26056,2018-03-10,Patna,Debit Card,East,Bihar,Clothing,Handkerchief,Q1,206,18,4,2018-03,Saturday
+937,B-25743,2018-08-07,Kohima,COD,Northeast,Nagaland,Clothing,Handkerchief,Q3,56,0,4,2018-08,Tuesday
+938,B-25854,2018-11-08,Pune,Credit Card,West,Maharashtra,Clothing,Stole,Q4,88,16,4,2018-11,Thursday
+939,B-25748,2018-08-12,Jaipur,UPI,North,Rajasthan,Electronics,Phones,Q3,224,58,3,2018-08,Sunday
+940,B-25976,2018-01-25,Amritsar,UPI,North,Punjab,Clothing,T-shirt,Q1,193,8,4,2018-01,Thursday
+941,B-25953,2018-01-14,Hyderabad,Credit Card,South,Andhra Pradesh,Clothing,Stole,Q1,87,36,5,2018-01,Sunday
+942,B-25996,2018-02-04,Delhi,UPI,North,Delhi,Clothing,Saree,Q1,189,4,1,2018-02,Sunday
+943,B-25717,2018-07-12,Lucknow,COD,North,Uttar Pradesh,Furniture,Chairs,Q3,55,-33,2,2018-07,Thursday
+944,B-25865,2018-11-15,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Saree,Q4,85,-1,3,2018-11,Thursday
+945,B-25959,2018-01-18,Indore,UPI,Central,Madhya Pradesh,Electronics,Phones,Q1,252,56,2,2018-01,Thursday
+946,B-25855,2018-11-08,Bhopal,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q4,197,73,1,2018-11,Thursday
+947,B-25703,2018-06-28,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q2,17,-3,2,2018-06,Thursday
+948,B-26049,2018-03-05,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,100,28,2,2018-03,Monday
+949,B-25755,2018-08-19,Thiruvananthapuram,UPI,South,Kerala,Clothing,Stole,Q3,80,-19,5,2018-08,Sunday
+950,B-26070,2018-03-18,Bangalore,UPI,South,Karnataka,Clothing,Trousers,Q1,75,29,1,2018-03,Sunday
+951,B-25755,2018-08-19,Thiruvananthapuram,UPI,South,Kerala,Clothing,Saree,Q3,26,4,2,2018-08,Sunday
+952,B-26047,2018-03-04,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q1,55,12,5,2018-03,Sunday
+953,B-25604,2018-04-03,Jaipur,UPI,North,Rajasthan,Clothing,Saree,Q2,157,5,9,2018-04,Tuesday
+954,B-25651,2018-05-07,Indore,UPI,Central,Madhya Pradesh,Furniture,Bookcases,Q2,200,-60,4,2018-05,Monday
+955,B-25983,2018-01-30,Delhi,UPI,North,Delhi,Clothing,Saree,Q1,230,5,2,2018-01,Tuesday
+956,B-26056,2018-03-10,Patna,Debit Card,East,Bihar,Furniture,Bookcases,Q1,213,-145,3,2018-03,Saturday
+957,B-25940,2018-01-06,Goa,COD,West,Goa,Clothing,Stole,Q1,55,4,2,2018-01,Saturday
+958,B-25766,2018-08-30,Jaipur,Debit Card,North,Rajasthan,Clothing,Saree,Q3,220,-19,2,2018-08,Thursday
+959,B-25935,2018-01-04,Kohima,COD,Northeast,Nagaland,Clothing,Handkerchief,Q1,150,32,3,2018-01,Thursday
+960,B-25970,2018-01-22,Mumbai,UPI,West,Maharashtra,Electronics,Printers,Q1,203,84,2,2018-01,Monday
+961,B-26053,2018-03-09,Kashmir,UPI,North,Jammu and Kashmir,Electronics,Accessories,Q1,93,31,3,2018-03,Friday
+962,B-25947,2018-01-13,Ahmedabad,COD,West,Gujarat,Clothing,Handkerchief,Q1,290,35,6,2018-01,Saturday
+963,B-25856,2018-11-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,48,6,1,2018-11,Saturday
+964,B-26030,2018-02-21,Pune,Debit Card,West,Maharashtra,Electronics,Accessories,Q1,221,35,4,2018-02,Wednesday
+965,B-26069,2018-03-17,Kolkata,COD,East,West Bengal,Clothing,Kurti,Q1,55,18,2,2018-03,Saturday
+966,B-25653,2018-05-08,Kohima,Debit Card,Northeast,Nagaland,Electronics,Accessories,Q2,227,102,8,2018-05,Tuesday
+967,B-25627,2018-04-23,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q2,55,-39,4,2018-04,Monday
+968,B-25947,2018-01-13,Ahmedabad,UPI,West,Gujarat,Electronics,Accessories,Q1,207,33,2,2018-01,Saturday
+969,B-25801,2018-10-01,Bhopal,COD,Central,Madhya Pradesh,Clothing,Saree,Q4,64,6,4,2018-10,Monday
+970,B-25964,2018-01-20,Pune,COD,West,Maharashtra,Clothing,Saree,Q1,89,6,5,2018-01,Saturday
+971,B-25950,2018-01-13,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q1,54,27,2,2018-01,Saturday
+972,B-25878,2018-11-24,Mumbai,Credit Card,West,Maharashtra,Clothing,T-shirt,Q4,84,41,3,2018-11,Saturday
+973,B-25773,2018-09-06,Thiruvananthapuram,UPI,South,Kerala,Electronics,Electronic Games,Q3,209,-21,2,2018-09,Thursday
+974,B-26081,2018-03-22,Chennai,UPI,South,Tamil Nadu,Clothing,Stole,Q1,79,33,4,2018-03,Thursday
+975,B-26027,2018-02-20,Kohima,COD,Northeast,Nagaland,Clothing,T-shirt,Q1,54,8,4,2018-02,Tuesday
+976,B-25967,2018-01-21,Prayagraj,Debit Card,North,Uttar Pradesh,Clothing,Saree,Q1,229,59,9,2018-01,Sunday
+977,B-25901,2018-12-10,Surat,UPI,West,Gujarat,Clothing,Handkerchief,Q4,158,38,3,2018-12,Monday
+978,B-25951,2018-01-13,Kolkata,Debit Card,East,West Bengal,Electronics,Phones,Q1,248,105,2,2018-01,Saturday
+979,B-25853,2018-11-08,Ahmedabad,UPI,West,Gujarat,Clothing,Saree,Q4,199,6,2,2018-11,Thursday
+980,B-25923,2018-12-27,Mumbai,Debit Card,West,Maharashtra,Clothing,Trousers,Q4,253,-11,1,2018-12,Thursday
+981,B-25793,2018-09-24,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Saree,Q3,257,-252,4,2018-09,Monday
+982,B-26068,2018-03-16,Jaipur,COD,North,Rajasthan,Electronics,Accessories,Q1,193,33,5,2018-03,Friday
+983,B-26080,2018-03-22,Kashmir,COD,North,Jammu and Kashmir,Clothing,T-shirt,Q1,109,35,6,2018-03,Thursday
+984,B-25843,2018-11-03,Mumbai,COD,West,Maharashtra,Electronics,Accessories,Q4,214,30,3,2018-11,Saturday
+985,B-26002,2018-02-08,Delhi,COD,North,Delhi,Clothing,Saree,Q1,141,7,7,2018-02,Thursday
+986,B-25993,2018-02-03,Delhi,UPI,North,Delhi,Furniture,Furnishings,Q1,201,32,4,2018-02,Saturday
+987,B-26070,2018-03-18,Bangalore,COD,South,Karnataka,Clothing,Shirt,Q1,54,12,4,2018-03,Sunday
+988,B-25887,2018-12-01,Prayagraj,EMI,North,Uttar Pradesh,Clothing,Shirt,Q4,83,6,6,2018-12,Saturday
+989,B-25654,2018-05-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,54,-3,3,2018-05,Thursday
+990,B-25898,2018-12-07,Udaipur,COD,North,Rajasthan,Clothing,T-shirt,Q4,53,5,3,2018-12,Friday
+991,B-25664,2018-05-20,Patna,Debit Card,East,Bihar,Electronics,Phones,Q2,258,-27,2,2018-05,Sunday
+992,B-26012,2018-02-13,Pune,COD,West,Maharashtra,Clothing,Saree,Q1,199,8,2,2018-02,Tuesday
+993,B-25979,2018-01-27,Indore,EMI,Central,Madhya Pradesh,Clothing,Kurti,Q1,82,-27,3,2018-01,Saturday
+994,B-26054,2018-03-10,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q1,139,36,3,2018-03,Saturday
+995,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q3,53,15,2,2018-08,Tuesday
+996,B-25623,2018-04-22,Kolkata,COD,East,West Bengal,Clothing,Stole,Q2,53,1,4,2018-04,Sunday
+997,B-25824,2018-10-20,Indore,COD,Central,Madhya Pradesh,Furniture,Furnishings,Q4,101,38,2,2018-10,Saturday
+998,B-25754,2018-08-18,Patna,Debit Card,East,Bihar,Electronics,Printers,Q3,262,215,2,2018-08,Saturday
+999,B-25693,2018-06-18,Bhopal,EMI,Central,Madhya Pradesh,Clothing,T-shirt,Q2,82,-39,5,2018-06,Monday
+1000,B-25638,2018-04-26,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q2,154,39,3,2018-04,Thursday
+1001,B-25922,2018-12-26,Surat,COD,West,Gujarat,Clothing,Stole,Q4,52,18,2,2018-12,Wednesday
+1002,B-25919,2018-12-23,Udaipur,UPI,North,Rajasthan,Electronics,Electronic Games,Q4,1599,37,6,2018-12,Sunday
+1003,B-25989,2018-02-01,Delhi,UPI,North,Delhi,Clothing,Handkerchief,Q1,338,41,7,2018-02,Thursday
+1004,B-25999,2018-02-05,Delhi,COD,North,Delhi,Electronics,Electronic Games,Q1,51,-49,2,2018-02,Monday
+1005,B-25661,2018-05-17,Kashmir,COD,North,Jammu and Kashmir,Furniture,Chairs,Q2,224,-81,3,2018-05,Thursday
+1006,B-26099,2018-03-30,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,207,37,4,2018-03,Friday
+1007,B-25866,2018-11-16,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q4,51,14,2,2018-11,Friday
+1008,B-26098,2018-03-29,Kashmir,EMI,North,Jammu and Kashmir,Electronics,Accessories,Q1,82,8,3,2018-03,Thursday
+1009,B-26062,2018-03-15,Goa,COD,West,Goa,Clothing,Stole,Q1,50,-17,2,2018-03,Thursday
+1010,B-25761,2018-08-25,Mathura,Debit Card,North,Uttar Pradesh,Electronics,Electronic Games,Q3,263,-31,9,2018-08,Saturday
+1011,B-25843,2018-11-03,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,50,7,6,2018-11,Saturday
+1012,B-25683,2018-06-08,Thiruvananthapuram,UPI,South,Kerala,Electronics,Phones,Q2,245,-3,4,2018-06,Friday
+1013,B-25959,2018-01-18,Indore,EMI,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,82,24,6,2018-01,Thursday
+1014,B-25787,2018-09-20,Kashmir,COD,North,Jammu and Kashmir,Electronics,Accessories,Q3,229,-41,8,2018-09,Thursday
+1015,B-25951,2018-01-13,Kolkata,COD,East,West Bengal,Electronics,Electronic Games,Q1,50,14,1,2018-01,Saturday
+1016,B-26056,2018-03-10,Patna,COD,East,Bihar,Electronics,Accessories,Q1,220,40,2,2018-03,Saturday
+1017,B-25643,2018-04-29,Kashmir,Debit Card,North,Jammu and Kashmir,Electronics,Electronic Games,Q2,263,-63,2,2018-04,Sunday
+1018,B-26093,2018-03-27,Pune,EMI,West,Maharashtra,Clothing,Leggings,Q1,81,-41,5,2018-03,Tuesday
+1019,B-25775,2018-09-08,Chandigarh,COD,North,Haryana,Clothing,Stole,Q3,50,-17,2,2018-09,Saturday
+1020,B-26093,2018-03-27,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q1,49,5,4,2018-03,Tuesday
+1021,B-25851,2018-11-06,Kohima,UPI,Northeast,Nagaland,Clothing,T-shirt,Q4,237,47,9,2018-11,Tuesday
+1022,B-25685,2018-06-10,Indore,Debit Card,Central,Madhya Pradesh,Furniture,Furnishings,Q2,264,-30,3,2018-06,Sunday
+1023,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q2,49,3,1,2018-05,Monday
+1024,B-25793,2018-09-24,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q3,63,-24,6,2018-09,Monday
+1025,B-25708,2018-07-01,Indore,EMI,Central,Madhya Pradesh,Clothing,Stole,Q3,81,-51,7,2018-07,Sunday
+1026,B-25847,2018-11-03,Chandigarh,Debit Card,North,Haryana,Furniture,Furnishings,Q4,264,71,10,2018-11,Saturday
+1027,B-25954,2018-01-14,Ahmedabad,COD,West,Gujarat,Clothing,Shirt,Q1,48,11,2,2018-01,Sunday
+1028,B-25997,2018-02-04,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q1,48,15,1,2018-02,Sunday
+1029,B-25650,2018-05-06,Mumbai,UPI,West,Maharashtra,Electronics,Printers,Q2,245,-78,2,2018-05,Sunday
+1030,B-25883,2018-11-27,Surat,UPI,West,Gujarat,Clothing,Handkerchief,Q4,146,42,5,2018-11,Tuesday
+1031,B-25945,2018-01-11,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q1,245,10,2,2018-01,Thursday
+1032,B-25981,2018-01-28,Delhi,UPI,North,Delhi,Furniture,Bookcases,Q1,245,91,2,2018-01,Sunday
+1033,B-25862,2018-11-15,Patna,EMI,East,Bihar,Clothing,Stole,Q4,80,3,3,2018-11,Thursday
+1034,B-25877,2018-11-24,Surat,Debit Card,West,Gujarat,Furniture,Chairs,Q4,269,33,5,2018-11,Saturday
+1035,B-26090,2018-03-27,Kohima,EMI,Northeast,Nagaland,Clothing,Stole,Q1,80,22,3,2018-03,Tuesday
+1036,B-26050,2018-03-06,Jaipur,COD,North,Rajasthan,Clothing,Handkerchief,Q1,284,44,6,2018-03,Tuesday
+1037,B-26072,2018-03-20,Mumbai,COD,West,Maharashtra,Electronics,Electronic Games,Q1,313,44,3,2018-03,Tuesday
+1038,B-25916,2018-12-20,Surat,EMI,West,Gujarat,Clothing,Skirt,Q4,80,-26,9,2018-12,Thursday
+1039,B-25722,2018-07-17,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q3,48,-8,8,2018-07,Tuesday
+1040,B-25746,2018-08-10,Pune,UPI,West,Maharashtra,Clothing,Saree,Q3,87,16,2,2018-08,Friday
+1041,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Furniture,Furnishings,Q3,47,-114,5,2018-08,Friday
+1042,B-25956,2018-01-17,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q1,140,28,2,2018-01,Wednesday
+1043,B-25996,2018-02-04,Delhi,COD,North,Delhi,Clothing,Stole,Q1,47,1,2,2018-02,Sunday
+1044,B-25896,2018-12-05,Mumbai,EMI,West,Maharashtra,Furniture,Furnishings,Q4,79,-2,2,2018-12,Wednesday
+1045,B-25796,2018-09-24,Mumbai,EMI,West,Maharashtra,Clothing,Stole,Q3,78,-64,7,2018-09,Monday
+1046,B-25798,2018-10-01,Hyderabad,COD,South,Andhra Pradesh,Clothing,Stole,Q4,47,-3,2,2018-10,Monday
+1047,B-26043,2018-03-01,Gangtok,UPI,Northeast,Sikkim,Clothing,Stole,Q1,185,48,4,2018-03,Thursday
+1048,B-26028,2018-02-20,Hyderabad,EMI,South,Andhra Pradesh,Clothing,Shirt,Q1,77,36,2,2018-02,Tuesday
+1049,B-25812,2018-10-10,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,259,47,5,2018-10,Wednesday
+1050,B-25605,2018-04-05,Kolkata,EMI,East,West Bengal,Clothing,Saree,Q2,75,0,7,2018-04,Thursday
+1051,B-25702,2018-06-27,Mumbai,EMI,West,Maharashtra,Clothing,Shirt,Q2,75,0,3,2018-06,Wednesday
+1052,B-25940,2018-01-06,Goa,COD,West,Goa,Clothing,Leggings,Q1,46,0,4,2018-01,Saturday
+1053,B-26087,2018-03-26,Simla,COD,North,Himachal Pradesh,Clothing,Handkerchief,Q1,46,13,3,2018-03,Monday
+1054,B-25955,2018-01-16,Pune,COD,West,Maharashtra,Electronics,Phones,Q1,200,13,5,2018-01,Tuesday
+1055,B-25626,2018-04-23,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q2,46,-14,1,2018-04,Monday
+1056,B-25811,2018-10-10,Mumbai,UPI,West,Maharashtra,Clothing,Handkerchief,Q4,126,52,4,2018-10,Wednesday
+1057,B-25856,2018-11-10,Mumbai,EMI,West,Maharashtra,Clothing,Stole,Q4,74,29,3,2018-11,Saturday
+1058,B-25628,2018-04-24,Patna,COD,East,Bihar,Clothing,Skirt,Q2,45,13,4,2018-04,Tuesday
+1059,B-26016,2018-02-14,Bangalore,UPI,South,Karnataka,Clothing,Shirt,Q1,74,9,3,2018-02,Wednesday
+1060,B-25999,2018-02-05,Delhi,UPI,North,Delhi,Electronics,Phones,Q1,129,11,2,2018-02,Monday
+1061,B-26043,2018-03-01,Gangtok,UPI,Northeast,Sikkim,Clothing,Stole,Q1,122,50,7,2018-03,Thursday
+1062,B-25743,2018-08-07,Kohima,UPI,Northeast,Nagaland,Clothing,Stole,Q3,74,-51,3,2018-08,Tuesday
+1063,B-26014,2018-02-13,Jaipur,Debit Card,North,Rajasthan,Furniture,Chairs,Q1,278,39,5,2018-02,Tuesday
+1064,B-25876,2018-11-24,Amritsar,Debit Card,North,Punjab,Clothing,Trousers,Q4,282,14,4,2018-11,Saturday
+1065,B-25785,2018-09-15,Kolkata,COD,East,West Bengal,Clothing,T-shirt,Q3,45,0,2,2018-09,Saturday
+1066,B-25810,2018-10-10,Chandigarh,COD,North,Punjab,Clothing,Shirt,Q4,45,6,3,2018-10,Wednesday
+1067,B-25833,2018-10-29,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,45,16,3,2018-10,Monday
+1068,B-25931,2018-01-04,Mumbai,UPI,West,Maharashtra,Furniture,Chairs,Q1,73,-36,3,2018-01,Thursday
+1069,B-25852,2018-11-07,Hyderabad,COD,South,Andhra Pradesh,Clothing,Handkerchief,Q4,45,12,4,2018-11,Wednesday
+1070,B-25738,2018-08-02,Chandigarh,UPI,North,Punjab,Clothing,Saree,Q3,72,-6,3,2018-08,Thursday
+1071,B-25921,2018-12-25,Amritsar,UPI,North,Punjab,Electronics,Accessories,Q4,71,-44,5,2018-12,Tuesday
+1072,B-25685,2018-06-10,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q2,45,-2,4,2018-06,Sunday
+1073,B-25996,2018-02-04,Delhi,Debit Card,North,Delhi,Clothing,Shirt,Q1,286,140,6,2018-02,Sunday
+1074,B-25663,2018-05-19,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Printers,Q2,294,138,2,2018-05,Saturday
+1075,B-25888,2018-12-02,Amritsar,COD,North,Punjab,Electronics,Phones,Q4,223,4,3,2018-12,Sunday
+1076,B-25677,2018-06-02,Kolkata,UPI,East,West Bengal,Electronics,Accessories,Q2,20,-2,1,2018-06,Saturday
+1077,B-26045,2018-03-03,Kohima,Debit Card,Northeast,Nagaland,Furniture,Furnishings,Q1,302,75,6,2018-03,Saturday
+1078,B-26002,2018-02-08,Delhi,UPI,North,Delhi,Clothing,Saree,Q1,113,28,2,2018-02,Thursday
+1079,B-25953,2018-01-14,Hyderabad,COD,South,Andhra Pradesh,Clothing,Handkerchief,Q1,44,2,3,2018-01,Sunday
+1080,B-25617,2018-04-17,Kohima,Debit Card,Northeast,Nagaland,Electronics,Electronic Games,Q2,305,-270,5,2018-04,Tuesday
+1081,B-25702,2018-06-27,Mumbai,Debit Card,West,Maharashtra,Clothing,Saree,Q2,306,-147,3,2018-06,Wednesday
+1082,B-25799,2018-10-01,Ahmedabad,UPI,West,Gujarat,Clothing,Stole,Q4,70,-64,5,2018-10,Monday
+1083,B-25985,2018-01-31,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q1,44,11,4,2018-01,Wednesday
+1084,B-25952,2018-01-13,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,44,14,3,2018-01,Saturday
+1085,B-25754,2018-08-18,Patna,Debit Card,East,Bihar,Clothing,Saree,Q3,319,312,5,2018-08,Saturday
+1086,B-25770,2018-09-02,Indore,UPI,Central,Madhya Pradesh,Furniture,Chairs,Q3,287,-280,12,2018-09,Sunday
+1087,B-25954,2018-01-14,Ahmedabad,COD,West,Gujarat,Clothing,Stole,Q1,44,10,3,2018-01,Sunday
+1088,B-25657,2018-05-13,Bhopal,COD,Central,Madhya Pradesh,Furniture,Chairs,Q2,288,-180,4,2018-05,Sunday
+1089,B-25801,2018-10-01,Bhopal,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,49,-31,2,2018-10,Monday
+1090,B-26000,2018-02-06,Delhi,COD,North,Delhi,Clothing,Skirt,Q1,43,-10,4,2018-02,Tuesday
+1091,B-25897,2018-12-06,Indore,COD,Central,Madhya Pradesh,Clothing,Stole,Q4,43,5,3,2018-12,Thursday
+1092,B-25681,2018-06-04,Indore,UPI,Central,Madhya Pradesh,Electronics,Accessories,Q2,68,-27,3,2018-06,Monday
+1093,B-25852,2018-11-07,Hyderabad,Debit Card,South,Andhra Pradesh,Electronics,Printers,Q4,320,144,1,2018-11,Wednesday
+1094,B-26067,2018-03-16,Bhopal,UPI,Central,Madhya Pradesh,Clothing,T-shirt,Q1,67,2,4,2018-03,Friday
+1095,B-25601,2018-04-01,Ahmedabad,UPI,West,Gujarat,Clothing,Stole,Q2,66,-12,5,2018-04,Sunday
+1096,B-25804,2018-10-05,Bangalore,Debit Card,South,Karnataka,Electronics,Printers,Q4,321,26,3,2018-10,Friday
+1097,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q3,43,-5,2,2018-08,Tuesday
+1098,B-25630,2018-04-24,Chandigarh,COD,North,Punjab,Clothing,Kurti,Q2,114,-39,5,2018-04,Tuesday
+1099,B-25899,2018-12-08,Prayagraj,COD,North,Uttar Pradesh,Clothing,Saree,Q4,43,17,1,2018-12,Saturday
+1100,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Clothing,Shirt,Q3,43,21,3,2018-08,Tuesday
+1101,B-26081,2018-03-22,Chennai,COD,South,Tamil Nadu,Clothing,Saree,Q1,637,50,5,2018-03,Thursday
+1102,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Electronics,Printers,Q4,300,42,2,2018-11,Tuesday
+1103,B-26036,2018-02-23,Mumbai,UPI,West,Maharashtra,Furniture,Furnishings,Q1,341,44,7,2018-02,Friday
+1104,B-25704,2018-06-29,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q2,102,0,3,2018-06,Friday
+1105,B-25761,2018-08-25,Mathura,Debit Card,North,Uttar Pradesh,Electronics,Electronic Games,Q3,328,-15,3,2018-08,Saturday
+1106,B-25978,2018-01-27,Mumbai,Debit Card,West,Maharashtra,Clothing,Stole,Q1,341,160,7,2018-01,Saturday
+1107,B-26077,2018-03-22,Jaipur,UPI,North,Rajasthan,Clothing,Handkerchief,Q1,62,11,7,2018-03,Thursday
+1108,B-25981,2018-01-28,Delhi,COD,North,Delhi,Clothing,Leggings,Q1,42,13,3,2018-01,Sunday
+1109,B-26043,2018-03-01,Gangtok,UPI,Northeast,Sikkim,Clothing,Handkerchief,Q1,62,28,5,2018-03,Thursday
+1110,B-25896,2018-12-05,Mumbai,COD,West,Maharashtra,Clothing,Kurti,Q4,42,7,2,2018-12,Wednesday
+1111,B-25790,2018-09-23,Patna,COD,East,Bihar,Electronics,Electronic Games,Q3,42,-3,1,2018-09,Sunday
+1112,B-25789,2018-09-22,Lucknow,UPI,North,Uttar Pradesh,Furniture,Bookcases,Q3,313,-13,5,2018-09,Saturday
+1113,B-26061,2018-03-14,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q1,109,52,2,2018-03,Wednesday
+1114,B-25923,2018-12-27,Mumbai,COD,West,Maharashtra,Electronics,Accessories,Q4,226,58,3,2018-12,Thursday
+1115,B-25868,2018-11-18,Goa,UPI,West,Goa,Electronics,Phones,Q4,62,-1,1,2018-11,Sunday
+1116,B-25777,2018-09-10,Indore,UPI,Central,Madhya Pradesh,Electronics,Accessories,Q3,61,-25,4,2018-09,Monday
+1117,B-25999,2018-02-05,Delhi,COD,North,Delhi,Clothing,Handkerchief,Q1,222,74,5,2018-02,Monday
+1118,B-25854,2018-11-08,Pune,Debit Card,West,Maharashtra,Furniture,Furnishings,Q4,342,-154,7,2018-11,Thursday
+1119,B-25667,2018-05-23,Chandigarh,Debit Card,North,Haryana,Clothing,Saree,Q2,344,-34,3,2018-05,Wednesday
+1120,B-25829,2018-10-25,Chandigarh,Debit Card,North,Haryana,Clothing,Handkerchief,Q4,345,38,7,2018-10,Thursday
+1121,B-25705,2018-06-30,Indore,COD,Central,Madhya Pradesh,Electronics,Electronic Games,Q2,46,0,2,2018-06,Saturday
+1122,B-25843,2018-11-03,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q4,255,74,5,2018-11,Saturday
+1123,B-25958,2018-01-18,Kolkata,UPI,East,West Bengal,Clothing,Saree,Q1,360,32,3,2018-01,Thursday
+1124,B-25893,2018-12-04,Mathura,UPI,North,Uttar Pradesh,Electronics,Printers,Q4,372,59,3,2018-12,Tuesday
+1125,B-25855,2018-11-08,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,61,30,2,2018-11,Thursday
+1126,B-25616,2018-04-15,Goa,COD,West,Goa,Clothing,Handkerchief,Q2,42,12,5,2018-04,Sunday
+1127,B-25630,2018-04-24,Chandigarh,COD,North,Punjab,Clothing,Kurti,Q2,42,-26,2,2018-04,Tuesday
+1128,B-25936,2018-01-05,Chandigarh,UPI,North,Punjab,Clothing,Saree,Q1,61,25,4,2018-01,Friday
+1129,B-25830,2018-10-26,Simla,COD,North,Himachal Pradesh,Clothing,Handkerchief,Q4,41,11,6,2018-10,Friday
+1130,B-25930,2018-01-03,Chandigarh,COD,North,Punjab,Clothing,T-shirt,Q1,40,13,3,2018-01,Wednesday
+1131,B-25808,2018-10-08,Patna,UPI,East,Bihar,Clothing,Stole,Q4,59,21,2,2018-10,Monday
+1132,B-25979,2018-01-27,Indore,UPI,Central,Madhya Pradesh,Clothing,Shirt,Q1,57,27,2,2018-01,Saturday
+1133,B-25687,2018-06-11,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q2,17,6,1,2018-06,Monday
+1134,B-26087,2018-03-26,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q1,40,10,2,2018-03,Monday
+1135,B-25764,2018-08-28,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q3,349,-24,2,2018-08,Tuesday
+1136,B-25782,2018-09-15,Mumbai,UPI,West,Maharashtra,Furniture,Chairs,Q3,335,-22,7,2018-09,Saturday
+1137,B-25854,2018-11-08,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q4,40,16,3,2018-11,Thursday
+1138,B-26085,2018-03-26,Chandigarh,COD,North,Punjab,Clothing,Stole,Q1,40,17,2,2018-03,Monday
+1139,B-25630,2018-04-24,Chandigarh,COD,North,Punjab,Clothing,Stole,Q2,40,-7,3,2018-04,Tuesday
+1140,B-25999,2018-02-05,Delhi,Debit Card,North,Delhi,Clothing,Stole,Q1,352,74,8,2018-02,Monday
+1141,B-25648,2018-05-04,Chandigarh,UPI,North,Punjab,Clothing,Saree,Q2,55,-26,4,2018-05,Friday
+1142,B-25952,2018-01-13,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Trousers,Q1,352,18,5,2018-01,Saturday
+1143,B-25710,2018-07-05,Pune,UPI,West,Maharashtra,Clothing,T-shirt,Q3,53,-18,4,2018-07,Thursday
+1144,B-25685,2018-06-10,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q2,51,7,2,2018-06,Sunday
+1145,B-25740,2018-08-03,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q3,40,-37,3,2018-08,Friday
+1146,B-25973,2018-01-24,Mathura,COD,North,Uttar Pradesh,Clothing,Leggings,Q1,39,14,5,2018-01,Wednesday
+1147,B-25769,2018-09-02,Mumbai,Debit Card,West,Maharashtra,Clothing,Saree,Q3,355,-4,2,2018-09,Sunday
+1148,B-25687,2018-06-11,Mumbai,Debit Card,West,Maharashtra,Clothing,Saree,Q2,357,139,2,2018-06,Monday
+1149,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Clothing,Kurti,Q2,38,18,1,2018-04,Tuesday
+1150,B-26050,2018-03-06,Jaipur,COD,North,Rajasthan,Clothing,Stole,Q1,38,9,2,2018-03,Tuesday
+1151,B-25748,2018-08-12,Jaipur,UPI,North,Rajasthan,Clothing,Shirt,Q3,141,10,4,2018-08,Sunday
+1152,B-25833,2018-10-29,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,36,4,9,2018-10,Monday
+1153,B-25930,2018-01-03,Chandigarh,COD,North,Punjab,Electronics,Electronic Games,Q1,351,-94,5,2018-01,Wednesday
+1154,B-26035,2018-02-23,Kashmir,Debit Card,North,Jammu and Kashmir,Electronics,Electronic Games,Q1,369,15,3,2018-02,Friday
+1155,B-25851,2018-11-06,Kohima,EMI,Northeast,Nagaland,Clothing,Handkerchief,Q4,53,24,6,2018-11,Tuesday
+1156,B-25718,2018-07-12,Mumbai,Debit Card,West,Maharashtra,Furniture,Bookcases,Q3,371,115,1,2018-07,Thursday
+1157,B-25898,2018-12-07,Udaipur,COD,North,Rajasthan,Clothing,Saree,Q4,499,33,4,2018-12,Friday
+1158,B-25893,2018-12-04,Mathura,COD,North,Uttar Pradesh,Clothing,Shirt,Q4,223,62,7,2018-12,Tuesday
+1159,B-25983,2018-01-30,Delhi,EMI,North,Delhi,Clothing,T-shirt,Q1,50,-4,6,2018-01,Tuesday
+1160,B-26056,2018-03-10,Patna,Debit Card,East,Bihar,Electronics,Phones,Q1,391,90,6,2018-03,Saturday
+1161,B-25715,2018-07-10,Kashmir,Debit Card,North,Jammu and Kashmir,Electronics,Phones,Q3,416,137,3,2018-07,Tuesday
+1162,B-25702,2018-06-27,Mumbai,Debit Card,West,Maharashtra,Furniture,Chairs,Q2,424,-17,9,2018-06,Wednesday
+1163,B-25618,2018-04-18,Hyderabad,COD,South,Andhra Pradesh,Furniture,Bookcases,Q2,362,127,1,2018-04,Wednesday
+1164,B-25643,2018-04-29,Kashmir,COD,North,Jammu and Kashmir,Electronics,Electronic Games,Q2,36,-7,1,2018-04,Sunday
+1165,B-25961,2018-01-18,Ahmedabad,COD,West,Gujarat,Clothing,Skirt,Q1,34,-10,3,2018-01,Thursday
+1166,B-25873,2018-11-23,Indore,UPI,Central,Madhya Pradesh,Electronics,Electronic Games,Q4,367,73,3,2018-11,Friday
+1167,B-26053,2018-03-09,Kashmir,Debit Card,North,Jammu and Kashmir,Clothing,Saree,Q1,425,208,7,2018-03,Friday
+1168,B-25683,2018-06-08,Thiruvananthapuram,Debit Card,South,Kerala,Electronics,Printers,Q2,433,26,3,2018-06,Friday
+1169,B-25718,2018-07-12,Mumbai,Debit Card,West,Maharashtra,Furniture,Bookcases,Q3,460,31,3,2018-07,Thursday
+1170,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Clothing,Kurti,Q3,62,-56,5,2018-08,Friday
+1171,B-25852,2018-11-07,Hyderabad,EMI,South,Andhra Pradesh,Clothing,Stole,Q4,50,16,1,2018-11,Wednesday
+1172,B-25914,2018-12-18,Delhi,Debit Card,North,Delhi,Furniture,Chairs,Q4,460,-143,3,2018-12,Tuesday
+1173,B-26083,2018-03-24,Patna,COD,East,Bihar,Clothing,Saree,Q1,34,3,3,2018-03,Saturday
+1174,B-25857,2018-11-10,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q4,227,59,2,2018-11,Saturday
+1175,B-25939,2018-01-05,Gangtok,Debit Card,Northeast,Sikkim,Electronics,Electronic Games,Q1,469,33,4,2018-01,Friday
+1176,B-25851,2018-11-06,Kohima,UPI,Northeast,Nagaland,Clothing,Saree,Q4,103,46,2,2018-11,Tuesday
+1177,B-25699,2018-06-24,Lucknow,COD,North,Uttar Pradesh,Clothing,Leggings,Q2,34,-13,5,2018-06,Sunday
+1178,B-26078,2018-03-22,Kolkata,COD,East,West Bengal,Clothing,Stole,Q1,137,63,3,2018-03,Thursday
+1179,B-26075,2018-03-21,Pune,COD,West,Maharashtra,Clothing,Stole,Q1,34,12,2,2018-03,Wednesday
+1180,B-25956,2018-01-17,Mumbai,Debit Card,West,Maharashtra,Electronics,Phones,Q1,474,56,4,2018-01,Wednesday
+1181,B-25861,2018-11-15,Lucknow,EMI,North,Uttar Pradesh,Clothing,Stole,Q4,50,3,2,2018-11,Thursday
+1182,B-25777,2018-09-10,Indore,UPI,Central,Madhya Pradesh,Clothing,Kurti,Q3,69,-67,4,2018-09,Monday
+1183,B-25634,2018-04-26,Goa,UPI,West,Goa,Furniture,Chairs,Q2,389,-83,3,2018-04,Thursday
+1184,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Clothing,Stole,Q3,77,-43,8,2018-08,Friday
+1185,B-25687,2018-06-11,Mumbai,COD,West,Maharashtra,Clothing,T-shirt,Q2,51,21,3,2018-06,Monday
+1186,B-25885,2018-11-28,Indore,UPI,Central,Madhya Pradesh,Furniture,Bookcases,Q4,394,146,2,2018-11,Wednesday
+1187,B-25767,2018-08-31,Kolkata,EMI,East,West Bengal,Clothing,Saree,Q3,48,-22,2,2018-08,Friday
+1188,B-25961,2018-01-18,Ahmedabad,COD,West,Gujarat,Clothing,Leggings,Q1,34,-12,5,2018-01,Thursday
+1189,B-25923,2018-12-27,Mumbai,Debit Card,West,Maharashtra,Electronics,Printers,Q4,484,28,3,2018-12,Thursday
+1190,B-25799,2018-10-01,Ahmedabad,EMI,West,Gujarat,Clothing,Saree,Q4,47,-27,4,2018-10,Monday
+1191,B-25955,2018-01-16,Pune,EMI,West,Maharashtra,Clothing,Skirt,Q1,45,8,4,2018-01,Tuesday
+1192,B-26015,2018-02-14,Kolkata,COD,East,West Bengal,Clothing,Saree,Q1,128,55,1,2018-02,Wednesday
+1193,B-26051,2018-03-07,Kolkata,COD,East,West Bengal,Furniture,Bookcases,Q1,669,74,5,2018-03,Wednesday
+1194,B-25822,2018-10-18,Bangalore,COD,South,Karnataka,Clothing,Saree,Q4,34,13,2,2018-10,Thursday
+1195,B-25989,2018-02-01,Delhi,Credit Card,North,Delhi,Clothing,Handkerchief,Q1,44,14,3,2018-02,Thursday
+1196,B-25910,2018-12-14,Delhi,COD,North,Delhi,Clothing,Shirt,Q4,33,1,2,2018-12,Friday
+1197,B-25956,2018-01-17,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,33,10,3,2018-01,Wednesday
+1198,B-25986,2018-01-31,Udaipur,Debit Card,North,Rajasthan,Electronics,Printers,Q1,487,-23,3,2018-01,Wednesday
+1199,B-26098,2018-03-29,Kashmir,Debit Card,North,Jammu and Kashmir,Furniture,Chairs,Q1,497,179,3,2018-03,Thursday
+1200,B-26061,2018-03-14,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Accessories,Q1,508,203,2,2018-03,Wednesday
+1201,B-25954,2018-01-14,Ahmedabad,Debit Card,West,Gujarat,Electronics,Electronic Games,Q1,524,-25,2,2018-01,Sunday
+1202,B-26034,2018-02-23,Bangalore,UPI,South,Karnataka,Electronics,Accessories,Q1,425,183,5,2018-02,Friday
+1203,B-25909,2018-12-13,Pune,COD,West,Maharashtra,Clothing,Saree,Q4,168,56,3,2018-12,Thursday
+1204,B-25692,2018-06-17,Indore,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q2,141,28,7,2018-06,Sunday
+1205,B-25959,2018-01-18,Indore,UPI,Central,Madhya Pradesh,Furniture,Chairs,Q1,429,17,3,2018-01,Thursday
+1206,B-25745,2018-08-09,Ahmedabad,Credit Card,West,Gujarat,Clothing,Stole,Q3,44,-8,3,2018-08,Thursday
+1207,B-25689,2018-06-14,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q2,149,136,3,2018-06,Thursday
+1208,B-25786,2018-09-19,Mathura,Credit Card,North,Uttar Pradesh,Clothing,Stole,Q3,44,-34,3,2018-09,Wednesday
+1209,B-25897,2018-12-06,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,33,10,3,2018-12,Thursday
+1210,B-26056,2018-03-10,Patna,COD,East,Bihar,Clothing,Handkerchief,Q1,33,9,2,2018-03,Saturday
+1211,B-25855,2018-11-08,Bhopal,UPI,Central,Madhya Pradesh,Electronics,Electronic Games,Q4,442,31,2,2018-11,Thursday
+1212,B-25667,2018-05-23,Chandigarh,Credit Card,North,Haryana,Clothing,Skirt,Q2,41,6,5,2018-05,Wednesday
+1213,B-25701,2018-06-26,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,33,-12,5,2018-06,Tuesday
+1214,B-26046,2018-03-04,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,32,3,8,2018-03,Sunday
+1215,B-25676,2018-06-01,Jaipur,COD,North,Rajasthan,Clothing,Shirt,Q2,32,6,3,2018-06,Friday
+1216,B-26045,2018-03-03,Kohima,UPI,Northeast,Nagaland,Clothing,Saree,Q1,179,77,1,2018-03,Saturday
+1217,B-25889,2018-12-03,Surat,COD,West,Gujarat,Clothing,Kurti,Q4,31,10,1,2018-12,Monday
+1218,B-25900,2018-12-09,Amritsar,COD,North,Punjab,Clothing,T-shirt,Q4,140,68,5,2018-12,Sunday
+1219,B-25685,2018-06-10,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Phones,Q2,529,137,3,2018-06,Sunday
+1220,B-25622,2018-04-22,Jaipur,Debit Card,North,Rajasthan,Clothing,Saree,Q2,534,0,3,2018-04,Sunday
+1221,B-25709,2018-07-01,Indore,Credit Card,Central,Madhya Pradesh,Furniture,Chairs,Q3,41,-6,1,2018-07,Sunday
+1222,B-25798,2018-10-01,Hyderabad,COD,South,Andhra Pradesh,Clothing,Saree,Q4,379,63,2,2018-10,Monday
+1223,B-25933,2018-01-04,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q1,81,-44,3,2018-01,Thursday
+1224,B-25793,2018-09-24,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,40,-33,5,2018-09,Monday
+1225,B-25951,2018-01-13,Kolkata,Credit Card,East,West Bengal,Electronics,Accessories,Q1,40,18,1,2018-01,Saturday
+1226,B-25656,2018-05-11,Pune,Debit Card,West,Maharashtra,Clothing,Saree,Q2,534,0,3,2018-05,Friday
+1227,B-26056,2018-03-10,Patna,COD,East,Bihar,Clothing,Handkerchief,Q1,31,9,2,2018-03,Saturday
+1228,B-25870,2018-11-20,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Handkerchief,Q4,473,-113,9,2018-11,Tuesday
+1229,B-25690,2018-06-15,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q2,31,-10,3,2018-06,Friday
+1230,B-25702,2018-06-27,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q2,31,-3,4,2018-06,Wednesday
+1231,B-25752,2018-08-14,Indore,UPI,Central,Madhya Pradesh,Clothing,T-shirt,Q3,91,15,6,2018-08,Tuesday
+1232,B-25781,2018-09-14,Ahmedabad,COD,West,Gujarat,Clothing,T-shirt,Q3,30,-25,2,2018-09,Friday
+1233,B-26038,2018-02-24,Patna,COD,East,Bihar,Clothing,T-shirt,Q1,30,6,1,2018-02,Saturday
+1234,B-25761,2018-08-25,Mathura,Credit Card,North,Uttar Pradesh,Clothing,Saree,Q3,40,0,3,2018-08,Saturday
+1235,B-25751,2018-08-14,Mumbai,Debit Card,West,Maharashtra,Electronics,Electronic Games,Q3,534,5,2,2018-08,Tuesday
+1236,B-25750,2018-08-14,Indore,Debit Card,Central,Madhya Pradesh,Furniture,Furnishings,Q3,539,-146,7,2018-08,Tuesday
+1237,B-25726,2018-07-21,Mumbai,UPI,West,Maharashtra,Furniture,Bookcases,Q3,490,-128,8,2018-07,Saturday
+1238,B-26048,2018-03-04,Pune,COD,West,Maharashtra,Electronics,Accessories,Q1,163,81,2,2018-03,Sunday
+1239,B-26051,2018-03-07,Kolkata,UPI,East,West Bengal,Clothing,T-shirt,Q1,184,85,6,2018-03,Wednesday
+1240,B-25614,2018-04-13,Simla,COD,North,Himachal Pradesh,Furniture,Bookcases,Q2,494,54,4,2018-04,Friday
+1241,B-25907,2018-12-11,Bhopal,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,30,11,5,2018-12,Tuesday
+1242,B-25789,2018-09-22,Lucknow,COD,North,Uttar Pradesh,Clothing,Kurti,Q3,30,0,1,2018-09,Saturday
+1243,B-26097,2018-03-28,Bangalore,Credit Card,South,Karnataka,Clothing,Leggings,Q1,39,-18,2,2018-03,Wednesday
+1244,B-25902,2018-12-10,Mumbai,COD,West,Maharashtra,Clothing,Trousers,Q4,1700,85,3,2018-12,Monday
+1245,B-25657,2018-05-13,Bhopal,UPI,Central,Madhya Pradesh,Electronics,Phones,Q2,332,-43,6,2018-05,Sunday
+1246,B-25854,2018-11-08,Pune,UPI,West,Maharashtra,Clothing,Handkerchief,Q4,436,131,9,2018-11,Thursday
+1247,B-25610,2018-04-09,Patna,COD,East,Bihar,Furniture,Furnishings,Q2,30,-5,2,2018-04,Monday
+1248,B-25733,2018-07-28,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q3,30,-10,2,2018-07,Saturday
+1249,B-25798,2018-10-01,Hyderabad,Credit Card,South,Andhra Pradesh,Clothing,Stole,Q4,38,-13,3,2018-10,Monday
+1250,B-25803,2018-10-05,Indore,UPI,Central,Madhya Pradesh,Furniture,Chairs,Q4,511,194,3,2018-10,Friday
+1251,B-25755,2018-08-19,Thiruvananthapuram,Credit Card,South,Kerala,Clothing,Saree,Q3,37,-53,3,2018-08,Sunday
+1252,B-25850,2018-11-05,Goa,COD,West,Goa,Electronics,Accessories,Q4,513,215,2,2018-11,Monday
+1253,B-25667,2018-05-23,Chandigarh,UPI,North,Haryana,Furniture,Bookcases,Q2,516,69,4,2018-05,Wednesday
+1254,B-25796,2018-09-24,Mumbai,Debit Card,West,Maharashtra,Clothing,Trousers,Q3,559,-19,2,2018-09,Monday
+1255,B-26013,2018-02-13,Bhopal,COD,Central,Madhya Pradesh,Clothing,Skirt,Q1,29,-10,3,2018-02,Tuesday
+1256,B-25683,2018-06-08,Thiruvananthapuram,UPI,South,Kerala,Clothing,Stole,Q2,148,52,5,2018-06,Friday
+1257,B-26054,2018-03-10,Mumbai,Debit Card,West,Maharashtra,Electronics,Electronic Games,Q1,559,-174,2,2018-03,Saturday
+1258,B-26010,2018-02-11,Patna,COD,East,Bihar,Electronics,Electronic Games,Q1,527,26,3,2018-02,Sunday
+1259,B-25979,2018-01-27,Indore,Debit Card,Central,Madhya Pradesh,Clothing,Saree,Q1,560,44,3,2018-01,Saturday
+1260,B-25973,2018-01-24,Mathura,Debit Card,North,Uttar Pradesh,Clothing,Stole,Q1,571,108,12,2018-01,Wednesday
+1261,B-25975,2018-01-25,Prayagraj,COD,North,Uttar Pradesh,Clothing,Skirt,Q1,29,2,3,2018-01,Thursday
+1262,B-26010,2018-02-11,Patna,COD,East,Bihar,Clothing,Stole,Q1,29,3,2,2018-02,Sunday
+1263,B-25767,2018-08-31,Kolkata,COD,East,West Bengal,Clothing,Saree,Q3,29,-3,3,2018-08,Friday
+1264,B-25815,2018-10-10,Kohima,Credit Card,Northeast,Nagaland,Clothing,Stole,Q4,35,14,2,2018-10,Wednesday
+1265,B-25853,2018-11-08,Ahmedabad,Debit Card,West,Gujarat,Electronics,Printers,Q4,579,139,3,2018-11,Thursday
+1266,B-25756,2018-08-20,Mumbai,COD,West,Maharashtra,Clothing,Leggings,Q3,29,-24,4,2018-08,Monday
+1267,B-25755,2018-08-19,Thiruvananthapuram,Debit Card,South,Kerala,Furniture,Bookcases,Q3,593,213,4,2018-08,Sunday
+1268,B-25996,2018-02-04,Delhi,COD,North,Delhi,Furniture,Furnishings,Q1,217,72,2,2018-02,Sunday
+1269,B-25619,2018-04-18,Ahmedabad,COD,West,Gujarat,Clothing,Saree,Q2,353,90,8,2018-04,Wednesday
+1270,B-26050,2018-03-06,Jaipur,COD,North,Rajasthan,Electronics,Printers,Q1,382,92,2,2018-03,Tuesday
+1271,B-26000,2018-02-06,Delhi,Debit Card,North,Delhi,Furniture,Chairs,Q1,597,93,4,2018-02,Tuesday
+1272,B-26058,2018-03-11,Chandigarh,COD,North,Punjab,Clothing,Handkerchief,Q1,212,97,7,2018-03,Sunday
+1273,B-25856,2018-11-10,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,689,90,5,2018-11,Saturday
+1274,B-26044,2018-03-02,Goa,COD,West,Goa,Clothing,Skirt,Q1,28,-10,3,2018-03,Friday
+1275,B-25654,2018-05-10,Mumbai,Credit Card,West,Maharashtra,Clothing,Handkerchief,Q2,34,12,3,2018-05,Thursday
+1276,B-26051,2018-03-07,Kolkata,Debit Card,East,West Bengal,Electronics,Electronic Games,Q1,600,-102,5,2018-03,Wednesday
+1277,B-25636,2018-04-26,Mumbai,UPI,West,Maharashtra,Clothing,Saree,Q2,637,113,5,2018-04,Thursday
+1278,B-25710,2018-07-05,Pune,Debit Card,West,Maharashtra,Furniture,Furnishings,Q3,616,-69,7,2018-07,Thursday
+1279,B-25656,2018-05-11,Pune,Debit Card,West,Maharashtra,Electronics,Electronic Games,Q2,624,37,2,2018-05,Friday
+1280,B-25919,2018-12-23,Udaipur,COD,North,Rajasthan,Clothing,T-shirt,Q4,28,4,1,2018-12,Sunday
+1281,B-25781,2018-09-14,Ahmedabad,UPI,West,Gujarat,Electronics,Printers,Q3,584,-444,7,2018-09,Friday
+1282,B-25899,2018-12-08,Prayagraj,COD,North,Uttar Pradesh,Clothing,Skirt,Q4,28,6,4,2018-12,Saturday
+1283,B-26093,2018-03-27,Pune,Credit Card,West,Maharashtra,Clothing,Saree,Q1,33,-1,1,2018-03,Tuesday
+1284,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Clothing,Handkerchief,Q3,27,-20,2,2018-08,Friday
+1285,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,27,5,2,2018-11,Tuesday
+1286,B-25762,2018-08-26,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q3,27,4,3,2018-08,Sunday
+1287,B-25625,2018-04-23,Kashmir,Debit Card,North,Jammu and Kashmir,Clothing,Saree,Q2,635,-349,5,2018-04,Monday
+1288,B-25857,2018-11-10,Indore,UPI,Central,Madhya Pradesh,Furniture,Bookcases,Q4,598,166,4,2018-11,Saturday
+1289,B-25919,2018-12-23,Udaipur,Debit Card,North,Rajasthan,Electronics,Printers,Q4,636,-204,2,2018-12,Sunday
+1290,B-25864,2018-11-15,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q4,27,9,2,2018-11,Thursday
+1291,B-25698,2018-06-23,Chennai,COD,South,Tamil Nadu,Clothing,Handkerchief,Q2,27,-6,4,2018-06,Saturday
+1292,B-25959,2018-01-18,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Phones,Q1,637,212,8,2018-01,Thursday
+1293,B-26073,2018-03-21,Indore,UPI,Central,Madhya Pradesh,Clothing,Stole,Q1,290,110,9,2018-03,Wednesday
+1294,B-25649,2018-05-05,Chandigarh,COD,North,Haryana,Clothing,Stole,Q2,27,-25,2,2018-05,Saturday
+1295,B-25806,2018-10-06,Indore,UPI,Central,Madhya Pradesh,Furniture,Tables,Q4,632,-114,4,2018-10,Saturday
+1296,B-25756,2018-08-20,Mumbai,Debit Card,West,Maharashtra,Electronics,Printers,Q3,643,-45,2,2018-08,Monday
+1297,B-26003,2018-02-08,Bhopal,Debit Card,Central,Madhya Pradesh,Furniture,Furnishings,Q1,652,13,6,2018-02,Thursday
+1298,B-25752,2018-08-14,Indore,Credit Card,Central,Madhya Pradesh,Furniture,Chairs,Q3,33,-27,1,2018-08,Tuesday
+1299,B-25783,2018-09-15,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,26,2,2,2018-09,Saturday
+1300,B-25802,2018-10-05,Mumbai,UPI,West,Maharashtra,Electronics,Accessories,Q4,633,-633,11,2018-10,Friday
+1301,B-25881,2018-11-25,Mathura,COD,North,Uttar Pradesh,Clothing,Leggings,Q4,26,9,2,2018-11,Sunday
+1302,B-25898,2018-12-07,Udaipur,UPI,North,Rajasthan,Clothing,Shirt,Q4,191,93,4,2018-12,Friday
+1303,B-25696,2018-06-21,Bangalore,UPI,South,Karnataka,Electronics,Printers,Q2,887,80,3,2018-06,Thursday
+1304,B-25826,2018-10-22,Mumbai,COD,West,Maharashtra,Electronics,Printers,Q4,637,261,2,2018-10,Monday
+1305,B-25745,2018-08-09,Ahmedabad,Debit Card,West,Gujarat,Furniture,Bookcases,Q3,670,15,5,2018-08,Thursday
+1306,B-25943,2018-01-09,Ahmedabad,COD,West,Gujarat,Clothing,Handkerchief,Q1,26,7,4,2018-01,Tuesday
+1307,B-26051,2018-03-07,Kolkata,Debit Card,East,West Bengal,Furniture,Bookcases,Q1,676,195,5,2018-03,Wednesday
+1308,B-25624,2018-04-22,Bangalore,COD,South,Karnataka,Clothing,Handkerchief,Q2,26,12,3,2018-04,Sunday
+1309,B-25723,2018-07-18,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q3,26,-24,1,2018-07,Wednesday
+1310,B-26052,2018-03-08,Bangalore,COD,South,Karnataka,Clothing,Stole,Q1,25,7,2,2018-03,Thursday
+1311,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Furniture,Chairs,Q2,24,-30,1,2018-04,Tuesday
+1312,B-25983,2018-01-30,Delhi,Credit Card,North,Delhi,Furniture,Chairs,Q1,32,-12,1,2018-01,Tuesday
+1313,B-25650,2018-05-06,Mumbai,Credit Card,West,Maharashtra,Clothing,Saree,Q2,31,-2,2,2018-05,Sunday
+1314,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Electronics,Printers,Q2,651,169,5,2018-05,Friday
+1315,B-26018,2018-02-14,Chennai,UPI,South,Tamil Nadu,Furniture,Furnishings,Q1,326,107,3,2018-02,Wednesday
+1316,B-25783,2018-09-15,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,30,-6,2,2018-09,Saturday
+1317,B-25951,2018-01-13,Kolkata,UPI,East,West Bengal,Clothing,Kurti,Q1,30,5,2,2018-01,Saturday
+1318,B-25974,2018-01-25,Udaipur,COD,North,Rajasthan,Furniture,Bookcases,Q1,662,240,2,2018-01,Thursday
+1319,B-25754,2018-08-18,Patna,UPI,East,Bihar,Clothing,Saree,Q3,30,-23,2,2018-08,Saturday
+1320,B-26073,2018-03-21,Indore,UPI,Central,Madhya Pradesh,Clothing,Saree,Q1,29,9,3,2018-03,Wednesday
+1321,B-25796,2018-09-24,Mumbai,UPI,West,Maharashtra,Electronics,Accessories,Q3,28,1,1,2018-09,Monday
+1322,B-25653,2018-05-08,Kohima,UPI,Northeast,Nagaland,Clothing,Saree,Q2,28,-3,2,2018-05,Tuesday
+1323,B-25884,2018-11-28,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q4,24,2,4,2018-11,Wednesday
+1324,B-25650,2018-05-06,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q2,28,-26,2,2018-05,Sunday
+1325,B-26045,2018-03-03,Kohima,UPI,Northeast,Nagaland,Clothing,Stole,Q1,27,5,1,2018-03,Saturday
+1326,B-25672,2018-05-28,Hyderabad,UPI,South,Andhra Pradesh,Clothing,Stole,Q2,27,-15,1,2018-05,Monday
+1327,B-25949,2018-01-13,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q1,24,11,3,2018-01,Saturday
+1328,B-25733,2018-07-28,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q3,23,-6,4,2018-07,Saturday
+1329,B-25697,2018-06-22,Kashmir,COD,North,Jammu and Kashmir,Electronics,Printers,Q2,322,193,5,2018-06,Friday
+1330,B-25893,2018-12-04,Mathura,Debit Card,North,Uttar Pradesh,Electronics,Accessories,Q4,688,-103,6,2018-12,Tuesday
+1331,B-25802,2018-10-05,Mumbai,COD,West,Maharashtra,Clothing,Shirt,Q4,23,-3,1,2018-10,Friday
+1332,B-25961,2018-01-18,Ahmedabad,UPI,West,Gujarat,Clothing,Skirt,Q1,26,3,3,2018-01,Thursday
+1333,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Electronics,Phones,Q3,68,-56,2,2018-08,Tuesday
+1334,B-25814,2018-10-10,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q4,462,169,4,2018-10,Wednesday
+1335,B-25702,2018-06-27,Mumbai,UPI,West,Maharashtra,Furniture,Tables,Q2,941,203,3,2018-06,Wednesday
+1336,B-25896,2018-12-05,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,23,4,2,2018-12,Wednesday
+1337,B-25969,2018-01-21,Surat,UPI,West,Gujarat,Electronics,Printers,Q1,720,43,2,2018-01,Sunday
+1338,B-25778,2018-09-11,Mumbai,UPI,West,Maharashtra,Electronics,Electronic Games,Q3,724,-447,4,2018-09,Tuesday
+1339,B-25859,2018-11-14,Indore,UPI,Central,Madhya Pradesh,Furniture,Bookcases,Q4,724,253,2,2018-11,Wednesday
+1340,B-25810,2018-10-10,Chandigarh,UPI,North,Punjab,Clothing,Handkerchief,Q4,26,10,4,2018-10,Wednesday
+1341,B-25616,2018-04-15,Goa,COD,West,Goa,Clothing,Handkerchief,Q2,22,-2,3,2018-04,Sunday
+1342,B-25633,2018-04-26,Gangtok,Debit Card,Northeast,Sikkim,Clothing,Saree,Q2,711,-8,4,2018-04,Thursday
+1343,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Clothing,T-shirt,Q3,107,31,5,2018-08,Friday
+1344,B-25764,2018-08-28,Pune,Debit Card,West,Maharashtra,Electronics,Phones,Q3,765,-153,2,2018-08,Tuesday
+1345,B-25864,2018-11-15,Mumbai,COD,West,Maharashtra,Clothing,Leggings,Q4,22,8,2,2018-11,Thursday
+1346,B-25725,2018-07-20,Kohima,UPI,Northeast,Nagaland,Clothing,Stole,Q3,26,-5,2,2018-07,Friday
+1347,B-25858,2018-11-13,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q4,22,8,3,2018-11,Tuesday
+1348,B-25817,2018-10-13,Mumbai,UPI,West,Maharashtra,Electronics,Printers,Q4,743,89,5,2018-10,Saturday
+1349,B-25703,2018-06-28,Indore,COD,Central,Madhya Pradesh,Clothing,Kurti,Q2,22,-15,4,2018-06,Thursday
+1350,B-25610,2018-04-09,Patna,Debit Card,East,Bihar,Electronics,Printers,Q2,781,594,6,2018-04,Monday
+1351,B-25652,2018-05-08,Goa,UPI,West,Goa,Clothing,Handkerchief,Q2,25,-2,5,2018-05,Tuesday
+1352,B-25891,2018-12-04,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,25,2,2,2018-12,Tuesday
+1353,B-25764,2018-08-28,Pune,COD,West,Maharashtra,Clothing,T-shirt,Q3,119,43,5,2018-08,Tuesday
+1354,B-25664,2018-05-20,Patna,Debit Card,East,Bihar,Electronics,Phones,Q2,785,52,2,2018-05,Sunday
+1355,B-25645,2018-05-01,Indore,UPI,Central,Madhya Pradesh,Electronics,Phones,Q2,183,-66,5,2018-05,Tuesday
+1356,B-26008,2018-02-09,Chennai,COD,South,Tamil Nadu,Clothing,Stole,Q1,22,4,1,2018-02,Friday
+1357,B-26061,2018-03-14,Indore,COD,Central,Madhya Pradesh,Clothing,Saree,Q1,642,180,5,2018-03,Wednesday
+1358,B-25781,2018-09-14,Ahmedabad,COD,West,Gujarat,Clothing,Trousers,Q3,767,-353,5,2018-09,Friday
+1359,B-25999,2018-02-05,Delhi,COD,North,Delhi,Electronics,Accessories,Q1,770,323,3,2018-02,Monday
+1360,B-25783,2018-09-15,Indore,COD,Central,Madhya Pradesh,Clothing,Shirt,Q3,21,-17,3,2018-09,Saturday
+1361,B-25800,2018-10-01,Pune,COD,West,Maharashtra,Clothing,Leggings,Q4,21,-6,3,2018-10,Monday
+1362,B-26093,2018-03-27,Pune,UPI,West,Maharashtra,Electronics,Accessories,Q1,492,187,2,2018-03,Tuesday
+1363,B-25638,2018-04-26,Pune,Debit Card,West,Maharashtra,Electronics,Printers,Q2,816,-96,3,2018-04,Thursday
+1364,B-26026,2018-02-19,Goa,Credit Card,West,Goa,Clothing,Kurti,Q1,25,2,3,2018-02,Monday
+1365,B-25902,2018-12-10,Mumbai,COD,West,Maharashtra,Electronics,Accessories,Q4,802,120,7,2018-12,Monday
+1366,B-25968,2018-01-21,Amritsar,UPI,North,Punjab,Electronics,Accessories,Q1,811,154,7,2018-01,Sunday
+1367,B-26099,2018-03-30,Mumbai,Debit Card,West,Maharashtra,Electronics,Phones,Q1,835,267,5,2018-03,Friday
+1368,B-25699,2018-06-24,Lucknow,COD,North,Uttar Pradesh,Electronics,Accessories,Q2,21,-5,1,2018-06,Sunday
+1369,B-26076,2018-03-21,Bhopal,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q1,450,-190,4,2018-03,Wednesday
+1370,B-25793,2018-09-24,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Skirt,Q3,24,-1,4,2018-09,Monday
+1371,B-25671,2018-05-27,Kohima,UPI,Northeast,Nagaland,Clothing,Trousers,Q2,832,0,3,2018-05,Sunday
+1372,B-26040,2018-02-26,Chandigarh,UPI,North,Punjab,Clothing,Trousers,Q1,833,93,3,2018-02,Monday
+1373,B-26059,2018-03-12,Chandigarh,COD,North,Haryana,Clothing,T-shirt,Q1,20,6,1,2018-03,Monday
+1374,B-25725,2018-07-20,Kohima,Credit Card,Northeast,Nagaland,Clothing,Handkerchief,Q3,23,-5,7,2018-07,Friday
+1375,B-25855,2018-11-08,Bhopal,UPI,Central,Madhya Pradesh,Furniture,Furnishings,Q4,550,-242,5,2018-11,Thursday
+1376,B-25738,2018-08-02,Chandigarh,COD,North,Punjab,Electronics,Phones,Q3,148,-91,2,2018-08,Thursday
+1377,B-25899,2018-12-08,Prayagraj,Debit Card,North,Uttar Pradesh,Furniture,Chairs,Q4,846,9,2,2018-12,Saturday
+1378,B-25608,2018-04-08,Chennai,COD,South,Tamil Nadu,Electronics,Printers,Q2,856,385,6,2018-04,Sunday
+1379,B-25904,2018-12-10,Delhi,UPI,North,Delhi,Furniture,Bookcases,Q4,871,131,2,2018-12,Monday
+1380,B-26056,2018-03-10,Patna,COD,East,Bihar,Clothing,Kurti,Q1,19,-18,4,2018-03,Saturday
+1381,B-25669,2018-05-25,Gangtok,COD,Northeast,Sikkim,Furniture,Tables,Q2,610,-66,2,2018-05,Friday
+1382,B-25638,2018-04-26,Pune,Debit Card,West,Maharashtra,Furniture,Furnishings,Q2,880,97,8,2018-04,Thursday
+1383,B-25953,2018-01-14,Hyderabad,Credit Card,South,Andhra Pradesh,Clothing,Handkerchief,Q1,22,-8,4,2018-01,Sunday
+1384,B-25841,2018-11-01,Mumbai,Credit Card,West,Maharashtra,Clothing,Skirt,Q4,22,11,2,2018-11,Thursday
+1385,B-26071,2018-03-19,Kashmir,Credit Card,North,Jammu and Kashmir,Clothing,Handkerchief,Q1,21,4,3,2018-03,Monday
+1386,B-25793,2018-09-24,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,18,1,3,2018-09,Monday
+1387,B-25813,2018-10-10,Mumbai,COD,West,Maharashtra,Furniture,Chairs,Q4,911,202,7,2018-10,Wednesday
+1388,B-26010,2018-02-11,Patna,COD,East,Bihar,Clothing,Handkerchief,Q1,18,2,3,2018-02,Sunday
+1389,B-25825,2018-10-21,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Phones,Q4,911,355,5,2018-10,Sunday
+1390,B-25630,2018-04-24,Chandigarh,COD,North,Punjab,Electronics,Phones,Q2,143,-129,2,2018-04,Tuesday
+1391,B-25986,2018-01-31,Udaipur,COD,North,Rajasthan,Electronics,Electronic Games,Q1,918,22,9,2018-01,Wednesday
+1392,B-25650,2018-05-06,Mumbai,COD,West,Maharashtra,Electronics,Electronic Games,Q2,925,-447,5,2018-05,Sunday
+1393,B-26078,2018-03-22,Kolkata,COD,East,West Bengal,Clothing,Skirt,Q1,17,8,2,2018-03,Thursday
+1394,B-25890,2018-12-04,Mumbai,COD,West,Maharashtra,Clothing,Saree,Q4,465,207,9,2018-12,Tuesday
+1395,B-25691,2018-06-16,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q2,17,-9,3,2018-06,Saturday
+1396,B-25952,2018-01-13,Indore,UPI,Central,Madhya Pradesh,Electronics,Electronic Games,Q1,935,114,4,2018-01,Saturday
+1397,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,T-shirt,Q2,16,-10,2,2018-05,Monday
+1398,B-25955,2018-01-16,Pune,UPI,West,Maharashtra,Electronics,Printers,Q1,954,95,3,2018-01,Tuesday
+1399,B-25898,2018-12-07,Udaipur,Debit Card,North,Rajasthan,Furniture,Tables,Q4,915,-99,3,2018-12,Friday
+1400,B-25838,2018-10-29,Indore,Debit Card,Central,Madhya Pradesh,Electronics,Printers,Q4,955,305,3,2018-10,Monday
+1401,B-25797,2018-09-30,Indore,COD,Central,Madhya Pradesh,Electronics,Accessories,Q3,976,293,4,2018-09,Sunday
+1402,B-25738,2018-08-02,Chandigarh,EMI,North,Punjab,Clothing,Saree,Q3,1069,0,6,2018-08,Thursday
+1403,B-25661,2018-05-17,Kashmir,Credit Card,North,Jammu and Kashmir,Clothing,Handkerchief,Q2,19,-15,3,2018-05,Thursday
+1404,B-25997,2018-02-04,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q1,16,6,3,2018-02,Sunday
+1405,B-25667,2018-05-23,Chandigarh,UPI,North,Haryana,Electronics,Printers,Q2,1030,206,8,2018-05,Wednesday
+1406,B-25753,2018-08-17,Lucknow,COD,North,Uttar Pradesh,Electronics,Accessories,Q3,620,82,6,2018-08,Friday
+1407,B-25848,2018-11-03,Simla,COD,North,Himachal Pradesh,Clothing,Handkerchief,Q4,16,8,2,2018-11,Saturday
+1408,B-26097,2018-03-28,Bangalore,Credit Card,South,Karnataka,Clothing,Handkerchief,Q1,19,8,2,2018-03,Wednesday
+1409,B-25633,2018-04-26,Gangtok,UPI,Northeast,Sikkim,Electronics,Phones,Q2,249,-130,4,2018-04,Thursday
+1410,B-25807,2018-10-07,Lucknow,COD,North,Uttar Pradesh,Clothing,Stole,Q4,16,6,1,2018-10,Sunday
+1411,B-25752,2018-08-14,Indore,COD,Central,Madhya Pradesh,Furniture,Bookcases,Q3,1361,197,9,2018-08,Tuesday
+1412,B-26052,2018-03-08,Bangalore,COD,South,Karnataka,Clothing,Shirt,Q1,15,1,1,2018-03,Thursday
+1413,B-25610,2018-04-09,Patna,COD,East,Bihar,Electronics,Printers,Q2,1076,-38,4,2018-04,Monday
+1414,B-25888,2018-12-02,Amritsar,Credit Card,North,Punjab,Clothing,Handkerchief,Q4,18,2,3,2018-12,Sunday
+1415,B-25937,2018-01-05,Chandigarh,UPI,North,Haryana,Furniture,Bookcases,Q1,1101,352,3,2018-01,Friday
+1416,B-25828,2018-10-24,Chandigarh,COD,North,Punjab,Clothing,Leggings,Q4,15,2,1,2018-10,Wednesday
+1417,B-26048,2018-03-04,Pune,UPI,West,Maharashtra,Clothing,Trousers,Q1,1104,209,4,2018-03,Sunday
+1418,B-25670,2018-05-25,Goa,COD,West,Goa,Clothing,Handkerchief,Q2,14,2,1,2018-05,Friday
+1419,B-25757,2018-08-21,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,14,5,1,2018-08,Tuesday
+1420,B-25751,2018-08-14,Mumbai,COD,West,Maharashtra,Clothing,Leggings,Q3,14,-3,2,2018-08,Tuesday
+1421,B-25687,2018-06-11,Mumbai,COD,West,Maharashtra,Clothing,Kurti,Q2,14,-1,4,2018-06,Monday
+1422,B-25710,2018-07-05,Pune,COD,West,Maharashtra,Clothing,T-shirt,Q3,13,-8,1,2018-07,Thursday
+1423,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Handkerchief,Q2,13,-1,3,2018-05,Friday
+1424,B-25601,2018-04-01,Ahmedabad,EMI,West,Gujarat,Furniture,Bookcases,Q2,1275,1148,7,2018-04,Sunday
+1425,B-26053,2018-03-09,Kashmir,Credit Card,North,Jammu and Kashmir,Clothing,Skirt,Q1,17,1,2,2018-03,Friday
+1426,B-26001,2018-02-07,Delhi,COD,North,Delhi,Clothing,Handkerchief,Q1,13,0,2,2018-02,Wednesday
+1427,B-25964,2018-01-20,Pune,EMI,West,Maharashtra,Electronics,Electronic Games,Q1,1270,546,11,2018-01,Saturday
+1428,B-26062,2018-03-15,Goa,COD,West,Goa,Clothing,Stole,Q1,13,-2,1,2018-03,Thursday
+1429,B-25982,2018-01-29,Delhi,COD,North,Delhi,Clothing,Leggings,Q1,13,3,1,2018-01,Monday
+1430,B-25864,2018-11-15,Mumbai,UPI,West,Maharashtra,Clothing,Handkerchief,Q4,17,5,1,2018-11,Thursday
+1431,B-25693,2018-06-18,Bhopal,COD,Central,Madhya Pradesh,Clothing,Skirt,Q2,13,-13,2,2018-06,Monday
+1432,B-25802,2018-10-05,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q4,13,-9,2,2018-10,Friday
+1433,B-25676,2018-06-01,Jaipur,EMI,North,Rajasthan,Clothing,Trousers,Q2,1263,-56,5,2018-06,Friday
+1434,B-25639,2018-04-27,Bhopal,COD,Central,Madhya Pradesh,Electronics,Phones,Q2,1629,-153,3,2018-04,Friday
+1435,B-25757,2018-08-21,Indore,UPI,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,17,7,3,2018-08,Tuesday
+1436,B-26003,2018-02-08,Bhopal,UPI,Central,Madhya Pradesh,Clothing,Skirt,Q1,17,2,2,2018-02,Thursday
+1437,B-26055,2018-03-10,Mathura,EMI,North,Uttar Pradesh,Electronics,Printers,Q1,1250,-12,2,2018-03,Saturday
+1438,B-25786,2018-09-19,Mathura,UPI,North,Uttar Pradesh,Clothing,Skirt,Q3,17,-11,3,2018-09,Wednesday
+1439,B-25919,2018-12-23,Udaipur,COD,North,Rajasthan,Electronics,Phones,Q4,977,-244,7,2018-12,Sunday
+1440,B-25894,2018-12-04,Amritsar,EMI,North,Punjab,Furniture,Bookcases,Q4,1246,62,3,2018-12,Tuesday
+1441,B-25979,2018-01-27,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q1,12,1,2,2018-01,Saturday
+1442,B-25651,2018-05-07,Indore,COD,Central,Madhya Pradesh,Clothing,Skirt,Q2,11,-4,2,2018-05,Monday
+1443,B-25653,2018-05-08,Kohima,EMI,Northeast,Nagaland,Furniture,Chairs,Q2,1327,318,8,2018-05,Tuesday
+1444,B-25855,2018-11-08,Bhopal,COD,Central,Madhya Pradesh,Electronics,Printers,Q4,1319,567,5,2018-11,Thursday
+1445,B-25793,2018-09-24,Indore,EMI,Central,Madhya Pradesh,Clothing,Saree,Q3,1402,109,11,2018-09,Monday
+1446,B-26073,2018-03-21,Indore,EMI,Central,Madhya Pradesh,Electronics,Printers,Q1,1514,742,4,2018-03,Wednesday
+1447,B-25881,2018-11-25,Mathura,COD,North,Uttar Pradesh,Electronics,Electronic Games,Q4,1351,111,6,2018-11,Sunday
+1448,B-25603,2018-04-03,Bhopal,COD,Central,Madhya Pradesh,Clothing,Trousers,Q2,1355,-60,5,2018-04,Tuesday
+1449,B-25851,2018-11-06,Kohima,COD,Northeast,Nagaland,Clothing,Handkerchief,Q4,10,2,2,2018-11,Tuesday
+1450,B-25883,2018-11-27,Surat,COD,West,Gujarat,Clothing,Leggings,Q4,10,-2,2,2018-11,Tuesday
+1451,B-25768,2018-09-01,Bangalore,EMI,South,Karnataka,Clothing,Trousers,Q3,1582,-443,6,2018-09,Saturday
+1452,B-25953,2018-01-14,Hyderabad,EMI,South,Andhra Pradesh,Furniture,Bookcases,Q1,1218,352,9,2018-01,Sunday
+1453,B-25755,2018-08-19,Thiruvananthapuram,UPI,South,Kerala,Clothing,Saree,Q3,321,315,5,2018-08,Sunday
+1454,B-26057,2018-03-10,Thiruvananthapuram,COD,South,Kerala,Electronics,Printers,Q1,736,346,5,2018-03,Saturday
+1455,B-26055,2018-03-10,Mathura,COD,North,Uttar Pradesh,Furniture,Bookcases,Q1,1218,-420,8,2018-03,Saturday
+1456,B-25855,2018-11-08,Bhopal,COD,Central,Madhya Pradesh,Clothing,Saree,Q4,1027,441,8,2018-11,Thursday
+1457,B-25989,2018-02-01,Delhi,COD,North,Delhi,Clothing,Stole,Q1,10,5,1,2018-02,Thursday
+1458,B-26099,2018-03-30,Mumbai,UPI,West,Maharashtra,Clothing,Trousers,Q1,2366,552,5,2018-03,Friday
+1459,B-25652,2018-05-08,Goa,COD,West,Goa,Clothing,Handkerchief,Q2,9,-6,2,2018-05,Tuesday
+1460,B-25723,2018-07-18,Mumbai,UPI,West,Maharashtra,Clothing,Stole,Q3,16,-12,2,2018-07,Wednesday
+1461,B-26099,2018-03-30,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q1,9,3,1,2018-03,Friday
+1462,B-25629,2018-04-24,Thiruvananthapuram,COD,South,Kerala,Clothing,Trousers,Q2,1560,421,3,2018-04,Tuesday
+1463,B-25877,2018-11-24,Surat,EMI,West,Gujarat,Clothing,Trousers,Q4,1137,568,2,2018-11,Saturday
+1464,B-25767,2018-08-31,Kolkata,COD,East,West Bengal,Clothing,Kurti,Q3,9,-9,2,2018-08,Friday
+1465,B-25735,2018-07-30,Lucknow,UPI,North,Uttar Pradesh,Clothing,Handkerchief,Q3,15,-7,1,2018-07,Monday
+1466,B-26097,2018-03-28,Bangalore,UPI,South,Karnataka,Clothing,Handkerchief,Q1,14,5,1,2018-03,Wednesday
+1467,B-26070,2018-03-18,Bangalore,UPI,South,Karnataka,Clothing,Handkerchief,Q1,14,7,2,2018-03,Sunday
+1468,B-25752,2018-08-14,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q3,8,-2,2,2018-08,Tuesday
+1469,B-25656,2018-05-11,Pune,COD,West,Maharashtra,Clothing,Saree,Q2,1389,680,7,2018-05,Friday
+1470,B-25748,2018-08-12,Jaipur,COD,North,Rajasthan,Clothing,Leggings,Q3,8,-1,2,2018-08,Sunday
+1471,B-25758,2018-08-22,Simla,COD,North,Himachal Pradesh,Clothing,Stole,Q3,8,-2,1,2018-08,Wednesday
+1472,B-25950,2018-01-13,Indore,UPI,Central,Madhya Pradesh,Clothing,Leggings,Q1,13,4,1,2018-01,Saturday
+1473,B-25707,2018-07-01,Mumbai,COD,West,Maharashtra,Clothing,Stole,Q3,8,-6,1,2018-07,Sunday
+1474,B-25909,2018-12-13,Pune,Credit Card,West,Maharashtra,Clothing,Skirt,Q4,12,2,2,2018-12,Thursday
+1475,B-25955,2018-01-16,Pune,COD,West,Maharashtra,Electronics,Accessories,Q1,1716,309,7,2018-01,Tuesday
+1476,B-26023,2018-02-19,Chandigarh,EMI,North,Haryana,Furniture,Bookcases,Q1,1117,447,10,2018-02,Monday
+1477,B-25655,2018-05-11,Indore,Credit Card,Central,Madhya Pradesh,Clothing,Skirt,Q2,9,-6,2,2018-05,Friday
+1478,B-25686,2018-06-11,Simla,COD,North,Himachal Pradesh,Electronics,Printers,Q2,332,503,3,2018-06,Monday
+1479,B-25655,2018-05-11,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q2,7,-4,3,2018-05,Friday
+1480,B-25601,2018-04-01,Ahmedabad,Credit Card,West,Gujarat,Clothing,Handkerchief,Q2,8,-2,3,2018-04,Sunday
+1481,B-25862,2018-11-15,Patna,UPI,East,Bihar,Furniture,Bookcases,Q4,2061,701,5,2018-11,Thursday
+1482,B-25626,2018-04-23,Mumbai,EMI,West,Maharashtra,Furniture,Chairs,Q2,1103,276,3,2018-04,Monday
+1483,B-25823,2018-10-18,Mumbai,UPI,West,Maharashtra,Electronics,Electronic Games,Q4,2103,322,8,2018-10,Thursday
+1484,B-25881,2018-11-25,Mathura,COD,North,Uttar Pradesh,Furniture,Chairs,Q4,2115,23,5,2018-11,Sunday
+1485,B-25910,2018-12-14,Delhi,COD,North,Delhi,Electronics,Electronic Games,Q4,850,-289,5,2018-12,Friday
+1486,B-25830,2018-10-26,Simla,EMI,North,Himachal Pradesh,Electronics,Phones,Q4,1063,64,7,2018-10,Friday
+1487,B-25978,2018-01-27,Mumbai,EMI,West,Maharashtra,Electronics,Electronic Games,Q1,1063,-175,4,2018-01,Saturday
+1488,B-25997,2018-02-04,Pune,COD,West,Maharashtra,Furniture,Bookcases,Q1,2292,127,7,2018-02,Sunday
+1489,B-25661,2018-05-17,Kashmir,Credit Card,North,Jammu and Kashmir,Clothing,Handkerchief,Q2,7,-1,2,2018-05,Thursday
+1490,B-25969,2018-01-21,Surat,UPI,West,Gujarat,Furniture,Bookcases,Q1,2452,191,7,2018-01,Sunday
+1491,B-25858,2018-11-13,Mumbai,EMI,West,Maharashtra,Electronics,Electronic Games,Q4,2457,665,11,2018-11,Tuesday
+1492,B-25697,2018-06-22,Kashmir,Credit Card,North,Jammu and Kashmir,Clothing,Skirt,Q2,4,-3,1,2018-06,Friday
+1493,B-25798,2018-10-01,Hyderabad,EMI,South,Andhra Pradesh,Furniture,Bookcases,Q4,2830,-1981,13,2018-10,Monday
+1494,B-25873,2018-11-23,Indore,COD,Central,Madhya Pradesh,Clothing,Handkerchief,Q4,7,1,1,2018-11,Friday
+1495,B-25740,2018-08-03,Mumbai,COD,West,Maharashtra,Clothing,Skirt,Q3,7,0,2,2018-08,Friday
+1496,B-25700,2018-06-25,Mumbai,COD,West,Maharashtra,Clothing,Handkerchief,Q2,7,-3,2,2018-06,Monday
+1497,B-25757,2018-08-21,Indore,EMI,Central,Madhya Pradesh,Clothing,Trousers,Q3,3151,-35,7,2018-08,Tuesday
+1498,B-25973,2018-01-24,Mathura,COD,North,Uttar Pradesh,Electronics,Printers,Q1,4141,1698,13,2018-01,Wednesday
+1499,B-25698,2018-06-23,Chennai,COD,South,Tamil Nadu,Clothing,Handkerchief,Q2,7,-2,1,2018-06,Saturday
+1500,B-25993,2018-02-03,Delhi,EMI,North,Delhi,Furniture,Tables,Q1,4363,305,5,2018-02,Saturday
