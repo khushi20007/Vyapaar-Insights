@@ -82,3 +82,61 @@ SELECT
 FROM sales
 GROUP BY Category
 ORDER BY Revenue_Contribution DESC;
+
+-- 11. Region-wise Sales Performance
+SELECT
+    Region,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit,
+    COUNT(DISTINCT OrderID) AS Total_Orders
+FROM sales
+GROUP BY Region
+ORDER BY Total_Revenue DESC;
+
+-- 12. Top 5 States by Revenue
+SELECT
+    State,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit,
+    ROUND(SUM(Profit) / SUM(Sales) * 100, 2)
+    AS Profit_Margin
+FROM sales
+GROUP BY State
+ORDER BY Total_Revenue DESC
+LIMIT 5;
+
+-- 13. Loss-Making States
+SELECT
+    State,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit
+FROM sales
+GROUP BY State
+HAVING SUM(Profit) < 0
+ORDER BY Total_Profit ASC;
+
+-- 14. Top 5 Cities by Average Order Value
+SELECT
+    City,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    SUM(Sales) AS Total_Revenue,
+    ROUND(SUM(Sales) / COUNT(DISTINCT OrderID), 2)
+    AS Average_Order_Value
+FROM sales
+GROUP BY City
+ORDER BY Average_Order_Value DESC
+LIMIT 5;
+
+-- 15. Maharashtra vs Madhya Pradesh
+-- Category-wise Performance Comparison
+SELECT
+    State,
+    Category,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit,
+    ROUND(SUM(Profit) / SUM(Sales) * 100, 2)
+    AS Profit_Margin
+FROM sales
+WHERE State IN ('Maharashtra', 'Madhya Pradesh')
+GROUP BY State, Category
+ORDER BY State, Total_Profit DESC;
