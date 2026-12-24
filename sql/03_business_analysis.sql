@@ -140,3 +140,62 @@ FROM sales
 WHERE State IN ('Maharashtra', 'Madhya Pradesh')
 GROUP BY State, Category
 ORDER BY State, Total_Profit DESC;
+
+-- 16. Payment Method Performance
+SELECT 
+	PaymentMode,
+    COUNT(DISTINCT OrderID) AS Total_Orders,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit
+FROM sales
+GROUP BY PaymentMode
+ORDER BY Total_Revenue DESC;
+
+-- 17. Orders with Multiple Payment Methods
+SELECT COUNT(*) AS Multiple_Payment_Orders
+FROM(
+	SELECT OrderID
+    FROM sales
+    GROUP BY OrderID
+    HAVING COUNT(DISTINCT PaymentMode) > 1
+) AS MultiplePayments;
+
+-- 18. Payment-wise Profit Margin
+SELECT
+	PaymentMode,
+    SUM(Sales) AS Total_Revenue,
+    SUM(Profit) AS Total_Profit,
+    ROUND(SUM(Profit) / SUM(Sales) * 100,2)
+    AS Profit_Margin
+From sales
+GROUP BY PaymentMode
+ORDER BY Profit_Margin DESC;
+
+-- Payment Method Revenue Contribution
+SELECT
+	PaymentMode,
+    SUM(Sales) AS Total_Revenue,
+    ROUND(
+		SUM(Sales) * 100 /
+        (SELECT SUM(Sales) FROM sales), 2
+	) AS Revenue_Contribution
+FROM sales
+GROUP BY PaymentMode
+ORDER BY Revenue_Contribution DESC;
+
+-- 20. State-wise UPI vs COD Analysis
+SELECT
+    State,
+    SUM(CASE
+        WHEN PaymentMode = 'UPI' THEN Sales
+        ELSE 0
+    END) AS UPI_Revenue,
+
+    SUM(CASE
+        WHEN PaymentMode = 'COD' THEN Sales
+        ELSE 0
+    END) AS COD_Revenue
+
+FROM sales
+GROUP BY State
+ORDER BY UPI_Revenue DESC;
