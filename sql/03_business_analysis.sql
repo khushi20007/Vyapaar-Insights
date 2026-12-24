@@ -171,7 +171,7 @@ From sales
 GROUP BY PaymentMode
 ORDER BY Profit_Margin DESC;
 
--- Payment Method Revenue Contribution
+--19. Payment Method Revenue Contribution
 SELECT
 	PaymentMode,
     SUM(Sales) AS Total_Revenue,
@@ -199,3 +199,94 @@ SELECT
 FROM sales
 GROUP BY State
 ORDER BY UPI_Revenue DESC;
+
+-- 21. Monthly Sales Performance
+SELECT
+	Period,
+    SUM(Sales) AS Monthly_Revenue,
+    SUM(Profit) AS Monthly_Profit,
+    COUNT(DISTINCT OrderID) AS Total_Orders
+FROM sales
+GROUP BY Period
+ORDER BY Period ASC;
+
+-- 22. quarterly Business Performance
+SELECT
+	Quarter,
+    SUM(Sales) As Total_Revenue,
+    SUM(Profit) AS Total_Profit,
+    SUM(Units) AS Total_Units,
+    ROUND(SUM(Profit) / SUM(Sales) * 100,2)
+    AS Profit_Margin
+FROM sales
+GROUP BY Quarter
+ORDER BY Quarter;
+
+-- 23. Month-on-Month Revenue Growth
+WITH MonthlySales AS (
+    SELECT
+        Period,
+        SUM(Sales) AS Revenue
+    FROM sales
+    GROUP BY Period
+),
+
+PreviousSales AS (
+    SELECT
+        Period,
+        Revenue,
+        LAG(Revenue) OVER (ORDER BY Period)
+        AS Previous_Revenue
+    FROM MonthlySales
+)
+
+SELECT
+    Period,
+    Revenue,
+    Previous_Revenue,
+    ROUND(
+        (Revenue - Previous_Revenue) * 100
+        / NULLIF(Previous_Revenue, 0), 2
+    ) AS Growth_Percentage
+FROM PreviousSales
+ORDER BY Period;
+
+-- 24. Cumulative Revenue
+WITH MonthlySales AS (
+    SELECT
+        Period,
+        SUM(Sales) AS Monthly_Revenue
+    FROM sales
+    GROUP BY Period
+)
+
+SELECT
+    Period,
+    Monthly_Revenue,
+    SUM(Monthly_Revenue) OVER (
+        ORDER BY Period
+        ROWS BETWEEN UNBOUNDED PRECEDING
+        AND CURRENT ROW
+    ) AS Cumulative_Revenue
+FROM MonthlySales
+ORDER BY Period;
+
+-- 25. Ranking Months by Profitability
+WITH MonthlyProfit AS (
+    SELECT
+        Period,
+        SUM(Sales) AS Total_Revenue,
+        SUM(Profit) AS Total_Profit
+    FROM sales
+    GROUP BY Period
+)
+
+SELECT
+    Period,
+    Total_Revenue,
+    Total_Profit,
+    RANK() OVER (
+        ORDER BY Total_Profit DESC
+    ) AS Profit_Rank
+FROM MonthlyProfit
+ORDER BY Profit_Rank;
