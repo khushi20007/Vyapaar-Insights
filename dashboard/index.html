@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Vyapaar Insights</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="brand">
+            <h1>Vyapaar Insights</h1>
+            <p>Indian E-Commerce Sales Analytics</p>
+        </div>
+
+        <div class="year">
+            <span>2018</span>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <button class="nav-btn active" data-page="overview">
+            Overview
+        </button>
+
+        <button class="nav-btn" data-page="products">
+            Products
+        </button>
+
+        <button class="nav-btn" data-page="payments">
+            Payments
+        </button>
+
+        <button class="nav-btn" data-page="regions">
+            Regions
+        </button>
+    </nav>
+
+    <main class="container">
+
+        <!-- Dashboard Heading -->
+        <section class="dashboard-heading">
+            <h2 id="page-title">Sales & Profitability</h2>
+            <p id="page-description">
+                Explore business performance across India
+            </p>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters">
+
+            <select id="quarter-filter" aria-label="Quarter">
+                <option value="">All Quarters</option>
+            </select>
+
+            <select id="region-filter" aria-label="Region">
+                <option value="">All Regions</option>
+            </select>
+
+            <select id="category-filter" aria-label="Category">
+                <option value="">All Categories</option>
+            </select>
+
+            <select id="payment-filter" aria-label="Payment method">
+                <option value="">All Payment Methods</option>
+            </select>
+
+            <select id="state-filter" aria-label="State">
+                <option value="">All States</option>
+            </select>
+
+            <button id="reset-btn">Reset Filters</button>
+
+        </section>
+
+        <!-- KPI Cards -->
+        <section class="kpi-container">
+
+            <div class="kpi-card">
+                <p>Total Revenue</p>
+                <h2 id="revenue">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Total Profit</p>
+                <h2 id="profit">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Profit Margin</p>
+                <h2 id="margin">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Total Orders</p>
+                <h2 id="orders">—</h2>
+            </div>
+
+            <div class="kpi-card">
+                <p>Units Sold</p>
+                <h2 id="units">—</h2>
+            </div>
+
+        </section>
+
+        <!-- Overview Dashboard -->
+        <section id="overview" class="dashboard-page">
+
+            <div class="charts-grid">
+
+                <div class="chart-card">
+                    <h3>Monthly Revenue & Profit</h3>
+                    <canvas id="monthlyChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Category Distribution</h3>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Top Performing States</h3>
+                    <canvas id="stateChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Payment Distribution</h3>
+                    <canvas id="paymentChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Product Analysis -->
+        <section id="products" class="dashboard-page" hidden>
+            <h2>Product Analysis</h2>
+        </section>
+
+        <!-- Payment Analysis -->
+        <section id="payments" class="dashboard-page" hidden>
+            <h2>Payment Analysis</h2>
+        </section>
+
+        <!-- Regional Analysis -->
+        <section id="regions" class="dashboard-page" hidden>
+            <h2>Regional Analysis</h2>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Vyapaar Insights | Developed by Khushi Mehta</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
