@@ -57,6 +57,8 @@ async function loadData() {
         // Update dashboard KPI cards
         updateKPIs(filteredData);
 
+        updateCharts(filteredData);
+
     } catch (error) {
 
         console.error("Error:", error);
@@ -149,4 +151,408 @@ function updateKPIs(data) {
     document.getElementById("units").textContent =
         formatNumber(totalUnits);
 
+}
+// ==============================
+// CHART INSTANCES
+// ==============================
+
+let monthlyChart;
+let categoryChart;
+let stateChart;
+let paymentChart;
+
+
+// ==============================
+// CHART COLORS
+// ==============================
+
+const chartColors = [
+    "#0d9488",
+    "#3b82f6",
+    "#8b5cf6",
+    "#f59e0b",
+    "#ef4444",
+    "#06b6d4"
+];
+
+
+// ==============================
+// GROUP AND SUM DATA
+// ==============================
+
+function groupData(data, groupKey, valueKey) {
+
+    const result = Object.create(null);
+
+    data.forEach(row => {
+
+        const key = row[groupKey];
+
+        if (!result[key]) {
+            result[key] = 0;
+        }
+
+        result[key] += row[valueKey];
+
+    });
+
+    return result;
+}
+
+
+// ==============================
+// UPDATE ALL CHARTS
+// ==============================
+
+function updateCharts(data) {
+
+    createMonthlyChart(data);
+    createCategoryChart(data);
+    createStateChart(data);
+    createPaymentChart(data);
+
+}
+
+
+// ==============================
+// 1. MONTHLY REVENUE AND PROFIT
+// ==============================
+
+function createMonthlyChart(data) {
+
+    const monthlySales = groupData(
+        data, "Period", "Sales"
+    );
+
+    const monthlyProfit = groupData(
+        data, "Period", "Profit"
+    );
+
+    const months = Object.keys(monthlySales).sort();
+
+    const monthLabels = months.map(month => {
+
+        const [year, monthNumber] = month.split("-");
+
+        return new Date(
+            Number(year),
+            Number(monthNumber) - 1
+        ).toLocaleString("en-IN", {
+            month: "short"
+        });
+
+    });
+
+    if (monthlyChart) {
+        monthlyChart.destroy();
+    }
+
+    monthlyChart = new Chart(
+        document.getElementById("monthlyChart"),
+        {
+            type: "line",
+
+            data: {
+                labels: monthLabels,
+
+                datasets: [
+                    {
+                        label: "Revenue",
+
+                        data: months.map(
+                            month => monthlySales[month]
+                        ),
+
+                        borderColor: "#0d9488",
+                        backgroundColor: "rgba(13,148,136,0.10)",
+                        borderWidth: 3,
+                        tension: 0.3,
+                        fill: true,
+                        pointRadius: 4
+                    },
+
+                    {
+                        label: "Profit",
+
+                        data: months.map(
+                            month => monthlyProfit[month]
+                        ),
+
+                        borderColor: "#3b82f6",
+                        backgroundColor: "rgba(59,130,246,0.08)",
+                        borderWidth: 3,
+                        tension: 0.3,
+                        fill: true,
+                        pointRadius: 4
+                    }
+                ]
+            },
+
+            options: {
+                responsive: true,
+
+                plugins: {
+                    legend: {
+                        position: "bottom"
+                    },
+
+                    tooltip: {
+                        callbacks: {
+                            label: context =>
+                                context.dataset.label + ": " +
+                                formatCurrency(context.parsed.y)
+                        }
+                    }
+                },
+
+                scales: {
+                    x: {
+                        grid: {
+                            display: false
+                        }
+                    },
+
+                    y: {
+                        beginAtZero: true,
+
+                        ticks: {
+                            callback: value =>
+                                formatCurrency(value)
+                        }
+                    }
+                }
+            }
+        }
+    );
+}
+
+
+// ==============================
+// 2. CATEGORY DISTRIBUTION
+// ==============================
+
+function createCategoryChart(data) {
+
+    const categorySales = groupData(
+        data, "Category", "Sales"
+    );
+
+    const total = Object.values(categorySales)
+        .reduce((sum, value) => sum + value, 0);
+
+    if (categoryChart) {
+        categoryChart.destroy();
+    }
+
+    categoryChart = new Chart(
+        document.getElementById("categoryChart"),
+        {
+            type: "doughnut",
+
+            data: {
+                labels: Object.keys(categorySales),
+
+                datasets: [
+                    {
+                        data: Object.values(categorySales),
+                        backgroundColor: chartColors,
+                        borderColor: "#ffffff",
+                        borderWidth: 4,
+                        hoverOffset: 8
+                    }
+                ]
+            },
+
+            options: {
+                responsive: true,
+                aspectRatio: 2,
+                cutout: "65%",
+
+                plugins: {
+                    legend: {
+                        position: "bottom"
+                    },
+
+                    tooltip: {
+                        callbacks: {
+                            label: context => {
+
+                                const value = context.raw;
+
+                                const percentage = total
+                                    ? ((value / total) * 100)
+                                        .toFixed(2)
+                                    : "0.00";
+
+                                return context.label + ": " +
+                                    formatCurrency(value) +
+                                    " (" + percentage + "%)";
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    );
+}
+
+
+// ==============================
+// 3. TOP PERFORMING STATES
+// ==============================
+
+function createStateChart(data) {
+
+    const stateSales = groupData(
+        data, "State", "Sales"
+    );
+
+    const topStates = Object.entries(stateSales)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 5);
+
+    if (stateChart) {
+        stateChart.destroy();
+    }
+
+    stateChart = new Chart(
+        document.getElementById("stateChart"),
+        {
+            type: "bar",
+
+            data: {
+                labels: topStates.map(item => item[0]),
+
+                datasets: [
+                    {
+                        label: "Revenue",
+
+                        data: topStates.map(
+                            item => item[1]
+                        ),
+
+                        backgroundColor: "#0d9488",
+                        hoverBackgroundColor: "#115e59",
+                        borderRadius: 6,
+                        maxBarThickness: 35
+                    }
+                ]
+            },
+
+            options: {
+                responsive: true,
+                indexAxis: "y",
+
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+
+                    tooltip: {
+                        callbacks: {
+                            label: context =>
+                                formatCurrency(context.parsed.x)
+                        }
+                    }
+                },
+
+                scales: {
+                    x: {
+                        beginAtZero: true,
+
+                        ticks: {
+                            callback: value =>
+                                formatCurrency(value)
+                        }
+                    },
+
+                    y: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+            }
+        }
+    );
+}
+
+
+// ==============================
+// 4. PAYMENT METHOD DISTRIBUTION
+// ==============================
+
+function createPaymentChart(data) {
+
+    const paymentSales = groupData(
+        data, "PaymentMode", "Sales"
+    );
+
+    const sortedPayments = Object.entries(paymentSales)
+        .sort((a, b) => b[1] - a[1]);
+
+    if (paymentChart) {
+        paymentChart.destroy();
+    }
+
+    paymentChart = new Chart(
+        document.getElementById("paymentChart"),
+        {
+            type: "bar",
+
+            data: {
+                labels: sortedPayments.map(
+                    item => item[0]
+                ),
+
+                datasets: [
+                    {
+                        label: "Revenue",
+
+                        data: sortedPayments.map(
+                            item => item[1]
+                        ),
+
+                        backgroundColor: chartColors,
+                        borderRadius: 8,
+                        maxBarThickness: 55
+                    }
+                ]
+            },
+
+            options: {
+                responsive: true,
+
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+
+                    tooltip: {
+                        callbacks: {
+                            label: context =>
+                                formatCurrency(context.parsed.y)
+                        }
+                    }
+                },
+
+                scales: {
+                    x: {
+                        grid: {
+                            display: false
+                        }
+                    },
+
+                    y: {
+                        beginAtZero: true,
+
+                        ticks: {
+                            callback: value =>
+                                formatCurrency(value)
+                        }
+                    }
+                }
+            }
+        }
+    );
 }
