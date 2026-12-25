@@ -2,20 +2,209 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vyapaar Insights | Power BI</title>
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-    <meta http-equiv="refresh"
-          content="0; url=./dashboard/">
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f6fc;
+            color: #20243b;
+        }
 
-    <title>Vyapaar Insights</title>
+        header {
+            background: #171b35;
+            color: white;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        header p {
+            margin: 6px 0 0;
+            color: #c4c8dc;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            display: inline-block;
+        }
+
+        nav a.active {
+            background: #6558d3;
+            border-radius: 8px;
+        }
+
+        main {
+            max-width: 1500px;
+            margin: auto;
+            padding: 24px;
+        }
+
+        .report {
+            background: white;
+            padding: 12px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px #0000000d;
+        }
+
+        iframe {
+            width: 100%;
+            aspect-ratio: 600 / 373.5;
+            border: none;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #73778b;
+        }
+
+        html {
+    scroll-behavior: smooth;
+}
+
+#reports {
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.resource-card {
+    background: white;
+    border: 1px solid #e5e7ef;
+    border-radius: 14px;
+    padding: 24px;
+    transition: 0.2s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px #00000012;
+}
+
+.resource-card p {
+    color: #73778b;
+    line-height: 1.6;
+}
+
+.resource-card a {
+    color: #6558d3;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tag {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.excel {
+    background: #e1f5e9;
+    color: #107c41;
+}
+
+.sql {
+    background: #e0efff;
+    color: #00758f;
+}
+
+.python {
+    background: #fff3cd;
+    color: #806000;
+}
+    </style>
 </head>
 
 <body>
-    <p>
-        Opening Vyapaar Insights...
-        <a href="./dashboard/">View Dashboard</a>
-    </p>
+
+<header>
+    <div>
+        <h1>Vyapaar Insights</h1>
+        <p>Indian E-Commerce Sales Analytics</p>
+    </div>
+
+    <nav>
+        <a href="./" class="active">Power BI</a>
+        <a href="./dashboard/">Web Analytics</a>
+        <a href="#reports">Analysis Reports</a>
+        <a href="https://github.com/khushi20007/Vyapaar-Insights"target="_blank" rel="noopener">GitHub</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Business Intelligence Dashboard</h2>
+    <p>Explore sales, profitability, products, payments and regional performance.</p>
+
+    <div class="report">
+        <iframe
+            title="Vyapaar Insights"
+            src="https://app.powerbi.com/view?r=eyJrIjoiM2MwNDQ1ZDAtZDJkYi00ZjU1LWI4ODEtZDkxMDI5MzQ0Njk3IiwidCI6ImQxZjE0MzQ4LWYxYjUtNGEwOS1hYzk5LTdlYmYyMTNjYmM4MSIsImMiOjEwfQ%3D%3D"
+            allowfullscreen="true">
+        </iframe>
+    </div>
+    <section id="reports">
+    <h2>Analysis Reports & Resources</h2>
+    <p>Explore the analytical work behind Vyapaar Insights.</p>
+
+    <div class="report-grid">
+
+        <div class="resource-card">
+            <span class="tag excel">Microsoft Excel</span>
+            <h3>Excel Sales Analysis</h3>
+            <p>PivotTables, interactive charts, slicers,
+               KPI calculations and data validation.</p>
+            <a href="https://github.com/khushi20007/Vyapaar-Insights/tree/main/excel" target="_blank" rel="noopener">View Excel Workbook →</a>
+        </div>
+
+        <div class="resource-card">
+            <span class="tag sql">MySQL</span>
+            <h3>SQL Business Analysis</h3>
+            <p>25 business queries covering sales trends,
+               profitability, rankings and customer behavior.</p>
+            <a href="https://github.com/khushi20007/Vyapaar-Insights/tree/main/sql" target="_blank" rel="noopener">Explore SQL Queries →</a>
+        </div>
+
+        <div class="resource-card">
+            <span class="tag python">Python & Pandas</span>
+            <h3>Data Preprocessing</h3>
+            <p>Data cleaning, transformation and preparation
+               for business intelligence reporting.</p>
+            <a href="https://github.com/khushi20007/Vyapaar-Insights" target="_blank" rel="noopener">View Source Code →</a>
+        </div>
+
+    </div>
+</section>
+</main>
+
+<footer>
+    Vyapaar Insights | Developed by Khushi Mehta
+</footer>
+
 </body>
 </html>
