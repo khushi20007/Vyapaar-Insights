@@ -55,9 +55,9 @@ async function loadData() {
         console.log("Total Orders:", uniqueOrders.size);
 
         // Update dashboard KPI cards
-        updateKPIs(filteredData);
-
-        updateCharts(filteredData);
+        initializeFilters();
+        initializeNavigation();
+        updateDashboard();
 
     } catch (error) {
 
@@ -555,4 +555,453 @@ function createPaymentChart(data) {
             }
         }
     );
+}
+
+// ==============================
+// FILTER CONFIGURATION
+// ==============================
+
+const filterConfig = {
+    "quarter-filter": "Quarter",
+    "region-filter": "Region",
+    "category-filter": "Category",
+    "payment-filter": "PaymentMode",
+    "state-filter": "State"
+};
+
+let currentPage = "overview";
+
+
+// ==============================
+// INITIALIZE FILTERS
+// ==============================
+
+function initializeFilters() {
+
+    Object.entries(filterConfig).forEach(([id, column]) => {
+
+        const dropdown = document.getElementById(id);
+
+        const uniqueValues = [
+            ...new Set(
+                salesData.map(row => row[column])
+            )
+        ].filter(Boolean).sort();
+
+        uniqueValues.forEach(value => {
+
+            const option = document.createElement("option");
+
+            option.value = value;
+            option.textContent = value;
+
+            dropdown.appendChild(option);
+
+        });
+
+        dropdown.addEventListener("change", applyFilters);
+
+    });
+
+    document.getElementById("reset-btn")
+        .addEventListener("click", resetFilters);
+
+}
+
+
+// ==============================
+// APPLY FILTERS
+// ==============================
+
+function applyFilters() {
+
+    filteredData = salesData.filter(row => {
+
+        return Object.entries(filterConfig).every(
+            ([id, column]) => {
+
+                const selectedValue =
+                    document.getElementById(id).value;
+
+                return selectedValue === "" ||
+                    row[column] === selectedValue;
+
+            }
+        );
+
+    });
+
+    updateDashboard();
+
+}
+
+
+// ==============================
+// RESET FILTERS
+// ==============================
+
+function resetFilters() {
+
+    Object.keys(filterConfig).forEach(id => {
+
+        document.getElementById(id).value = "";
+
+    });
+
+    filteredData = [...salesData];
+
+    updateDashboard();
+
+}
+
+
+// ==============================
+// NAVIGATION
+// ==============================
+
+function initializeNavigation() {
+
+    const buttons = document.querySelectorAll(".nav-btn");
+
+    buttons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            buttons.forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            currentPage = button.dataset.page;
+
+            document.querySelectorAll(".dashboard-page")
+                .forEach(page => {
+
+                    page.hidden = page.id !== currentPage;
+
+                });
+
+            updateDashboard();
+
+        });
+
+    });
+
+}
+
+
+// ==============================
+// PAGE HEADINGS
+// ==============================
+
+const pageDetails = {
+
+    overview: {
+        title: "Sales & Profitability",
+        description:
+            "Explore business performance across India"
+    },
+
+    products: {
+        title: "Product Analysis",
+        description:
+            "Compare product demand, revenue and profitability"
+    },
+
+    payments: {
+        title: "Payment Analysis",
+        description:
+            "Understand payment preferences and revenue contribution"
+    },
+
+    regions: {
+        title: "Regional Analysis",
+        description:
+            "Explore sales and profitability across Indian states"
+    }
+
+};
+
+
+// ==============================
+// GENERATE SUMMARY DATA
+// ==============================
+
+function generateSummary(data, groupKey) {
+
+    const summary = new Map();
+
+    data.forEach(row => {
+
+        const key = row[groupKey];
+
+        if (!summary.has(key)) {
+
+            summary.set(key, {
+                name: key,
+                revenue: 0,
+                profit: 0,
+                units: 0,
+                orders: new Set()
+            });
+
+        }
+
+        const item = summary.get(key);
+
+        item.revenue += row.Sales;
+        item.profit += row.Profit;
+        item.units += row.Units;
+        item.orders.add(row.OrderID);
+
+    });
+
+    return Array.from(summary.values())
+        .sort((a, b) => b.revenue - a.revenue);
+
+}
+
+
+// ==============================
+// CREATE ANALYTICAL TABLE
+// ==============================
+
+function createAnalysisTable(data, groupKey, heading) {
+
+    const summary = generateSummary(data, groupKey);
+
+    const container = document.createElement("div");
+
+    container.className = "table-container";
+
+    const title = document.createElement("h3");
+
+    title.textContent = heading;
+
+    container.appendChild(title);
+
+    const table = document.createElement("table");
+
+    const thead = document.createElement("thead");
+
+    const headerRow = document.createElement("tr");
+
+    const headers = [
+        groupKey,
+        "Revenue",
+        "Profit",
+        "Orders",
+        "Units Sold",
+        "Profit Margin"
+    ];
+
+    headers.forEach(header => {
+
+        const th = document.createElement("th");
+
+        th.textContent = header;
+
+        headerRow.appendChild(th);
+
+    });
+
+    thead.appendChild(headerRow);
+
+    table.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+
+    summary.forEach(item => {
+
+        const margin = item.revenue !== 0
+            ? (item.profit / item.revenue) * 100
+            : 0;
+
+        const tr = document.createElement("tr");
+
+        const values = [
+            item.name,
+            formatCurrency(item.revenue),
+            formatCurrency(item.profit),
+            formatNumber(item.orders.size),
+            formatNumber(item.units),
+            margin.toFixed(2) + "%"
+        ];
+
+        values.forEach((value, index) => {
+
+            const td = document.createElement("td");
+
+            td.textContent = value;
+
+            if (index === 2 || index === 5) {
+
+                td.className = item.profit < 0
+                    ? "negative"
+                    : "positive";
+
+            }
+
+            tr.appendChild(td);
+
+        });
+
+        tbody.appendChild(tr);
+
+    });
+
+    table.appendChild(tbody);
+
+    container.appendChild(table);
+
+    return container;
+
+}
+
+
+// ==============================
+// PRODUCT ANALYSIS
+// ==============================
+
+function renderProducts(data) {
+
+    const section = document.getElementById("products");
+
+    section.replaceChildren();
+
+    section.appendChild(
+        createAnalysisTable(
+            data,
+            "Category",
+            "Category Performance"
+        )
+    );
+
+    section.appendChild(
+        createAnalysisTable(
+            data,
+            "Subcategory",
+            "Subcategory Performance"
+        )
+    );
+
+}
+
+
+// ==============================
+// PAYMENT ANALYSIS
+// ==============================
+
+function renderPayments(data) {
+
+    const section = document.getElementById("payments");
+
+    section.replaceChildren();
+
+    section.appendChild(
+        createAnalysisTable(
+            data,
+            "PaymentMode",
+            "Payment Method Performance"
+        )
+    );
+
+}
+
+
+// ==============================
+// REGIONAL ANALYSIS
+// ==============================
+
+function renderRegions(data) {
+
+    const section = document.getElementById("regions");
+
+    section.replaceChildren();
+
+    section.appendChild(
+        createAnalysisTable(
+            data,
+            "Region",
+            "Region-wise Performance"
+        )
+    );
+
+    section.appendChild(
+        createAnalysisTable(
+            data,
+            "State",
+            "State-wise Performance"
+        )
+    );
+
+}
+
+
+// ==============================
+// UPDATE ENTIRE DASHBOARD
+// ==============================
+
+function updateDashboard() {
+
+    document.getElementById("page-title").textContent =
+        pageDetails[currentPage].title;
+
+    document.getElementById("page-description").textContent =
+        pageDetails[currentPage].description;
+
+    updateKPIs(filteredData);
+
+    const existingMessage =
+        document.getElementById("no-data-message");
+
+    if (existingMessage) {
+        existingMessage.remove();
+    }
+
+    const activeSection =
+        document.getElementById(currentPage);
+
+    // Handle empty filter results
+    if (filteredData.length === 0) {
+
+        activeSection.hidden = true;
+
+        const message = document.createElement("div");
+
+        message.id = "no-data-message";
+        message.className = "no-data";
+
+        message.textContent =
+            "No matching records found. Try changing the filters.";
+
+        activeSection.before(message);
+
+        return;
+
+    }
+
+    activeSection.hidden = false;
+
+    switch (currentPage) {
+
+        case "overview":
+            updateCharts(filteredData);
+            break;
+
+        case "products":
+            renderProducts(filteredData);
+            break;
+
+        case "payments":
+            renderPayments(filteredData);
+            break;
+
+        case "regions":
+            renderRegions(filteredData);
+            break;
+
+    }
+
 }
